@@ -1,0 +1,109 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import {
+  enquiryUrl,
+  filterCatalogue,
+  filtersReducer,
+  initialFilters,
+  matchingTab,
+  selectionTotal,
+} from "./catalogue.js";
+
+const data = JSON.parse(
+  readFileSync(new URL("../../public/catalogue.json", import.meta.url), "utf8"),
+);
+const filters = (overrides) => ({ ...initialFilters, ...overrides });
+
+test("search finds the individual HbA1c test and its original price", () => {
+  const tab = matchingTab(data, "hba1c", "packages");
+  assert.equal(tab, "tests");
+  const result = filterCatalogue(data, filters({ tab, query: "hba1c" }));
+  assert.deepEqual(
+    result.map(({ id, price }) => ({ id, price })),
+    [{ id: "ML068", price: 600 }],
+  );
+});
+
+test("category, budget, level and sorting combine without changing source data", () => {
+  const original = structuredClone(data);
+  const result = filterCatalogue(
+    data,
+    filters({
+      category: "Diabetic care",
+      budget: 2000,
+      levels: ["Basic", "Standard"],
+      sort: "price-low",
+    }),
+  );
+  assert.deepEqual(
+    result.map((item) => item.id),
+    ["MW-D01", "MW-D02"],
+  );
+  assert.deepEqual(data, original);
+});
+
+test("switching catalogue tabs preserves search and clears the old category", () => {
+  const state = filters({
+    query: "Thyroid",
+    category: "Specialised care",
+    limit: 24,
+  });
+  const next = filtersReducer(state, { type: "tab", tab: "tests" });
+  assert.equal(next.query, "Thyroid");
+  assert.equal(next.category, "");
+  assert.equal(next.limit, 6);
+  assert.equal(filterCatalogue(data, next)[0].id, "ML081");
+  assert.equal(state.category, "Specialised care");
+});
+
+test("package levels do not hide matching individual tests", () => {
+  const result = filterCatalogue(
+    data,
+    filters({ tab: "tests", query: "HbA1c", levels: ["Premium"] }),
+  );
+  assert.equal(result.length, 1);
+  assert.equal(result[0].id, "ML068");
+});
+
+test("shortcut search clears incompatible filters and reset retains the current tab", () => {
+  const state = filters({
+    category: "Diabetic care",
+    levels: ["Premium"],
+    budget: 1000,
+  });
+  const shortcut = filtersReducer(state, {
+    type: "shortcut",
+    tab: "tests",
+    query: "Vitamin",
+  });
+  assert.ok(filterCatalogue(data, shortcut).length > 0);
+  assert.equal(shortcut.budget, 0);
+  assert.deepEqual(shortcut.levels, []);
+  const reset = filtersReducer(shortcut, { type: "reset" });
+  assert.equal(reset.tab, "tests");
+  assert.equal(filterCatalogue(data, reset).length, 130);
+});
+
+test("selection totals and WhatsApp enquiry preserve item codes and chosen centre", () => {
+  const items = ["MW-G01", "MW-D02"].map((id) =>
+    data.packages.find((item) => item.id === id),
+  );
+  assert.equal(selectionTotal(items), 2170);
+  const url = new URL(enquiryUrl(items, "Malkipuram"));
+  assert.equal(url.origin, "https://wa.me");
+  assert.equal(url.pathname, "/919491650505");
+  const message = url.searchParams.get("text");
+  assert.match(message, /Malkipuram/);
+  assert.match(message, /Essential Wellness Pack \(MW-G01\) — ₹970/);
+  assert.match(message, /Diabetic Smart \(MW-D02\) — ₹1,200/);
+  assert.match(message, /Estimated total: ₹2,170/);
+});
+
+test("show more extends the visible limit and an unknown search has no matches", () => {
+  assert.equal(filtersReducer(initialFilters, { type: "more" }).limit, 15);
+  assert.deepEqual(
+    filterCatalogue(data, filters({ query: "no-such-test-123" })),
+    [],
+  );
+});

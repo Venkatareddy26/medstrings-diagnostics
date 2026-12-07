@@ -8,7 +8,7 @@
 .header nav a:hover:after,.header nav a.active:after{transform:scaleX(1)}
 .location-button{border:0;border-radius:10px;background:#f0f6f9;transition:background .2s}.location-button:hover{background:#e0eef5}
 .hero-inner{min-height:610px;background:#eaf4f8;isolation:isolate}
-.hero-image{position:absolute;inset:0;z-index:-3;background:url('assets/lab-hero.png') 62% center/cover;animation:image-settle 1.8s var(--ease) both}
+.hero-image{position:absolute;inset:0;z-index:-3;background:url('/assets/lab-hero.png') 62% center/cover;animation:image-settle 1.8s var(--ease) both}
 .hero-inner:before{z-index:-2;background:linear-gradient(90deg,#edf6f9 0%,#edf6f9f2 30%,#edf6f98a 50%,#edf6f900 76%)}
 .hero-inner:after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(0deg,#cfe4ee80,transparent 28%)}
 .hero-copy{padding:61px 60px 150px;width:67%}h1{font-size:clamp(3rem,4.9vw,4.8rem);font-weight:600;letter-spacing:-4px;line-height:1.1;margin-top:22px}
