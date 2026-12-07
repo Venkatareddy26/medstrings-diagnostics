@@ -1,0 +1,1112 @@
+{
+  "packages": [
+    {
+      "id": "MW-D01",
+      "name": "Diabetic Status",
+      "level": "Basic",
+      "price": 650,
+      "category": "Diabetic care"
+    },
+    {
+      "id": "MW-D02",
+      "name": "Diabetic Smart",
+      "level": "Standard",
+      "price": 1200,
+      "category": "Diabetic care"
+    },
+    {
+      "id": "MW-D03",
+      "name": "Diabetes Total Care",
+      "level": "Advanced",
+      "price": 2400,
+      "category": "Diabetic care"
+    },
+    {
+      "id": "MW-D04",
+      "name": "Diabetic Premium Care",
+      "level": "Premium",
+      "price": 3499,
+      "category": "Diabetic care"
+    },
+    {
+      "id": "MW-L01",
+      "name": "Liver Essential Care",
+      "level": "Basic",
+      "price": 1500,
+      "category": "Liver care"
+    },
+    {
+      "id": "MW-L02",
+      "name": "Liver Advanced Care",
+      "level": "Standard",
+      "price": 3500,
+      "category": "Liver care"
+    },
+    {
+      "id": "MW-L03",
+      "name": "Liver Comprehensive",
+      "level": "Advanced",
+      "price": 4500,
+      "category": "Liver care"
+    },
+    {
+      "id": "MW-L04",
+      "name": "Liver Premium",
+      "level": "Premium",
+      "price": 5999,
+      "category": "Liver care"
+    },
+    {
+      "id": "MW-K01",
+      "name": "Kidney Wellness Check",
+      "level": "Basic",
+      "price": 1250,
+      "category": "Kidney care"
+    },
+    {
+      "id": "MW-K02",
+      "name": "Kidney Essential",
+      "level": "Standard",
+      "price": 1999,
+      "category": "Kidney care"
+    },
+    {
+      "id": "MW-K03",
+      "name": "Kidney Advanced",
+      "level": "Advanced",
+      "price": 2799,
+      "category": "Kidney care"
+    },
+    {
+      "id": "MW-K04",
+      "name": "Kidney Premium",
+      "level": "Premium",
+      "price": 3999,
+      "category": "Kidney care"
+    },
+    {
+      "id": "MW-C01",
+      "name": "Cardiac Basic",
+      "level": "Basic",
+      "price": 999,
+      "category": "Cardiac care"
+    },
+    {
+      "id": "MW-C02",
+      "name": "Cardiac Screening",
+      "level": "Standard",
+      "price": 1499,
+      "category": "Cardiac care"
+    },
+    {
+      "id": "MW-C03",
+      "name": "Cardiac Wellness Check",
+      "level": "Advanced",
+      "price": 3500,
+      "category": "Cardiac care"
+    },
+    {
+      "id": "MW-C04",
+      "name": "Cardiac Premium",
+      "level": "Premium",
+      "price": 3999,
+      "category": "Cardiac care"
+    },
+    {
+      "id": "MW-G01",
+      "name": "Essential Wellness Pack",
+      "level": "Basic",
+      "price": 970,
+      "category": "General wellness"
+    },
+    {
+      "id": "MW-G02",
+      "name": "General Smart",
+      "level": "Standard",
+      "price": 1499,
+      "category": "General wellness"
+    },
+    {
+      "id": "MW-G03",
+      "name": "Advanced Wellness Pack",
+      "level": "Advanced",
+      "price": 3420,
+      "category": "General wellness"
+    },
+    {
+      "id": "MW-G04",
+      "name": "Ultimate Wellness Pack",
+      "level": "Premium",
+      "price": 5999,
+      "category": "General wellness"
+    },
+    {
+      "id": "MW-S01",
+      "name": "Anemia Check",
+      "level": "Basic",
+      "price": 1200,
+      "category": "Specialised care"
+    },
+    {
+      "id": "MW-S02",
+      "name": "Allergy Check – Basic",
+      "level": "Standard",
+      "price": 1250,
+      "category": "Specialised care"
+    },
+    {
+      "id": "MW-S03",
+      "name": "Thyroid Wellness Pack",
+      "level": "Advanced",
+      "price": 2430,
+      "category": "Specialised care"
+    },
+    {
+      "id": "MW-S04",
+      "name": "Vertigo Check",
+      "level": "Premium",
+      "price": 3500,
+      "category": "Specialised care"
+    },
+    {
+      "id": "MW-P01",
+      "name": "Executive Basic",
+      "level": "Basic",
+      "price": 2999,
+      "category": "Full body checkup"
+    },
+    {
+      "id": "MW-P02",
+      "name": "Executive Health Check",
+      "level": "Standard",
+      "price": 4999,
+      "category": "Full body checkup"
+    },
+    {
+      "id": "MW-P03",
+      "name": "Advanced Executive",
+      "level": "Advanced",
+      "price": 5999,
+      "category": "Full body checkup"
+    },
+    {
+      "id": "MW-P04",
+      "name": "Elite Full Body Check",
+      "level": "Premium",
+      "price": 6999,
+      "category": "Full body checkup"
+    }
+  ],
+  "tests": [
+    {
+      "id": "ML001",
+      "name": "CBP",
+      "price": 300,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML002",
+      "name": "Complete Hemogram",
+      "price": 400,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML003",
+      "name": "Hb",
+      "price": 100,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML004",
+      "name": "TC",
+      "price": 100,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML005",
+      "name": "TRBC",
+      "price": 100,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML006",
+      "name": "DC / WBC",
+      "price": 100,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML007",
+      "name": "ESR",
+      "price": 100,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML008",
+      "name": "Platelet Count",
+      "price": 100,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML009",
+      "name": "AEC",
+      "price": 150,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML010",
+      "name": "Peripheral Smear",
+      "price": 100,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML011",
+      "name": "BT",
+      "price": 70,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML012",
+      "name": "CT",
+      "price": 70,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML013",
+      "name": "PCV",
+      "price": 50,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML014",
+      "name": "MCV",
+      "price": 50,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML015",
+      "name": "MCH",
+      "price": 50,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML016",
+      "name": "MCHC",
+      "price": 50,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML017",
+      "name": "Direct Coombs Test",
+      "price": 400,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML018",
+      "name": "Indirect Coombs Test",
+      "price": 400,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML019",
+      "name": "Blood Group",
+      "price": 70,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML020",
+      "name": "Rh Group",
+      "price": 70,
+      "category": "Hematology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML021",
+      "name": "Stool Microscopy",
+      "price": 200,
+      "category": "Stool examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML022",
+      "name": "Concentration Method (Ova)",
+      "price": 150,
+      "category": "Stool examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML023",
+      "name": "Concentration Method (Cyst)",
+      "price": 150,
+      "category": "Stool examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML024",
+      "name": "Stool Occult Blood",
+      "price": 150,
+      "category": "Stool examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML025",
+      "name": "Reducing Substances",
+      "price": 150,
+      "category": "Stool examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML026",
+      "name": "Urine pH",
+      "price": 100,
+      "category": "Urine examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML027",
+      "name": "Appearance",
+      "price": 100,
+      "category": "Urine examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML028",
+      "name": "Specific Gravity",
+      "price": 100,
+      "category": "Urine examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML029",
+      "name": "Urine Proteins",
+      "price": 70,
+      "category": "Urine examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML030",
+      "name": "Urine Glucose",
+      "price": 70,
+      "category": "Urine examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML031",
+      "name": "Urine Microscopy",
+      "price": 100,
+      "category": "Urine examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML032",
+      "name": "Complete Urine Examination",
+      "price": 200,
+      "category": "Urine examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML033",
+      "name": "Bile Salts",
+      "price": 70,
+      "category": "Urine examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML034",
+      "name": "Bile Pigments",
+      "price": 70,
+      "category": "Urine examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML035",
+      "name": "Urine Ketone Bodies",
+      "price": 100,
+      "category": "Urine examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML036",
+      "name": "Urine Occult Blood",
+      "price": 100,
+      "category": "Urine examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML037",
+      "name": "Chyle Test",
+      "price": 125,
+      "category": "Urine examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML038",
+      "name": "Urine Pregnancy Test",
+      "price": 200,
+      "category": "Urine examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML039",
+      "name": "24 Hrs Urinary Protein",
+      "price": 350,
+      "category": "Urine examination",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML040",
+      "name": "Lipid panel — Complete Profile",
+      "price": 600,
+      "category": "Lipid panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML041",
+      "name": "Total Cholesterol",
+      "price": 150,
+      "category": "Lipid panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML042",
+      "name": "Triglycerides",
+      "price": 150,
+      "category": "Lipid panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML043",
+      "name": "HDL Cholesterol",
+      "price": 150,
+      "category": "Lipid panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML044",
+      "name": "LDL Cholesterol",
+      "price": 400,
+      "category": "Lipid panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML045",
+      "name": "VLDL Cholesterol",
+      "price": 150,
+      "category": "Lipid panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML046",
+      "name": "Electrolytes panel — Complete Profile",
+      "price": 500,
+      "category": "Electrolytes panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML047",
+      "name": "Sodium",
+      "price": 200,
+      "category": "Electrolytes panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML048",
+      "name": "Potassium",
+      "price": 200,
+      "category": "Electrolytes panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML049",
+      "name": "Chloride",
+      "price": 200,
+      "category": "Electrolytes panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML050",
+      "name": "Renal panel — Complete Profile",
+      "price": 800,
+      "category": "Renal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML051",
+      "name": "Blood Urea",
+      "price": 250,
+      "category": "Renal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML052",
+      "name": "Uric Acid",
+      "price": 250,
+      "category": "Renal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML053",
+      "name": "Serum Creatinine",
+      "price": 250,
+      "category": "Renal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML054",
+      "name": "Phosphorus",
+      "price": 250,
+      "category": "Renal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML055",
+      "name": "BUN",
+      "price": 250,
+      "category": "Renal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML056",
+      "name": "Liver panel — Complete Profile",
+      "price": 700,
+      "category": "Liver panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML057",
+      "name": "Bilirubin (Direct/Indirect)",
+      "price": 250,
+      "category": "Liver panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML058",
+      "name": "SGOT",
+      "price": 150,
+      "category": "Liver panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML059",
+      "name": "SGPT",
+      "price": 150,
+      "category": "Liver panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML060",
+      "name": "ALP",
+      "price": 150,
+      "category": "Liver panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML061",
+      "name": "Total Proteins",
+      "price": 200,
+      "category": "Liver panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML062",
+      "name": "A:G Ratio",
+      "price": 200,
+      "category": "Liver panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML063",
+      "name": "Gamma GGT",
+      "price": 250,
+      "category": "Liver panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML064",
+      "name": "Fasting Blood Sugar",
+      "price": 70,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML065",
+      "name": "Post Prandial Blood Sugar",
+      "price": 70,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML066",
+      "name": "Random Blood Sugar",
+      "price": 70,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML067",
+      "name": "Glucose Tolerance Test",
+      "price": 350,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML068",
+      "name": "HbA1c",
+      "price": 600,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML069",
+      "name": "CPK",
+      "price": 450,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML070",
+      "name": "CPK-MB",
+      "price": 450,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML071",
+      "name": "PT / INR",
+      "price": 300,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML072",
+      "name": "APTT",
+      "price": 250,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML073",
+      "name": "Amylase",
+      "price": 500,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML074",
+      "name": "Lipase",
+      "price": 800,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML075",
+      "name": "ADA",
+      "price": 700,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML076",
+      "name": "Serum Calcium",
+      "price": 250,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML077",
+      "name": "Serum Phosphorus",
+      "price": 250,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML078",
+      "name": "HOMA-IR",
+      "price": 1600,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML079",
+      "name": "D-Dimer",
+      "price": 1800,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML080",
+      "name": "Serum Ferritin",
+      "price": 1000,
+      "category": "Biochemistry",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML081",
+      "name": "Thyroid Profile",
+      "price": 600,
+      "category": "Hormonal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML082",
+      "name": "Free T3",
+      "price": 300,
+      "category": "Hormonal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML083",
+      "name": "Free T4",
+      "price": 300,
+      "category": "Hormonal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML084",
+      "name": "T3",
+      "price": 300,
+      "category": "Hormonal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML085",
+      "name": "T4",
+      "price": 300,
+      "category": "Hormonal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML086",
+      "name": "TSH",
+      "price": 350,
+      "category": "Hormonal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML087",
+      "name": "Beta HCG",
+      "price": 800,
+      "category": "Hormonal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML088",
+      "name": "LH",
+      "price": 700,
+      "category": "Hormonal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML089",
+      "name": "FSH",
+      "price": 700,
+      "category": "Hormonal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML090",
+      "name": "Prolactin",
+      "price": 700,
+      "category": "Hormonal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML091",
+      "name": "CA-125",
+      "price": 1000,
+      "category": "Hormonal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML092",
+      "name": "Anti-CCP",
+      "price": 2000,
+      "category": "Hormonal panel",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML093",
+      "name": "Vitamin B12 + D",
+      "price": 2000,
+      "category": "Vitamins",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML094",
+      "name": "Vitamin B12",
+      "price": 1200,
+      "category": "Vitamins",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML095",
+      "name": "Vitamin A",
+      "price": 4500,
+      "category": "Vitamins",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML096",
+      "name": "1,25 Dihydroxy Vitamin D",
+      "price": 3100,
+      "category": "Vitamins",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML097",
+      "name": "25 Hydroxy Vitamin D",
+      "price": 1400,
+      "category": "Vitamins",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML098",
+      "name": "Vitamin C",
+      "price": 4000,
+      "category": "Vitamins",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML099",
+      "name": "Vitamin E",
+      "price": 4500,
+      "category": "Vitamins",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML100",
+      "name": "Vitamin K",
+      "price": 5000,
+      "category": "Vitamins",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML101",
+      "name": "Zinc",
+      "price": 1600,
+      "category": "Vitamins",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML102",
+      "name": "CSF",
+      "price": 700,
+      "category": "Body fluids",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML103",
+      "name": "Synovial Fluid",
+      "price": 700,
+      "category": "Body fluids",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML104",
+      "name": "Pleural Fluid",
+      "price": 700,
+      "category": "Body fluids",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML105",
+      "name": "Ascitic Fluid",
+      "price": 700,
+      "category": "Body fluids",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML106",
+      "name": "Semen",
+      "price": 700,
+      "category": "Body fluids",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML107",
+      "name": "Blood Culture & Sensitivity",
+      "price": 1250,
+      "category": "Culture & sensitivity",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML108",
+      "name": "Urine Culture & Sensitivity",
+      "price": 1250,
+      "category": "Culture & sensitivity",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML109",
+      "name": "Stool Culture & Sensitivity",
+      "price": 1250,
+      "category": "Culture & sensitivity",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML110",
+      "name": "Pus Culture & Sensitivity",
+      "price": 1250,
+      "category": "Culture & sensitivity",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML111",
+      "name": "CSF Culture & Sensitivity",
+      "price": 1250,
+      "category": "Culture & sensitivity",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML112",
+      "name": "Semen Culture & Sensitivity",
+      "price": 1250,
+      "category": "Culture & sensitivity",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML113",
+      "name": "VDRL",
+      "price": 200,
+      "category": "Serology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML114",
+      "name": "TPHA",
+      "price": 200,
+      "category": "Serology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML115",
+      "name": "HBsAg",
+      "price": 200,
+      "category": "Serology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML116",
+      "name": "HIV",
+      "price": 300,
+      "category": "Serology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML117",
+      "name": "HCV",
+      "price": 300,
+      "category": "Serology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML118",
+      "name": "RA Factor",
+      "price": 350,
+      "category": "Serology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML119",
+      "name": "ASO",
+      "price": 350,
+      "category": "Serology",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML120",
+      "name": "C-Reactive Protein",
+      "price": 350,
+      "category": "Infections",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML121",
+      "name": "Widal Test",
+      "price": 200,
+      "category": "Infections",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML122",
+      "name": "Typhoid IgG/IgM",
+      "price": 300,
+      "category": "Infections",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML123",
+      "name": "Dengue IgG/IgM",
+      "price": 800,
+      "category": "Infections",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML124",
+      "name": "QBC MP/MF",
+      "price": 300,
+      "category": "Infections",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML125",
+      "name": "Mantoux Test",
+      "price": 150,
+      "category": "Infections",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML126",
+      "name": "Sputum for AFB",
+      "price": 250,
+      "category": "Infections",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML127",
+      "name": "Sputum Gram Stain",
+      "price": 250,
+      "category": "Infections",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML128",
+      "name": "Chikungunya IgM",
+      "price": 950,
+      "category": "Infections",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML129",
+      "name": "Leptospira",
+      "price": 950,
+      "category": "Infections",
+      "level": "Individual test"
+    },
+    {
+      "id": "ML130",
+      "name": "Serum Total IgE",
+      "price": 700,
+      "category": "Infections",
+      "level": "Individual test"
+    }
+  ]
+}
