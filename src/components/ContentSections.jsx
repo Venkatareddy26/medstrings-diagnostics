@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import Icon from "./Icon.jsx";
 import { Reveal } from "../hooks/useMotion.jsx";
 
@@ -6,9 +7,12 @@ export function HomeCollection() {
     <Reveal as="section" className="collection shell" id="home-collection">
       <div className="collection-visual">
         <img
-          src="/assets/lab-hero.png"
+          src="/assets/lab-hero.webp"
           alt="A gloved laboratory scientist handling a sample vial"
           loading="lazy"
+          width="1774"
+          height="887"
+          decoding="async"
         />
         <span className="visual-caption">
           <span data-icon="home">
@@ -223,13 +227,15 @@ export function Closing() {
   );
 }
 
-export function Footer() {
+export function Footer({ initialYear }) {
+  const [year, setYear] = useState(initialYear ?? new Date().getFullYear());
+  useEffect(() => setYear(new Date().getFullYear()), []);
   return (
     <Reveal as="footer" className="footer">
       <div className="shell footer-main">
         <a href="https://themedstrings.com/" aria-label="Medstrings home">
           <img
-            src="/assets/medstrings-logo.png"
+            src="/assets/medstrings-logo.webp"
             alt="Medstrings"
             width="174"
             height="55"
@@ -249,8 +255,8 @@ export function Footer() {
       </div>
       <div className="shell footer-bottom">
         <span>
-          © <span id="year">{new Date().getFullYear()}</span> Vihaan ehealth PVT
-          LTD. Powered by MEDSTRINGS.
+          © <span id="year">{year}</span> Vihaan ehealth PVT LTD. Powered by
+          MEDSTRINGS.
         </span>
         <span>M Lab & Diagnostics</span>
       </div>

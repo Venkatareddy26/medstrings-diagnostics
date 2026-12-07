@@ -1,14 +1,20 @@
 import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import App from "./App.jsx";
 import { MotionProvider } from "./hooks/useMotion.jsx";
 import "./styles/styles.css";
 import "./styles/polish.css";
+import "./styles/fonts.css";
 
-createRoot(document.getElementById("root")).render(
+const bootstrap = document.getElementById("page-data");
+const { catalogue, year } = bootstrap ? JSON.parse(bootstrap.textContent) : {};
+const root = document.getElementById("root");
+const app = (
   <StrictMode>
     <MotionProvider>
-      <App />
+      <App initialCatalogue={catalogue} initialYear={year} />
     </MotionProvider>
-  </StrictMode>,
+  </StrictMode>
 );
+if (root.hasChildNodes()) hydrateRoot(root, app);
+else createRoot(root).render(app);

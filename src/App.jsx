@@ -27,13 +27,14 @@ const validSelection = (value) =>
   Array.isArray(value) && value.every((id) => typeof id === "string");
 const validCentre = (value) => ["Bhimavaram", "Malkipuram"].includes(value);
 
-export default function App() {
-  const { data, loading, error } = useCatalogue();
+export default function App({ initialCatalogue, initialYear }) {
+  const { data, loading, error } = useCatalogue(initialCatalogue);
   const [filters, dispatch] = useReducer(filtersReducer, initialFilters);
   const [selection, setSelection] = usePersistentState(
     "medstrings-selection",
     [],
     validSelection,
+    "session",
   );
   const [centre, setCentre] = usePersistentState(
     "medstrings-centre",
@@ -149,7 +150,7 @@ export default function App() {
         <FAQ />
         <Closing />
       </main>
-      <Footer />
+      <Footer initialYear={initialYear} />
       <BookingDialogs
         modal={modal}
         item={detailItem}

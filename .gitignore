@@ -4,5 +4,8 @@ node_modules/
 tmp/
 .vercel/
 dist/
-.env.local
+.build-ssr/
+.env
+.env.*
+!.env.example
 *.log

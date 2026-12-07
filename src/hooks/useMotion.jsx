@@ -4,12 +4,11 @@ const MotionContext = createContext(false);
 export const useReducedMotion = () => useContext(MotionContext);
 
 export function MotionProvider({ children }) {
-  const [reduced, setReduced] = useState(
-    () => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
-  );
+  const [reduced, setReduced] = useState(false);
   useEffect(() => {
     const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
     const update = () => setReduced(preference.matches);
+    update();
     preference.addEventListener("change", update);
     return () => preference.removeEventListener("change", update);
   }, []);

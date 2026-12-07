@@ -1,12 +1,13 @@
 import { useEffect, useState } from "react";
 
-export default function useCatalogue() {
+export default function useCatalogue(initialCatalogue) {
   const [state, setState] = useState({
-    data: { packages: [], tests: [] },
-    loading: true,
+    data: initialCatalogue ?? { packages: [], tests: [] },
+    loading: !initialCatalogue,
     error: null,
   });
   useEffect(() => {
+    if (initialCatalogue) return;
     const controller = new AbortController();
     fetch("/catalogue.json", { signal: controller.signal })
       .then((response) => {
@@ -24,6 +25,6 @@ export default function useCatalogue() {
           setState((previous) => ({ ...previous, loading: false, error }));
       });
     return () => controller.abort();
-  }, []);
+  }, [initialCatalogue]);
   return state;
 }

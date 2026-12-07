@@ -116,9 +116,8 @@ function PackageCard({
   const [entering, setEntering] = useState(true);
   return (
     <article
-      className={`package-card ${entering && !reduced ? "card-enter" : ""}`}
+      className={`package-card card-delay-${delay} ${entering && !reduced ? "card-enter" : ""}`}
       data-level={item.level}
-      style={{ "--card-delay": `${delay}ms` }}
       onAnimationEnd={(event) => {
         if (event.target === event.currentTarget) setEntering(false);
       }}

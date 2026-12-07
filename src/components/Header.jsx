@@ -52,7 +52,7 @@ export default function Header({
           aria-label="Medstrings home"
         >
           <img
-            src="/assets/medstrings-logo.png"
+            src="/assets/medstrings-logo.webp"
             alt="Medstrings"
             width="174"
             height="55"

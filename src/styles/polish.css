@@ -8,7 +8,7 @@
 .header nav a:hover:after,.header nav a.active:after{transform:scaleX(1)}
 .location-button{border:0;border-radius:10px;background:#f0f6f9;transition:background .2s}.location-button:hover{background:#e0eef5}
 .hero-inner{min-height:610px;background:#eaf4f8;isolation:isolate}
-.hero-image{position:absolute;inset:0;z-index:-3;background:url('/assets/lab-hero.png') 62% center/cover;animation:image-settle 1.8s var(--ease) both}
+.hero-image{position:absolute;inset:0;z-index:-3;background:url('/assets/lab-hero.webp') 62% center/cover;animation:image-settle 1.8s var(--ease) both}
 .hero-inner:before{z-index:-2;background:linear-gradient(90deg,#edf6f9 0%,#edf6f9f2 30%,#edf6f98a 50%,#edf6f900 76%)}
 .hero-inner:after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(0deg,#cfe4ee80,transparent 28%)}
 .hero-copy{padding:61px 60px 150px;width:67%}h1{font-size:clamp(3rem,4.9vw,4.8rem);font-weight:600;letter-spacing:-4px;line-height:1.1;margin-top:22px}
@@ -30,7 +30,7 @@ h1 em:after{content:'';position:absolute;left:0;right:0;bottom:-4px;height:4px;b
 .feature-plus{margin-left:auto;color:var(--teal)}.feature-plus svg{width:18px;height:18px}
 .hero-bottom{left:60px;bottom:47px;gap:27px}.hero-bottom strong{font-size:2rem;letter-spacing:-1.5px;font-variant-numeric:tabular-nums;min-width:40px}
 .hero-copy>.eyebrow,.hero-copy>h1,.hero-copy>p,.hero-actions,.hero-trust{animation:rise-in .85s var(--ease) both}
-.hero-copy>h1{animation-delay:.1s}.hero-copy>p{animation-delay:.2s}.hero-actions{animation-delay:.3s}.hero-trust{animation-delay:.4s}
+.hero-copy>h1{animation:headline-in .6s var(--ease) both}.hero-copy>p{animation-delay:.2s}.hero-actions{animation-delay:.3s}.hero-trust{animation-delay:.4s}
 .search-panel{margin-top:-28px;transform:none;border-radius:17px;box-shadow:0 14px 40px #123f5e0d;transition:box-shadow .3s,border-color .3s}
 .search-panel:focus-within{border-color:#64a9c6;box-shadow:0 10px 36px #145b8615,0 0 0 4px #399fbe0a}
 .search-suggestions{margin-top:19px}.search-suggestions button{transition:color .2s,border-color .2s}.search-suggestions button:hover{color:var(--teal);border-color:var(--teal)}
@@ -78,7 +78,8 @@ body:has(dialog[open]) .selection-dock,body:has(dialog[open]) .back-top{visibili
 @keyframes rise-in{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 @keyframes rise-small{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:translateY(0)}}
 @keyframes fade-in{from{opacity:0}to{opacity:1}}
-@keyframes image-settle{from{opacity:.65;transform:scale(1.045)}to{opacity:1;transform:scale(1)}}
+@keyframes image-settle{from{transform:scale(1.045)}to{transform:scale(1)}}
+@keyframes headline-in{from{transform:translateY(12px)}to{transform:translateY(0)}}
 @keyframes underline-in{from{transform:rotate(-3deg) scaleX(0)}to{transform:rotate(-3deg) scaleX(1)}}
 @keyframes float-gently{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 @keyframes drawer-in{from{opacity:.6;transform:translateX(45px)}to{opacity:1;transform:translateX(0)}}
@@ -105,3 +106,11 @@ body:has(#selection-dock[hidden]) .back-top{bottom:25px}
 @media(max-width:760px){.filters #level-filter legend{display:none}.hero-actions .button{font-size:.875rem;padding-inline:12px;white-space:nowrap}}
 @media(max-width:440px){.hero-actions .button{font-size:.875rem;padding-inline:10px;white-space:nowrap}.hero-actions{gap:9px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.motion-ready .reveal-target:not(.is-visible){opacity:1;transform:none}.button:hover,.package-card:hover,.concern:hover{transform:none}}
+
+/* Stagger cards without inline styles, compatible with the CSP. */
+.card-delay-0{--card-delay:0ms}
+.card-delay-45{--card-delay:45ms}
+.card-delay-90{--card-delay:90ms}
+.card-delay-135{--card-delay:135ms}
+.card-delay-180{--card-delay:180ms}
+.card-delay-225{--card-delay:225ms}
