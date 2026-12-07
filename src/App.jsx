@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useReducer, useRef, useState } from "react";
+import { useEffect, useMemo, useReducer, useState } from "react";
 import Header from "./components/Header.jsx";
 import Hero from "./components/Hero.jsx";
 import HealthConcerns from "./components/HealthConcerns.jsx";
@@ -42,7 +42,6 @@ export default function App() {
   );
   const [modal, setModal] = useState(null);
   const [toast, setToast] = useState(null);
-  const toastId = useRef(0);
   const reduced = useReducedMotion();
   const { scrolled, showTop } = useScrollState();
   const allItems = useMemo(() => [...data.packages, ...data.tests], [data]);
@@ -71,7 +70,7 @@ export default function App() {
   }, [toast]);
 
   function notify(text) {
-    setToast({ text, id: ++toastId.current });
+    setToast({ text });
   }
   function scrollToCatalogue() {
     document
