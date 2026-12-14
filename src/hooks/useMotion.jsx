@@ -114,7 +114,7 @@ export function useActiveSection() {
       },
       { rootMargin: "-20% 0px -60% 0px", threshold: 0 },
     );
-    ["catalogue", "home-collection", "centres"].forEach((id) => {
+    ["catalogue", "memberships", "home-collection", "centres"].forEach((id) => {
       const section = document.getElementById(id);
       if (section) observer.observe(section);
     });

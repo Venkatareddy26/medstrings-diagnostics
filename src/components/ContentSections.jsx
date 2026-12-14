@@ -203,6 +203,16 @@ export function FAQ() {
             includes all 28 packages and their levels.
           </p>
         </details>
+        <details>
+          <summary>What are Pro Health memberships?</summary>
+          <p>
+            Medstrings offers LIVE for individuals, LIFE for families, GRADE for
+            students and ELITE for businesses.{" "}
+            <a href="#memberships">Compare the membership plans</a> and contact
+            our team to confirm eligibility, billing conditions and enrolment.
+            Catalogue prices do not automatically include membership discounts.
+          </p>
+        </details>
       </div>
     </Reveal>
   );
@@ -249,6 +259,7 @@ export function Footer({ initialYear }) {
         </p>
         <div>
           <a href="https://themedstrings.com/">Medstrings home</a>
+          <a href="#memberships">Pro Health memberships</a>
           <a href="#centres">Our centres</a>
           <a href="tel:+919491650505">Contact care team</a>
         </div>

@@ -11,6 +11,11 @@ assert.match(visibleHtml, /Essential Wellness Pack/);
 assert.match(visibleHtml, /28 wellness packages to explore/);
 assert.equal((visibleHtml.match(/class="package-card /g) ?? []).length, 6);
 assert.doesNotMatch(visibleHtml, /Loading packages/);
+assert.match(visibleHtml, /id="memberships"/);
+for (const plan of ["LIVE", "LIFE", "GRADE", "ELITE"]) {
+  assert.match(visibleHtml, new RegExp(`id="membership-${plan}"`));
+  assert.match(visibleHtml.replace(/<!--.*?-->/g, ""), new RegExp(`Enquire about ${plan}`));
+}
 assert.doesNotMatch(html, /\s(?:style|on\w+)=/i);
 assert.doesNotMatch(html, /fonts\.googleapis|fonts\.gstatic|\/src\/main/);
 const bootstrap = html.match(

@@ -111,6 +111,10 @@ export default function Hero({ query, onSearch, onShortcut }) {
           </button>
         ))}
       </div>
+      <a className="membership-jump" href="#memberships">
+        <Icon name="shield" /> Explore Pro Health memberships{" "}
+        <Icon name="arrow-right" />
+      </a>
     </section>
   );
 }

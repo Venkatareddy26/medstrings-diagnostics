@@ -49,3 +49,9 @@ Images use WebP; fonts are self-hosted. The catalogue is embedded safely in the 
 Vercel serves the site over HTTPS. vercel.json sets a same-origin Content Security Policy without unsafe-inline or unsafe-eval, blocks framing, restricts browser permissions and disables MIME sniffing. Preview uses the same security headers for local verification. Fingerprinted CSS/JS use immutable caching; catalogue and PDF prices revalidate. Keep canonical and sitemap URLs in sync if a custom domain is added.
 
 Before publishing changes, run npm test, npm run build and npm audit, then check npm run preview. Dependency audits only report known advisories; continue keeping dependencies and public rate cards current. Never place secrets in public files or VITE_ variables, which are delivered to visitors.
+
+## Pro Health memberships
+
+The LIVE, LIFE, GRADE and ELITE plans are based on the Pro Health Membership section of https://themedstrings.com/_home, checked on 14 December 2026. src/components/Memberships.jsx contains the displayed terms. LIVE, LIFE and GRADE amounts are qualifying bills, while ELITE is a prepaid fee. Membership enquiries include the visitor's selected centre and open WhatsApp without sending a message or taking payment. Catalogue totals remain the listed prices; the care team confirms any benefits.
+
+The original LIVE terms describe the extra-discount cycle as both a quarter and four months. The UI asks visitors to confirm that cycle with the team rather than inventing a duration. Recheck membership terms against the original homepage when updating offers.

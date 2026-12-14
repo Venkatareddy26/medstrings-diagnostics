@@ -3,6 +3,7 @@ import Header from "./components/Header.jsx";
 import Hero from "./components/Hero.jsx";
 import HealthConcerns from "./components/HealthConcerns.jsx";
 import Catalogue from "./components/Catalogue.jsx";
+import Memberships from "./components/Memberships.jsx";
 import BookingDialogs from "./components/BookingDialogs.jsx";
 import Icon from "./components/Icon.jsx";
 import {
@@ -145,6 +146,7 @@ export default function App({ initialCatalogue, initialYear }) {
           onDetails={(id) => setModal({ type: "details", id })}
           onSearch={search}
         />
+        <Memberships centre={centre} />
         <HomeCollection />
         <Centres />
         <FAQ />

@@ -65,6 +65,7 @@ export default function Header({
         <nav aria-label="Main navigation">
           {[
             ["catalogue", "Explore tests"],
+            ["memberships", "Memberships"],
             ["home-collection", "Home collection"],
             ["centres", "Our centres"],
           ].map(([id, label]) => (

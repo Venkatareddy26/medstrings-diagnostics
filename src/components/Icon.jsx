@@ -1,4 +1,5 @@
 const drawings = {
+  "arrow-right": <path d="M4 12h16m-6-6 6 6-6 6" />,
   search: (
     <>
       <circle cx="10.5" cy="10.5" r="6.5" />

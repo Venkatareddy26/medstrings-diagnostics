@@ -5,6 +5,7 @@ import { MotionProvider } from "./hooks/useMotion.jsx";
 import "./styles/styles.css";
 import "./styles/polish.css";
 import "./styles/fonts.css";
+import "./styles/memberships.css";
 
 const bootstrap = document.getElementById("page-data");
 const { catalogue, year } = bootstrap ? JSON.parse(bootstrap.textContent) : {};
