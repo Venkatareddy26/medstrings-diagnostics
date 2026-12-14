@@ -584,7 +584,15 @@
       "name": "Specific Gravity",
       "price": 100,
       "category": "Urine examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Urine Specific Gravity Test",
+        "sampleRequired": "Urine",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the concentration of urine. Helps assess hydration status and kidney function.",
+        "summary": "Checks how concentrated or diluted your urine is."
+      }
     },
     {
       "id": "ML029",
