@@ -940,56 +940,120 @@
       "name": "Liver panel — Complete Profile",
       "price": 700,
       "category": "Liver panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Complete Liver Profile (LFT)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "A group of blood tests used to evaluate liver health and function. It measures bilirubin, liver enzymes, proteins and other important parameters.",
+        "summary": "This test helps check how well your liver is working and can identify signs of liver damage or disease."
+      }
     },
     {
       "id": "ML057",
       "name": "Bilirubin (Direct/Indirect)",
       "price": 250,
       "category": "Liver panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Direct Bilirubin / Indirect Bilirubin Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures direct and indirect bilirubin levels in the blood. It helps evaluate jaundice and identify possible liver or blood-related problems.",
+        "summary": "This test helps find the cause of yellowing of the eyes or skin (jaundice)."
+      }
     },
     {
       "id": "ML058",
       "name": "SGOT",
       "price": 150,
       "category": "Liver panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "SGOT (Serum Glutamic-Oxaloacetic Transaminase) / AST",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the AST enzyme found in the liver, heart and muscles. Increased levels may indicate tissue or liver cell damage.",
+        "summary": "This test helps detect possible liver or muscle cell damage."
+      }
     },
     {
       "id": "ML059",
       "name": "SGPT",
       "price": 150,
       "category": "Liver panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "SGPT (Serum Glutamic-Pyruvic Transaminase) / ALT",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the ALT enzyme, which is mainly found in liver cells. Increased levels may indicate liver inflammation or damage.",
+        "summary": "This test helps check for possible liver damage or inflammation."
+      }
     },
     {
       "id": "ML060",
       "name": "ALP",
       "price": 150,
       "category": "Liver panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "ALP (Alkaline Phosphatase)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures alkaline phosphatase, an enzyme found mainly in the liver, bile ducts and bones. It helps investigate liver and bone disorders.",
+        "summary": "This test helps doctors check for possible problems involving the liver, bile ducts or bones."
+      }
     },
     {
       "id": "ML061",
       "name": "Total Proteins",
       "price": 200,
       "category": "Liver panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Total Protein",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the total amount of albumin and globulin proteins in the blood. It helps assess liver function, nutritional status and certain kidney conditions.",
+        "summary": "This test checks the amount of protein in your blood and helps assess your general health."
+      }
     },
     {
       "id": "ML062",
       "name": "A:G Ratio",
       "price": 200,
       "category": "Liver panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Albumin/Globulin (A:G) Ratio",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the ratio between albumin and globulin proteins in the blood. Abnormal results may be associated with liver, kidney or immune-related conditions.",
+        "summary": "This test compares two types of blood proteins to help assess liver function and overall health."
+      }
     },
     {
       "id": "ML063",
       "name": "Gamma GGT",
       "price": 250,
       "category": "Liver panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Gamma-Glutamyl Transferase (GGT)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the GGT enzyme, which is mainly found in the liver and bile ducts. Increased levels may indicate liver or bile duct problems.",
+        "summary": "This test helps identify possible liver or bile duct problems."
+      }
     },
     {
       "id": "ML064",
