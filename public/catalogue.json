@@ -1521,42 +1521,90 @@
       "name": "Blood Culture & Sensitivity",
       "price": 1250,
       "category": "Culture & sensitivity",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Blood Culture and Sensitivity",
+        "sampleRequired": "Blood",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "This test detects bacteria or fungi in the blood and identifies which antibiotics may be effective against the detected organism.",
+        "summary": "This test checks for infections in the bloodstream and helps doctors choose the appropriate antibiotic."
+      }
     },
     {
       "id": "ML108",
       "name": "Urine Culture & Sensitivity",
-      "price": 1250,
+      "price": 1000,
       "category": "Culture & sensitivity",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Urine Culture and Sensitivity",
+        "sampleRequired": "Urine (Midstream Clean-Catch Sample)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "This test detects bacteria causing urinary tract infections (UTIs) and identifies suitable antibiotics to treat the infection.",
+        "summary": "This test checks whether you have a urine infection and helps identify the right medicine."
+      }
     },
     {
       "id": "ML109",
       "name": "Stool Culture & Sensitivity",
-      "price": 1250,
+      "price": 1000,
       "category": "Culture & sensitivity",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Stool Culture and Sensitivity",
+        "sampleRequired": "Stool",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "This test detects disease-causing bacteria in stool and helps identify suitable antibiotics when required.",
+        "summary": "This test checks for bacterial infections in the intestines that may cause diarrhoea or stomach problems."
+      }
     },
     {
       "id": "ML110",
       "name": "Pus Culture & Sensitivity",
-      "price": 1250,
+      "price": 1000,
       "category": "Culture & sensitivity",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Pus Culture and Sensitivity",
+        "sampleRequired": "Pus or Wound Swab",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes) – Sample collection may require a healthcare professional.",
+        "info": "This test identifies bacteria present in pus or infected wounds and determines which antibiotics may be effective.",
+        "summary": "This test helps find the bacteria causing a wound infection and guides treatment."
+      }
     },
     {
       "id": "ML111",
       "name": "CSF Culture & Sensitivity",
-      "price": 1250,
+      "price": 1000,
       "category": "Culture & sensitivity",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Cerebrospinal Fluid (CSF) Culture and Sensitivity",
+        "sampleRequired": "Cerebrospinal Fluid (CSF)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes) – Collection must be performed by a qualified healthcare professional.",
+        "info": "This test detects bacteria or other microorganisms in cerebrospinal fluid and helps identify effective antimicrobial treatment.",
+        "summary": "This test checks for infection in the fluid surrounding the brain and spinal cord."
+      }
     },
     {
       "id": "ML112",
       "name": "Semen Culture & Sensitivity",
-      "price": 1250,
+      "price": 1000,
       "category": "Culture & sensitivity",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Semen Culture and Sensitivity",
+        "sampleRequired": "Semen",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes) – Follow the laboratory's sterile collection and transport instructions.",
+        "info": "This test detects microorganisms in semen and helps identify suitable antibiotics if an infection is present.",
+        "summary": "This test checks for possible bacterial infection in semen and helps guide treatment."
+      }
     },
     {
       "id": "ML113",
