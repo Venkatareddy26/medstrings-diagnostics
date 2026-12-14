@@ -65,3 +65,5 @@ On 14 December 2026, 23 existing hematology/stool tests received supplied sample
 The supplied CT record is incomplete and contains duplicate BT text, so CT remains unchanged. Reticulocyte Count and Stool Analysis await test codes before being added; do not assign the pasted list's sequence numbers as catalogue codes. Existing Rh Group remains separate from Blood Group. Downloadable PDFs retain the original rate cards and are labelled accordingly; catalogue prices include the supplied updates.
 
 Urine Appearance details were also supplied on 14 December 2026 and added to the existing ML027 record at ₹100. The separately supplied combined Urine Albumin & Glucose test at ₹150 awaits clarification, since the catalogue currently has separate protein and glucose tests.
+
+Further supplied details were applied to Serum Ferritin (ML080, ₹1,000) and Serum Phosphorus (ML077, updated to ₹350). The separate renal-panel Phosphorus entry (ML054) remains unchanged. Serum Iron–TIBC (₹1,200) and Serum Folate (₹1,500) await test codes before being added. Their supplied fasting guidance is respectively "Yes (8–12 hours, preferably morning)" and "As advised by the laboratory".

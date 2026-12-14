@@ -1013,9 +1013,17 @@
     {
       "id": "ML077",
       "name": "Serum Phosphorus",
-      "price": 250,
+      "price": 350,
       "category": "Biochemistry",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Serum Phosphorus Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures phosphorus levels in the blood. Helps evaluate bone health, kidney function and mineral balance.",
+        "summary": "Checks phosphorus levels important for healthy bones and body functions."
+      }
     },
     {
       "id": "ML078",
@@ -1036,7 +1044,15 @@
       "name": "Serum Ferritin",
       "price": 1000,
       "category": "Biochemistry",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Serum Ferritin Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures ferritin, a protein that stores iron in the body. Helps evaluate iron deficiency and iron overload.",
+        "summary": "Checks the amount of stored iron in your body."
+      }
     },
     {
       "id": "ML081",
