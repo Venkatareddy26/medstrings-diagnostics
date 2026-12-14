@@ -142,6 +142,7 @@ export default function App({ initialCatalogue, initialYear }) {
           state={filters}
           dispatch={dispatch}
           selected={selection}
+          centre={centre}
           onToggle={toggleItem}
           onDetails={(id) => setModal({ type: "details", id })}
           onSearch={search}

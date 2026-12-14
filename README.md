@@ -42,6 +42,8 @@ The connected GitHub main branch deploys automatically. Vercel runs npm ci follo
 
 Selected test IDs are stored in sessionStorage for the current browser tab, so test interests are not retained indefinitely. Existing saved selections are migrated from localStorage. Only the preferred centre remains in localStorage. No patient details are collected. Booking links start a call or prepare a WhatsApp enquiry; appointments are confirmed by the care team. Animations respect reduced-motion preferences.
 
+Test/package cards, detail dialogs and the selection drawer offer WhatsApp booking and enquiry links to +91 94916 50505. Booking and enquiry messages use different wording and include item names, codes, listed prices, estimated totals and the selected centre. Links prepare messages; visitors must press Send in WhatsApp, and the care team confirms appointments. Home sample collection continues to use the separate EHR booking page.
+
 ## Performance and security
 
 Images use WebP; fonts are self-hosted. The catalogue is embedded safely in the generated HTML to avoid an additional initial data request. Pages remain readable without JavaScript; the downloadable rate cards and phone links provide a fallback for interactive features.

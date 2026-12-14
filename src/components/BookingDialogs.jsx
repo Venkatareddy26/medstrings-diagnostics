@@ -2,7 +2,7 @@ import Dialog from "./Dialog.jsx";
 import Icon from "./Icon.jsx";
 import { enquiryUrl, money, selectionTotal } from "../lib/catalogue.js";
 
-function Details({ item, selected, onToggle }) {
+function Details({ item, selected, centre, onToggle }) {
   if (!item) return null;
   const isPackage = item.id.startsWith("MW");
   return (
@@ -40,8 +40,21 @@ function Details({ item, selected, onToggle }) {
       >
         {selected ? "Remove from selection" : "Add to selection"}
       </button>
-      <a className="button outline" href="tel:+919491650505">
-        Ask our care team
+      <a
+        className="button whatsapp-button"
+        href={enquiryUrl([item], centre, "booking")}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Book {isPackage ? "package" : "test"} on WhatsApp
+      </a>
+      <a
+        className="button outline"
+        href={enquiryUrl([item], centre)}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Enquire on WhatsApp
       </a>
       <p className="drawer-note">
         Listed price from the Medstrings{" "}
@@ -100,17 +113,23 @@ function Selection({ items, centre, onToggle, onClose }) {
         Ready for your next step? Contact the Medstrings care team to confirm
         availability, any collection charges and your appointment.
       </p>
-      <a className="button primary" href="tel:+919491650505">
-        Call to book · 94916 50505
+      <a
+        className="button primary"
+        id="whatsapp-booking"
+        href={enquiryUrl(items, centre, "booking")}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Book on WhatsApp
       </a>
       <a
         className="button whatsapp-button"
         id="whatsapp-enquiry"
         href={enquiryUrl(items, centre)}
         target="_blank"
-        rel="noopener"
+        rel="noopener noreferrer"
       >
-        Continue on WhatsApp
+        Enquire on WhatsApp
       </a>
       <p className="drawer-note">
         This starts an enquiry. No payment is taken here, and an appointment is
@@ -144,6 +163,7 @@ export default function BookingDialogs({
         <Details
           item={item}
           selected={item ? selected.includes(item.id) : false}
+          centre={centre}
           onToggle={onToggle}
         />
       </Dialog>

@@ -113,12 +113,13 @@ export function selectionTotal(items) {
   return items.reduce((total, item) => total + item.price, 0);
 }
 
-export function enquiryUrl(items, centre) {
+export function enquiryUrl(items, centre, intent = "enquiry") {
+  const booking = intent === "booking";
   const message =
-    `Hello Medstrings, I would like to enquire about booking at ${centre}:\n\n` +
+    `Hello Medstrings, I would like to ${booking ? "book" : "enquire about"} the following at ${centre}:\n\n` +
     items
       .map((item) => `${item.name} (${item.id}) — ${money(item.price)}`)
       .join("\n") +
-    `\n\nEstimated total: ${money(selectionTotal(items))}. Please confirm availability, preparation and collection options.`;
+    `\n\nEstimated total: ${money(selectionTotal(items))}. Please confirm availability, preparation and collection options${booking ? ", and my appointment" : ""}.`;
   return "https://wa.me/919491650505?text=" + encodeURIComponent(message);
 }

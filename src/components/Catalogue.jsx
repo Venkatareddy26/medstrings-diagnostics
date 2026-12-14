@@ -5,6 +5,7 @@ import { Reveal, useReducedMotion } from "../hooks/useMotion.jsx";
 import {
   categories,
   categoryIcons,
+  enquiryUrl,
   filterCatalogue,
   money,
   packageLevels,
@@ -108,6 +109,7 @@ function PackageCard({
   item,
   isPackage,
   selected,
+  centre,
   onToggle,
   onDetails,
   delay,
@@ -152,6 +154,25 @@ function PackageCard({
           <span className="add-label">{selected ? "Added" : "Add"}</span>
         </button>
       </div>
+      <div className="card-whatsapp-actions">
+        <a
+          className="card-book-link"
+          href={enquiryUrl([item], centre, "booking")}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Book ${item.name} on WhatsApp`}
+        >
+          <Icon name="message" /> Book {isPackage ? "package" : "test"}
+        </a>
+        <a
+          href={enquiryUrl([item], centre)}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Enquire about ${item.name} on WhatsApp`}
+        >
+          Enquire <Icon name="arrow-right" />
+        </a>
+      </div>
     </article>
   );
 }
@@ -163,6 +184,7 @@ export default function Catalogue({
   state,
   dispatch,
   selected,
+  centre,
   onToggle,
   onDetails,
   onSearch,
@@ -328,6 +350,7 @@ export default function Catalogue({
                       item={item}
                       isPackage={isPackage}
                       selected={selected.includes(item.id)}
+                      centre={centre}
                       onToggle={onToggle}
                       onDetails={onDetails}
                       delay={

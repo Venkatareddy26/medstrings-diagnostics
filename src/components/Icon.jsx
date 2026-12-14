@@ -1,4 +1,7 @@
 const drawings = {
+  message: (
+    <path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5ZM8 9h8M8 13h5" />
+  ),
   "arrow-right": <path d="M4 12h16m-6-6 6 6-6 6" />,
   search: (
     <>

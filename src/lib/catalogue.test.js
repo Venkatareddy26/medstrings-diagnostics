@@ -107,3 +107,26 @@ test("show more extends the visible limit and an unknown search has no matches",
     [],
   );
 });
+
+test("booking and enquiry WhatsApp links use distinct messages for the same selected test", () => {
+  const testItem = data.tests.find((item) => item.id === "ML068");
+  const original = structuredClone(testItem);
+  for (const centre of ["Bhimavaram", "Malkipuram"]) {
+    const booking = new URL(enquiryUrl([testItem], centre, "booking"));
+    const enquiry = new URL(enquiryUrl([testItem], centre));
+    for (const url of [booking, enquiry]) {
+      assert.equal(url.origin, "https://wa.me");
+      assert.equal(url.pathname, "/919491650505");
+      assert.match(url.searchParams.get("text"), /HbA1c \(ML068\) — ₹600/);
+      assert.ok(url.searchParams.get("text").includes(centre));
+    }
+    assert.match(booking.searchParams.get("text"), /I would like to book/);
+    assert.match(booking.searchParams.get("text"), /confirm.*my appointment/);
+    assert.match(
+      enquiry.searchParams.get("text"),
+      /I would like to enquire about/,
+    );
+    assert.doesNotMatch(enquiry.searchParams.get("text"), /my appointment/);
+  }
+  assert.deepEqual(testItem, original);
+});
