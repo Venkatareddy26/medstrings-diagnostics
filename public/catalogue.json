@@ -689,7 +689,15 @@
       "name": "Urine Ketone Bodies",
       "price": 100,
       "category": "Urine examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Urine Ketone Bodies Test",
+        "sampleRequired": "Urine",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Detects ketones in urine, which may appear when the body uses fat for energy. Helps monitor diabetes and metabolic conditions.",
+        "summary": "Checks for ketones in your urine."
+      }
     },
     {
       "id": "ML036",
