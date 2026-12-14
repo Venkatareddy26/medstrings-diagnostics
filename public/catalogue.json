@@ -1219,70 +1219,150 @@
       "name": "Thyroid Profile",
       "price": 600,
       "category": "Hormonal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Total Thyroid Profile (T3, T4, TSH)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures total T3, total T4 and TSH levels to evaluate thyroid gland function. It helps detect conditions such as hypothyroidism and hyperthyroidism.",
+        "summary": "This test checks whether your thyroid gland is producing the right amount of hormones."
+      }
     },
     {
       "id": "ML082",
       "name": "Free T3",
       "price": 300,
       "category": "Hormonal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Free T3 (Free Triiodothyronine)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the unbound, active form of the T3 thyroid hormone. It helps evaluate thyroid function.",
+        "summary": "This test checks the active thyroid hormone level in your blood."
+      }
     },
     {
       "id": "ML083",
       "name": "Free T4",
       "price": 300,
       "category": "Hormonal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Free T4 (Free Thyroxine)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the unbound form of thyroxine hormone produced by the thyroid gland. It helps assess thyroid function.",
+        "summary": "This test helps check whether your thyroid hormone level is normal."
+      }
     },
     {
       "id": "ML084",
       "name": "T3",
       "price": 300,
       "category": "Hormonal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Total T3 (Triiodothyronine)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the total amount of T3 hormone in the blood, including bound and unbound forms. It helps evaluate thyroid activity.",
+        "summary": "This test checks the level of T3 thyroid hormone in your blood."
+      }
     },
     {
       "id": "ML085",
       "name": "T4",
       "price": 300,
       "category": "Hormonal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Total T4 (Thyroxine)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the total amount of T4 hormone in the blood. It is used to assess thyroid gland function.",
+        "summary": "This test checks the amount of T4 hormone produced by your thyroid gland."
+      }
     },
     {
       "id": "ML086",
       "name": "TSH",
-      "price": 350,
+      "price": 400,
       "category": "Hormonal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Thyroid Stimulating Hormone (TSH)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures TSH, a hormone produced by the pituitary gland that controls thyroid hormone production. It is commonly used to screen for thyroid disorders.",
+        "summary": "This test helps determine whether your thyroid gland is working properly."
+      }
     },
     {
       "id": "ML087",
       "name": "Beta HCG",
       "price": 800,
       "category": "Hormonal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Beta Human Chorionic Gonadotropin (β-hCG)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the beta-hCG hormone, which increases during pregnancy. It is commonly used to detect and monitor pregnancy.",
+        "summary": "This blood test helps detect pregnancy by measuring the pregnancy hormone."
+      }
     },
     {
       "id": "ML088",
       "name": "LH",
       "price": 700,
       "category": "Hormonal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Luteinizing Hormone (LH)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures LH, a hormone that regulates ovulation in women and testosterone production in men. It helps evaluate reproductive and hormonal function.",
+        "summary": "This test checks a hormone involved in fertility and reproductive health."
+      }
     },
     {
       "id": "ML089",
       "name": "FSH",
       "price": 700,
       "category": "Hormonal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Follicle Stimulating Hormone (FSH)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures FSH, a hormone involved in egg development in women and sperm production in men. It helps assess reproductive health.",
+        "summary": "This test helps evaluate fertility and reproductive hormone levels."
+      }
     },
     {
       "id": "ML090",
       "name": "Prolactin",
-      "price": 700,
+      "price": 800,
       "category": "Hormonal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Prolactin",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures prolactin, a hormone produced by the pituitary gland. Abnormal levels may be associated with menstrual irregularities, fertility problems and breast milk production.",
+        "summary": "This test checks the hormone responsible for milk production and helps investigate certain reproductive problems."
+      }
     },
     {
       "id": "ML091",
@@ -1682,6 +1762,38 @@
         "homeSample": "Available (Yes)",
         "info": "Measures NT-proBNP, a substance released by the heart when it is under increased pressure or strain. It is used to help evaluate heart failure.",
         "summary": "This test helps doctors assess whether the heart is under stress or may not be pumping blood effectively"
+      }
+    },
+    {
+      "id": "progesterone",
+      "code": null,
+      "name": "Progesterone",
+      "price": 800,
+      "category": "Hormonal panel",
+      "level": "Individual test",
+      "details": {
+        "testName": "Progesterone",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures progesterone, a hormone involved in the menstrual cycle and maintenance of pregnancy. It is commonly used to assess ovulation and reproductive health.",
+        "summary": "This test checks a hormone that supports the menstrual cycle and pregnancy."
+      }
+    },
+    {
+      "id": "random-cortisol",
+      "code": null,
+      "name": "Cortisol - Random",
+      "price": 1000,
+      "category": "Hormonal panel",
+      "level": "Individual test",
+      "details": {
+        "testName": "Random Cortisol",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures cortisol, a hormone produced by the adrenal glands. It helps evaluate adrenal gland function and certain hormonal disorders.",
+        "summary": "This test checks your body's stress hormone level and helps assess adrenal gland function."
       }
     }
   ]
