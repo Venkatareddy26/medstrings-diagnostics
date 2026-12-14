@@ -599,7 +599,15 @@
       "name": "Urine Proteins",
       "price": 70,
       "category": "Urine examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Urine Protein Test",
+        "sampleRequired": "Urine",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Detects protein in urine. Helps identify possible kidney damage or kidney-related conditions.",
+        "summary": "Checks for abnormal protein levels in your urine."
+      }
     },
     {
       "id": "ML030",
