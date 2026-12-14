@@ -30,7 +30,7 @@ Regression tests cover searching, combined filters, catalogue tabs, selection to
 - src/hooks/: catalogue loading, browser storage and accessible animation hooks.
 - src/lib/catalogue.js: filtering, search, state transitions and enquiry helpers.
 - src/styles/: responsive styling and animation styles.
-- public/catalogue.json: original package/test names, codes and prices in INR.
+- public/catalogue.json: package/test names, codes, prices in INR and supplied test details.
 - public/assets/: images, favicon and downloadable rate cards.
 - public/fonts/: locally hosted fonts and their OFL license notices.
 - index.html: Vite HTML entry point and page metadata.
@@ -57,3 +57,9 @@ Before publishing changes, run npm test, npm run build and npm audit, then check
 The LIVE, LIFE, GRADE and ELITE plans are based on the Pro Health Membership section of https://themedstrings.com/_home, checked on 14 December 2026. src/components/Memberships.jsx contains the displayed terms. LIVE, LIFE and GRADE amounts are qualifying bills, while ELITE is a prepaid fee. Membership enquiries include the visitor's selected centre and open WhatsApp without sending a message or taking payment. Catalogue totals remain the listed prices; the care team confirms any benefits.
 
 The original LIVE terms describe the extra-discount cycle as both a quarter and four months. The UI asks visitors to confirm that cycle with the team rather than inventing a duration. Recheck membership terms against the original homepage when updating offers.
+
+## Supplied test details
+
+On 14 December 2026, 23 existing hematology/stool tests received supplied sample requirements, fasting and home collection availability, descriptions and patient summaries. Seven prices were updated to match the supplied text: ESR ₹150, Platelet Count ₹200, AEC ₹200, and PCV/MCV/MCH/MCHC ₹100 each. Full test names are searchable. WhatsApp sender names and timestamps are excluded from public data.
+
+The supplied CT record is incomplete and contains duplicate BT text, so CT remains unchanged. Reticulocyte Count and Stool Analysis await test codes before being added; do not assign the pasted list's sequence numbers as catalogue codes. Existing Rh Group remains separate from Blood Group. Downloadable PDFs retain the original rate cards and are labelled accordingly; catalogue prices include the supplied updates.

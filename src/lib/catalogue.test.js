@@ -125,3 +125,53 @@ test("booking enquiry uses the confirmed WhatsApp number and selected centre", (
   }
   assert.deepEqual(testItem, original);
 });
+
+test("full test names are searchable and supplied details retain their corresponding codes", () => {
+  const result = filterCatalogue(
+    data,
+    filters({ tab: "tests", query: "Total Red Blood Cell Count" }),
+  );
+  assert.equal(result.length, 1);
+  assert.equal(result[0].id, "ML005");
+  assert.equal(result[0].details.sampleRequired, "Blood (EDTA)");
+  assert.equal(result[0].details.fastingRequired, "No");
+  assert.equal(result[0].details.homeSample, "Available (Yes)");
+  assert.equal(
+    data.tests.find((item) => item.id === "ML012").details,
+    undefined,
+  );
+});
+
+test("supplied price updates flow through filters and booking enquiries without chat metadata", () => {
+  const updated = {
+    ML007: 150,
+    ML008: 200,
+    ML009: 200,
+    ML013: 100,
+    ML014: 100,
+    ML015: 100,
+    ML016: 100,
+  };
+  for (const [id, price] of Object.entries(updated)) {
+    const item = data.tests.find((entry) => entry.id === id);
+    assert.equal(item.price, price);
+    assert.ok(item.details.info);
+    assert.equal(
+      filterCatalogue(data, filters({ tab: "tests", query: id }))[0].price,
+      price,
+    );
+  }
+  const items = ["ML007", "ML008", "ML009"].map((id) =>
+    data.tests.find((item) => item.id === id),
+  );
+  assert.equal(selectionTotal(items), 550);
+  assert.match(
+    new URL(enquiryUrl(items, "Bhimavaram")).searchParams.get("text"),
+    /Estimated total: ₹550/,
+  );
+  assert.equal(data.tests.filter((item) => item.details).length, 23);
+  assert.doesNotMatch(
+    JSON.stringify(data),
+    /Bharath|Entrolabs|\[12\/14|12:26|12:27/,
+  );
+});

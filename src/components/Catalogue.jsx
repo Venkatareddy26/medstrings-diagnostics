@@ -218,7 +218,7 @@ export default function Catalogue({
             rel="noopener"
           >
             <Icon name="download" /> Download{" "}
-            {isPackage ? "package list" : "test price list"}
+            {isPackage ? "package list" : "original test price list"}
           </a>
         </Reveal>
         <div className="catalogue-toolbar">
@@ -377,8 +377,8 @@ export default function Catalogue({
               </button>
             </div>
             <p className="rate-note">
-              Prices as listed in the Medstrings rate cards. Confirm test
-              inclusions, preparation and availability with our care team.
+              Listed prices are in INR. Confirm test inclusions, preparation and
+              availability with our care team.
             </p>
           </div>
         </div>

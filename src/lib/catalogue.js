@@ -21,7 +21,13 @@ export const initialFilters = {
 };
 
 export function matches(item, query) {
-  const text = [item.name, item.category, item.id, item.level]
+  const text = [
+    item.name,
+    item.details?.testName,
+    item.category,
+    item.id,
+    item.level,
+  ]
     .join(" ")
     .toLowerCase();
   return query

@@ -10,22 +10,40 @@ function Details({ item, selected, centre, onToggle }) {
       <span className="drawer-eyebrow">
         {isPackage ? "Wellness package" : "Diagnostic test"} · {item.id}
       </span>
-      <h2 className="detail-name">{item.name}</h2>
+      <h2 className="detail-name">{item.details?.testName || item.name}</h2>
       <div className="detail-meta">
         <span className="detail-category">{item.category}</span>
         <span>{item.level}</span>
       </div>
       <div className="detail-price">{money(item.price)}</div>
+      {item.details && (
+        <dl className="test-facts">
+          <div>
+            <dt>Sample required</dt>
+            <dd>{item.details.sampleRequired}</dd>
+          </div>
+          <div>
+            <dt>Fasting required</dt>
+            <dd>{item.details.fastingRequired}</dd>
+          </div>
+          <div>
+            <dt>Home sample collection</dt>
+            <dd>{item.details.homeSample}</dd>
+          </div>
+        </dl>
+      )}
       <div className="detail-info">
         <strong>
-          {isPackage
-            ? "A health check chosen around you."
-            : "Know before your appointment."}
+          {item.details?.summary ||
+            (isPackage
+              ? "A health check chosen around you."
+              : "Know before your appointment.")}
         </strong>
         <p>
-          {isPackage
-            ? "This package is part of the Medstrings MW wellness series. Our care team can walk you through the tests included and help you decide whether it meets your needs."
-            : "Our care team can confirm sample requirements, preparation and availability for this test."}
+          {item.details?.info ||
+            (isPackage
+              ? "This package is part of the Medstrings MW wellness series. Our care team can walk you through the tests included and help you decide whether it meets your needs."
+              : "Our care team can confirm sample requirements, preparation and availability for this test.")}
         </p>
       </div>
       <p className="drawer-note">
@@ -49,9 +67,8 @@ function Details({ item, selected, centre, onToggle }) {
         Enquire
       </a>
       <p className="drawer-note">
-        Listed price from the Medstrings{" "}
-        {isPackage ? "wellness package" : "test"} rate card. Your booking is
-        confirmed directly by the care team.
+        Listed Medstrings {isPackage ? "wellness package" : "test"} price. Your
+        booking is confirmed directly by the care team.
       </p>
     </div>
   );

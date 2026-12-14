@@ -203,77 +203,165 @@
       "name": "CBP",
       "price": 300,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "CBP (Complete Blood Picture)",
+        "sampleRequired": "Blood (EDTA)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures hemoglobin, RBC, WBC, platelets and other blood parameters. Helps detect anemia, infections and blood disorders.",
+        "summary": "A routine blood test to check your overall blood health."
+      }
     },
     {
       "id": "ML002",
       "name": "Complete Hemogram",
       "price": 400,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Complete Hemogram",
+        "sampleRequired": "Blood (EDTA)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Evaluates red blood cells, white blood cells, hemoglobin, platelets and RBC indices. Helps identify anemia and infections.",
+        "summary": "A comprehensive test to assess your blood health."
+      }
     },
     {
       "id": "ML003",
       "name": "Hb",
       "price": 100,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Hemoglobin (HB) Test",
+        "sampleRequired": "Blood (EDTA)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures hemoglobin levels in the blood. Helps detect anemia and assess oxygen-carrying capacity.",
+        "summary": "Checks the hemoglobin level in your blood."
+      }
     },
     {
       "id": "ML004",
       "name": "TC",
       "price": 100,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Total WBC Count",
+        "sampleRequired": "Blood (EDTA)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the total number of white blood cells in the blood. Helps identify infections and inflammation.",
+        "summary": "Checks your body's infection-fighting cells."
+      }
     },
     {
       "id": "ML005",
       "name": "TRBC",
       "price": 100,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Total Red Blood Cell Count (TRBC)",
+        "sampleRequired": "Blood (EDTA)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the total number of red blood cells in the blood. Helps evaluate anemia and other blood-related conditions.",
+        "summary": "Checks the number of red blood cells in your body."
+      }
     },
     {
       "id": "ML006",
       "name": "DC / WBC",
       "price": 100,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Differential WBC Count",
+        "sampleRequired": "Blood (EDTA)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures different types of white blood cells, including neutrophils, lymphocytes and eosinophils. Helps evaluate infections and allergic conditions.",
+        "summary": "Checks the different types of infection-fighting white blood cells."
+      }
     },
     {
       "id": "ML007",
       "name": "ESR",
-      "price": 100,
+      "price": 150,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "ESR Test",
+        "sampleRequired": "Blood",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures how quickly red blood cells settle in a test tube. Helps identify inflammation in the body.",
+        "summary": "Helps detect signs of inflammation."
+      }
     },
     {
       "id": "ML008",
       "name": "Platelet Count",
-      "price": 100,
+      "price": 200,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Platelet Count Test",
+        "sampleRequired": "Blood (EDTA)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the number of platelets in the blood. Helps evaluate bleeding and clotting-related conditions.",
+        "summary": "Checks the blood components responsible for clotting."
+      }
     },
     {
       "id": "ML009",
       "name": "AEC",
-      "price": 150,
+      "price": 200,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Absolute Eosinophil Count (AEC)",
+        "sampleRequired": "Blood (EDTA)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the absolute number of eosinophils in the blood. Helps evaluate allergic conditions and parasitic infections.",
+        "summary": "Helps identify allergies and certain parasitic infections."
+      }
     },
     {
       "id": "ML010",
       "name": "Peripheral Smear",
       "price": 100,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Peripheral Blood Smear Test",
+        "sampleRequired": "Blood (EDTA)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Examines blood cells under a microscope to assess their size, shape and appearance. Helps identify anemia and blood disorders.",
+        "summary": "Provides a closer look at your blood cells."
+      }
     },
     {
       "id": "ML011",
       "name": "BT",
       "price": 70,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Bleeding Time (BT) Test",
+        "sampleRequired": "Blood",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the time taken for bleeding to stop. Helps assess primary hemostasis and platelet-related function.",
+        "summary": "Evaluates how quickly bleeding stops."
+      }
     },
     {
       "id": "ML012",
@@ -285,51 +373,107 @@
     {
       "id": "ML013",
       "name": "PCV",
-      "price": 50,
+      "price": 100,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Packed Cell Volume (PCV) Test",
+        "sampleRequired": "Blood (EDTA)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the percentage of blood volume occupied by red blood cells. Helps evaluate anemia and dehydration.",
+        "summary": "Checks how much of your blood is made up of red blood cells."
+      }
     },
     {
       "id": "ML014",
       "name": "MCV",
-      "price": 50,
+      "price": 100,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Mean Corpuscular Volume (MCV)",
+        "sampleRequired": "Blood (EDTA)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the average size of red blood cells. Helps classify different types of anemia.",
+        "summary": "Checks the average size of your red blood cells."
+      }
     },
     {
       "id": "ML015",
       "name": "MCH",
-      "price": 50,
+      "price": 100,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Mean Corpuscular Hemoglobin (MCH) Test",
+        "sampleRequired": "Blood (EDTA)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the average amount of hemoglobin in each red blood cell. Helps evaluate different types of anemia.",
+        "summary": "Checks the amount of hemoglobin in your red blood cells."
+      }
     },
     {
       "id": "ML016",
       "name": "MCHC",
-      "price": 50,
+      "price": 100,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Mean Corpuscular Hemoglobin Concentration (MCHC) Test",
+        "sampleRequired": "Blood (EDTA)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the average concentration of hemoglobin in red blood cells. Helps evaluate anemia and blood cell abnormalities.",
+        "summary": "Checks the concentration of hemoglobin in your red blood cells."
+      }
     },
     {
       "id": "ML017",
       "name": "Direct Coombs Test",
       "price": 400,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Direct Coombs Test (DAT)",
+        "sampleRequired": "Blood",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Detects antibodies or complement attached to red blood cells. Helps investigate immune-related destruction of red blood cells.",
+        "summary": "Checks whether the immune system is affecting your red blood cells."
+      }
     },
     {
       "id": "ML018",
       "name": "Indirect Coombs Test",
       "price": 400,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Indirect Coombs Test (IAT)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Detects antibodies against red blood cells in the blood serum. Commonly used in pregnancy screening and blood transfusion testing.",
+        "summary": "Checks for antibodies that may react with red blood cells."
+      }
     },
     {
       "id": "ML019",
       "name": "Blood Group",
       "price": 70,
       "category": "Hematology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Blood Group and Rh Factor Test",
+        "sampleRequired": "Blood",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Identifies your ABO blood group and Rh-positive or Rh-negative status. Important for blood transfusions and pregnancy care.",
+        "summary": "Identifies your blood group and Rh type."
+      }
     },
     {
       "id": "ML020",
@@ -343,35 +487,75 @@
       "name": "Stool Microscopy",
       "price": 200,
       "category": "Stool examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Stool Microscopy",
+        "sampleRequired": "Stool",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Examines stool under a microscope to detect parasites, eggs, cysts and other abnormalities.",
+        "summary": "Helps detect intestinal parasites and infections."
+      }
     },
     {
       "id": "ML022",
       "name": "Concentration Method (Ova)",
       "price": 150,
       "category": "Stool examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Stool Concentration Method – Ova",
+        "sampleRequired": "Stool",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Uses a concentration technique to detect parasite eggs in stool. Helps diagnose intestinal worm infections.",
+        "summary": "Helps identify intestinal worm infections."
+      }
     },
     {
       "id": "ML023",
       "name": "Concentration Method (Cyst)",
       "price": 150,
       "category": "Stool examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Stool Concentration Method – Cyst",
+        "sampleRequired": "Stool",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Uses a concentration technique to detect parasite cysts in stool. Helps identify intestinal protozoal infections.",
+        "summary": "Helps detect infections caused by intestinal parasites."
+      }
     },
     {
       "id": "ML024",
       "name": "Stool Occult Blood",
       "price": 150,
       "category": "Stool examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Stool Occult Blood Test",
+        "sampleRequired": "Stool",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Detects hidden blood in stool that may not be visible to the naked eye. Helps investigate gastrointestinal bleeding.",
+        "summary": "Checks for hidden blood in your stool."
+      }
     },
     {
       "id": "ML025",
       "name": "Reducing Substances",
       "price": 150,
       "category": "Stool examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Stool Reducing Substances Test",
+        "sampleRequired": "Stool",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Detects reducing sugars in stool. Helps evaluate carbohydrate malabsorption, especially in infants and children.",
+        "summary": "Helps identify problems with sugar digestion and absorption."
+      }
     },
     {
       "id": "ML026",

@@ -220,7 +220,7 @@ export function FAQ() {
           <p>
             You can browse all 130 individual tests above or{" "}
             <a href="/assets/test-pricelist.pdf" target="_blank" rel="noopener">
-              download the test price list
+              download the original test price list
             </a>
             . The{" "}
             <a
