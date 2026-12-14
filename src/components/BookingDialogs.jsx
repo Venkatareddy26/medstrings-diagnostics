@@ -1,6 +1,11 @@
 import Dialog from "./Dialog.jsx";
 import Icon from "./Icon.jsx";
-import { enquiryUrl, money, selectionTotal } from "../lib/catalogue.js";
+import {
+  catalogueCode,
+  enquiryUrl,
+  money,
+  selectionTotal,
+} from "../lib/catalogue.js";
 
 function Details({ item, selected, centre, onToggle }) {
   if (!item) return null;
@@ -8,7 +13,8 @@ function Details({ item, selected, centre, onToggle }) {
   return (
     <div id="details-content">
       <span className="drawer-eyebrow">
-        {isPackage ? "Wellness package" : "Diagnostic test"} · {item.id}
+        {isPackage ? "Wellness package" : "Diagnostic test"}
+        {catalogueCode(item) && ` · ${catalogueCode(item)}`}
       </span>
       <h2 className="detail-name">{item.details?.testName || item.name}</h2>
       <div className="detail-meta">
@@ -96,7 +102,8 @@ function Selection({ items, centre, onToggle, onClose }) {
             <div>
               <h3>{item.name}</h3>
               <small>
-                {item.id} · {item.level}
+                {catalogueCode(item) && `${catalogueCode(item)} · `}
+                {item.level}
               </small>
             </div>
             <div>

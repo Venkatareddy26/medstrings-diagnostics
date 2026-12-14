@@ -129,7 +129,13 @@ export default function App({ initialCatalogue, initialYear }) {
         onSelection={() => setModal({ type: "selection" })}
       />
       <main>
-        <Hero query={filters.query} onSearch={search} onShortcut={shortcut} />
+        <Hero
+          query={filters.query}
+          onSearch={search}
+          onShortcut={shortcut}
+          packageCount={data.packages.length}
+          testCount={data.tests.length}
+        />
         <HealthConcerns
           packages={data.packages}
           selected={filters.category}
@@ -150,7 +156,10 @@ export default function App({ initialCatalogue, initialYear }) {
         <Memberships centre={centre} />
         <HomeCollection />
         <Centres />
-        <FAQ />
+        <FAQ
+          testCount={data.tests.length}
+          packageCount={data.packages.length}
+        />
         <Closing />
       </main>
       <Footer initialYear={initialYear} />

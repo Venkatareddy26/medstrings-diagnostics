@@ -2,7 +2,13 @@ import Icon from "./Icon.jsx";
 import SearchInput from "./SearchInput.jsx";
 import { Count } from "../hooks/useMotion.jsx";
 
-export default function Hero({ query, onSearch, onShortcut }) {
+export default function Hero({
+  query,
+  onSearch,
+  onShortcut,
+  packageCount,
+  testCount,
+}) {
   return (
     <section className="hero shell" aria-labelledby="hero-title">
       <div className="hero-inner">
@@ -60,12 +66,12 @@ export default function Hero({ query, onSearch, onShortcut }) {
         </a>
         <div className="hero-bottom">
           <div>
-            <Count value={28} />
+            <Count value={packageCount} />
             <span>wellness packages</span>
           </div>
           <span className="stat-divider" />
           <div>
-            <Count value={130} />
+            <Count value={testCount} />
             <span>diagnostic tests</span>
           </div>
           <span className="hero-bottom-note">

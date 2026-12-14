@@ -1403,6 +1403,38 @@
       "price": 700,
       "category": "Infections",
       "level": "Individual test"
+    },
+    {
+      "id": "serum-iron-tibc",
+      "code": null,
+      "name": "Serum Iron – TIBC",
+      "price": 1200,
+      "category": "Biochemistry",
+      "level": "Individual test",
+      "details": {
+        "testName": "Serum Iron and Total Iron Binding Capacity (TIBC) Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Yes (8–12 hours, preferably morning)",
+        "homeSample": "Available (Yes)",
+        "info": "Measures serum iron and the blood's iron-binding capacity. Helps evaluate iron deficiency and other iron-related disorders.",
+        "summary": "Checks iron levels and how your body transports iron."
+      }
+    },
+    {
+      "id": "serum-folate",
+      "code": null,
+      "name": "Serum Folate",
+      "price": 1500,
+      "category": "Biochemistry",
+      "level": "Individual test",
+      "details": {
+        "testName": "Serum Folate Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "As advised by the laboratory",
+        "homeSample": "Available (Yes)",
+        "info": "Measures folate (Vitamin B9) levels in the blood. Helps identify folate deficiency and investigate certain types of anemia.",
+        "summary": "Checks Vitamin B9 levels in your body."
+      }
     }
   ]
 }

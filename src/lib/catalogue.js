@@ -119,11 +119,20 @@ export function selectionTotal(items) {
   return items.reduce((total, item) => total + item.price, 0);
 }
 
+// Existing records use their rate-card ID as the lab code. New tests may have
+// an internal ID without a supplied lab code; never display that ID as a code.
+export function catalogueCode(item) {
+  return item.code === null ? null : (item.code ?? item.id);
+}
+
 export function enquiryUrl(items, centre) {
   const message =
     `Hello Medstrings, I would like to enquire about booking the following at ${centre}:\n\n` +
     items
-      .map((item) => `${item.name} (${item.id}) — ${money(item.price)}`)
+      .map(
+        (item) =>
+          `${item.name}${catalogueCode(item) ? ` (${catalogueCode(item)})` : ""} — ${money(item.price)}`,
+      )
       .join("\n") +
     `\n\nEstimated total: ${money(selectionTotal(items))}. Please confirm availability, preparation and collection options.`;
   return "https://wa.me/919491650505?text=" + encodeURIComponent(message);

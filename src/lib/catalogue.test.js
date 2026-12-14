@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   enquiryUrl,
+  catalogueCode,
   filterCatalogue,
   filtersReducer,
   initialFilters,
@@ -82,7 +83,7 @@ test("shortcut search clears incompatible filters and reset retains the current 
   assert.deepEqual(shortcut.levels, []);
   const reset = filtersReducer(shortcut, { type: "reset" });
   assert.equal(reset.tab, "tests");
-  assert.equal(filterCatalogue(data, reset).length, 130);
+  assert.equal(filterCatalogue(data, reset).length, data.tests.length);
 });
 
 test("selection totals and WhatsApp enquiry preserve item codes and chosen centre", () => {
@@ -171,12 +172,48 @@ test("supplied price updates flow through filters and booking enquiries without 
   );
   assert.equal(
     data.tests.filter(
-      (item) => item.details && ["Hematology", "Stool examination"].includes(item.category),
+      (item) =>
+        item.details &&
+        ["Hematology", "Stool examination"].includes(item.category),
     ).length,
     23,
   );
   assert.doesNotMatch(
     JSON.stringify(data),
     /Bharath|Entrolabs|\[12\/14|12:26|12:27/,
+  );
+});
+
+test("new serum tests retain supplied preparation and never expose internal IDs as lab codes", () => {
+  const iron = filterCatalogue(
+    data,
+    filters({ tab: "tests", query: "TIBC" }),
+  )[0];
+  const folate = filterCatalogue(
+    data,
+    filters({ tab: "tests", query: "Serum Folate" }),
+  )[0];
+  assert.equal(iron.price, 1200);
+  assert.equal(
+    iron.details.fastingRequired,
+    "Yes (8–12 hours, preferably morning)",
+  );
+  assert.equal(folate.price, 1500);
+  assert.equal(folate.details.fastingRequired, "As advised by the laboratory");
+  assert.equal(catalogueCode(iron), null);
+  assert.equal(catalogueCode(folate), null);
+  assert.equal(
+    catalogueCode(data.tests.find((item) => item.id === "ML080")),
+    "ML080",
+  );
+  const message = new URL(
+    enquiryUrl([iron, folate], "Bhimavaram"),
+  ).searchParams.get("text");
+  assert.match(message, /Estimated total: ₹2,700/);
+  assert.match(message, /Serum Folate — ₹1,500/);
+  assert.doesNotMatch(message, /serum-iron-tibc|serum-folate|undefined|null/);
+  assert.equal(
+    new Set(data.tests.map((item) => item.id)).size,
+    data.tests.length,
   );
 });

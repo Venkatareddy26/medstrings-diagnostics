@@ -256,9 +256,7 @@ export default function Catalogue({
                 onClick={() => dispatch({ type: "tab", tab })}
               >
                 {tab === "packages" ? "Wellness packages" : "Individual tests"}
-                <span>
-                  {data[tab].length || (tab === "packages" ? 28 : 130)}
-                </span>
+                <span>{data[tab].length}</span>
               </button>
             ))}
           </div>
