@@ -796,30 +796,62 @@
     {
       "id": "ML046",
       "name": "Electrolytes panel — Complete Profile",
-      "price": 500,
+      "price": 600,
       "category": "Electrolytes panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Complete Electrolytes Profile",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures important electrolytes, including sodium, potassium and chloride. Helps assess fluid balance, nerve function and muscle function.",
+        "summary": "Checks essential minerals that maintain your body's fluid and electrolyte balance."
+      }
     },
     {
       "id": "ML047",
       "name": "Sodium",
-      "price": 200,
+      "price": 250,
       "category": "Electrolytes panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Serum Sodium Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures sodium levels in the blood. Helps evaluate fluid balance, kidney function and electrolyte disorders.",
+        "summary": "Checks sodium levels to assess your body's fluid balance"
+      }
     },
     {
       "id": "ML048",
       "name": "Potassium",
-      "price": 200,
+      "price": 250,
       "category": "Electrolytes panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Serum Potassium Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures potassium levels in the blood. Helps evaluate heart rhythm, muscle function and kidney health.",
+        "summary": "Checks potassium levels important for healthy muscles and heart function."
+      }
     },
     {
       "id": "ML049",
       "name": "Chloride",
-      "price": 200,
+      "price": 250,
       "category": "Electrolytes panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Serum Chloride Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures chloride levels in the blood. Helps evaluate fluid balance and acid-base balance.",
+        "summary": "Checks chloride levels to monitor your body's fluid and chemical balance."
+      }
     },
     {
       "id": "ML050",
@@ -1434,6 +1466,22 @@
         "homeSample": "Available (Yes)",
         "info": "Measures folate (Vitamin B9) levels in the blood. Helps identify folate deficiency and investigate certain types of anemia.",
         "summary": "Checks Vitamin B9 levels in your body."
+      }
+    },
+    {
+      "id": "serum-magnesium",
+      "code": null,
+      "name": "Serum Magnesium",
+      "price": 400,
+      "category": "Electrolytes panel",
+      "level": "Individual test",
+      "details": {
+        "testName": "Serum Magnesium Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Measures magnesium levels in the blood. Helps assess muscle, nerve and heart function.",
+        "summary": "Checks magnesium levels important for healthy muscles, nerves and heart."
       }
     }
   ]
