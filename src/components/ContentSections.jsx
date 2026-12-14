@@ -22,15 +22,17 @@ export function HomeCollection() {
         </span>
       </div>
       <div className="collection-copy">
-        <span className="eyebrow">LESS TRAVEL. MORE COMFORT.</span>
+        <span className="eyebrow">
+          TESTING MADE SIMPLE. COMFORT MADE PERSONAL.
+        </span>
         <h2>
-          Good care.
+          DIAGNOSTIC CARE,
           <br />
-          Closer to home.
+          RIGHT AT YOUR DOOR STEP.
         </h2>
         <p>
-          A busy day shouldn’t put your health on hold. Ask our care team about
-          doorstep sample collection in your area.
+          Enjoy safe, hassle-free blood sample collection at home, at a time that
+          works best for you.
         </p>
         <div className="collection-steps">
           <div>
@@ -38,8 +40,10 @@ export function HomeCollection() {
               <Icon name="calendar" />
             </span>
             <div>
-              <h3>Choose a convenient time</h3>
-              <p>Talk to us about a slot that works for you.</p>
+              <h3>Choose Your Preferred Time</h3>
+              <p>
+                Schedule your home sample collection at a time convenient for you.
+              </p>
             </div>
           </div>
           <div>
@@ -47,8 +51,11 @@ export function HomeCollection() {
               <Icon name="home" />
             </span>
             <div>
-              <h3>Let care come to you</h3>
-              <p>Confirm your location and collection availability.</p>
+              <h3>Comfort at Your Doorstep</h3>
+              <p>
+                Our trained professionals visit your home for safe and hygienic
+                sample collection.
+              </p>
             </div>
           </div>
           <div>
@@ -56,8 +63,11 @@ export function HomeCollection() {
               <Icon name="file" />
             </span>
             <div>
-              <h3>Know what comes next</h3>
-              <p>Get preparation and report guidance from our team.</p>
+              <h3>Reports at Your Fingertips</h3>
+              <p>
+                Receive your test reports online, with easy access and guidance
+                from our team.
+              </p>
             </div>
           </div>
         </div>
