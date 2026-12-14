@@ -674,7 +674,15 @@
       "name": "Bile Pigments",
       "price": 70,
       "category": "Urine examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Urine Bile Pigments Test",
+        "sampleRequired": "Urine",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Detects bile pigments in urine. Helps identify possible liver problems and jaundice.",
+        "summary": "Checks for bile pigments that may indicate liver-related problems."
+      }
     },
     {
       "id": "ML035",
