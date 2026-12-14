@@ -1095,14 +1095,30 @@
       "name": "CPK",
       "price": 450,
       "category": "Biochemistry",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "CPK (Creatine Phosphokinase) / CK",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures creatine kinase, an enzyme found in the heart, skeletal muscles and brain. Increased levels may indicate muscle damage.",
+        "summary": "This test helps identify possible muscle damage."
+      }
     },
     {
       "id": "ML070",
       "name": "CPK-MB",
       "price": 450,
       "category": "Biochemistry",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "CPK-MB (Creatine Kinase-MB)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the MB fraction of creatine kinase, which is found mainly in heart muscle. It may be used to assess heart muscle injury.",
+        "summary": "This test helps doctors evaluate possible damage to the heart muscle."
+      }
     },
     {
       "id": "ML071",
@@ -1173,7 +1189,15 @@
       "name": "D-Dimer",
       "price": 1800,
       "category": "Biochemistry",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "D-Dimer",
+        "sampleRequired": "Blood (Citrated Plasma)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures D-Dimer, a substance produced when blood clots break down. It helps evaluate the possibility of abnormal blood clots.",
+        "summary": "This test helps doctors assess whether abnormal blood clot formation may be present."
+      }
     },
     {
       "id": "ML080",
@@ -1626,6 +1650,38 @@
         "homeSample": "Available (Yes)",
         "info": "Measures magnesium levels in the blood. Helps assess muscle, nerve and heart function.",
         "summary": "Checks magnesium levels important for healthy muscles, nerves and heart."
+      }
+    },
+    {
+      "id": "troponin-i",
+      "code": null,
+      "name": "Troponin-I",
+      "price": 1800,
+      "category": "Biochemistry",
+      "level": "Individual test",
+      "details": {
+        "testName": "Troponin-I",
+        "sampleRequired": "Blood (Serum/Plasma)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures Troponin-I, a protein released into the blood when heart muscle cells are damaged. It is commonly used to help diagnose a heart attack.",
+        "summary": "This test helps detect damage to the heart muscle, especially during a suspected heart attack."
+      }
+    },
+    {
+      "id": "nt-probnp",
+      "code": null,
+      "name": "NT-proBNP",
+      "price": 3500,
+      "category": "Biochemistry",
+      "level": "Individual test",
+      "details": {
+        "testName": "NT-proBNP (N-terminal pro-B-type Natriuretic Peptide)",
+        "sampleRequired": "Blood (Serum/Plasma)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures NT-proBNP, a substance released by the heart when it is under increased pressure or strain. It is used to help evaluate heart failure.",
+        "summary": "This test helps doctors assess whether the heart is under stress or may not be pumping blood effectively"
       }
     }
   ]
