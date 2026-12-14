@@ -156,21 +156,12 @@ function PackageCard({
       </div>
       <div className="card-whatsapp-actions">
         <a
-          className="card-book-link"
-          href={enquiryUrl([item], centre, "booking")}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={`Book ${item.name} on WhatsApp`}
-        >
-          <Icon name="message" /> Book {isPackage ? "package" : "test"}
-        </a>
-        <a
           href={enquiryUrl([item], centre)}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={`Enquire about ${item.name} on WhatsApp`}
+          aria-label={`Enquire about booking ${item.name} on WhatsApp`}
         >
-          Enquire <Icon name="arrow-right" />
+          <Icon name="message" /> Enquire about booking
         </a>
       </div>
     </article>

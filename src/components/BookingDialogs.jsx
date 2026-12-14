@@ -42,19 +42,11 @@ function Details({ item, selected, centre, onToggle }) {
       </button>
       <a
         className="button whatsapp-button"
-        href={enquiryUrl([item], centre, "booking")}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Book {isPackage ? "package" : "test"} on WhatsApp
-      </a>
-      <a
-        className="button outline"
         href={enquiryUrl([item], centre)}
         target="_blank"
         rel="noopener noreferrer"
       >
-        Enquire on WhatsApp
+        Enquire about booking
       </a>
       <p className="drawer-note">
         Listed price from the Medstrings{" "}
@@ -115,21 +107,12 @@ function Selection({ items, centre, onToggle, onClose }) {
       </p>
       <a
         className="button primary"
-        id="whatsapp-booking"
-        href={enquiryUrl(items, centre, "booking")}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Book on WhatsApp
-      </a>
-      <a
-        className="button whatsapp-button"
         id="whatsapp-enquiry"
         href={enquiryUrl(items, centre)}
         target="_blank"
         rel="noopener noreferrer"
       >
-        Enquire on WhatsApp
+        Enquire about booking
       </a>
       <p className="drawer-note">
         This starts an enquiry. No payment is taken here, and an appointment is
