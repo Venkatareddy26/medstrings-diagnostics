@@ -704,7 +704,15 @@
       "name": "Urine Occult Blood",
       "price": 100,
       "category": "Urine examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Urine Occult Blood Test",
+        "sampleRequired": "Urine",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Detects hidden blood in urine that may not be visible to the naked eye. Helps investigate urinary tract and kidney conditions.",
+        "summary": "Checks for hidden blood in your urine."
+      }
     },
     {
       "id": "ML037",
