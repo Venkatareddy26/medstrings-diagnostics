@@ -629,7 +629,15 @@
       "name": "Urine Microscopy",
       "price": 100,
       "category": "Urine examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Urine Microscopy Test",
+        "sampleRequired": "Urine",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Examines urine under a microscope to detect cells, crystals, casts and microorganisms. Helps identify urinary tract infections and kidney abnormalities.",
+        "summary": "Checks for infection and other abnormalities in your urine."
+      }
     },
     {
       "id": "ML032",
