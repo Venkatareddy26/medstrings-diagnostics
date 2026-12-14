@@ -914,13 +914,6 @@
       }
     },
     {
-      "id": "ML054",
-      "name": "Phosphorus",
-      "price": 250,
-      "category": "Renal panel",
-      "level": "Individual test"
-    },
-    {
       "id": "ML055",
       "name": "BUN",
       "price": 250,
@@ -1369,35 +1362,75 @@
       "name": "CA-125",
       "price": 1000,
       "category": "Hormonal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "CA-125 (Cancer Antigen 125)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures CA-125, a protein that may be elevated in certain conditions, including ovarian cancer. It is also used to monitor some ovarian cancer cases.",
+        "summary": "This test measures a blood marker that helps doctors evaluate certain ovarian conditions."
+      }
     },
     {
       "id": "ML092",
       "name": "Anti-CCP",
       "price": 2000,
       "category": "Hormonal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Anti-CCP (Anti-Cyclic Citrullinated Peptide) Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Detects antibodies against cyclic citrullinated peptides. It is commonly used to help diagnose rheumatoid arthritis.",
+        "summary": "This test helps doctors check for rheumatoid arthritis, especially in people with joint pain and swelling."
+      }
     },
     {
       "id": "ML093",
       "name": "Vitamin B12 + D",
-      "price": 2000,
+      "price": 2200,
       "category": "Vitamins",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Vitamin B12 + Vitamin D3 Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Evaluates vitamin B12 and vitamin D status together. These vitamins are important for nerve function, red blood cell production and bone health.",
+        "summary": "This test checks two important vitamins that support healthy nerves, blood cells and bones."
+      }
     },
     {
       "id": "ML094",
       "name": "Vitamin B12",
       "price": 1200,
       "category": "Vitamins",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Vitamin B12 (Cobalamin)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures vitamin B12 levels in the blood. Vitamin B12 is essential for red blood cell formation and normal nerve function.",
+        "summary": "This test checks whether your body has enough vitamin B12 to support healthy blood cells and nerves."
+      }
     },
     {
       "id": "ML095",
       "name": "Vitamin A",
       "price": 4500,
       "category": "Vitamins",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Vitamin A (Retinol) Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Follow laboratory instructions; fasting may be required.",
+        "homeSample": "Available (Yes)",
+        "info": "Measures vitamin A levels in the blood. Vitamin A supports vision, immune function and healthy skin.",
+        "summary": "This test checks vitamin A levels, which are important for eyesight and immunity."
+      }
     },
     {
       "id": "ML096",
@@ -1411,35 +1444,75 @@
       "name": "25 Hydroxy Vitamin D",
       "price": 1400,
       "category": "Vitamins",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "25-Hydroxy Vitamin D Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures 25-hydroxy vitamin D, the main circulating form used to assess vitamin D status. It helps evaluate bone health and vitamin D deficiency.",
+        "summary": "This test checks your vitamin D levels, which are important for strong bones and healthy muscles."
+      }
     },
     {
       "id": "ML098",
       "name": "Vitamin C",
       "price": 4000,
       "category": "Vitamins",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Vitamin C (Ascorbic Acid) Test",
+        "sampleRequired": "Blood (Plasma)",
+        "fastingRequired": "Follow laboratory instructions.",
+        "homeSample": "Available (Yes)",
+        "info": "Measures vitamin C levels in the blood. Vitamin C supports collagen formation, wound healing and antioxidant protection.",
+        "summary": "This test checks vitamin C levels, which help support immunity, healthy skin and wound healing."
+      }
     },
     {
       "id": "ML099",
       "name": "Vitamin E",
       "price": 4500,
       "category": "Vitamins",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Vitamin E (Alpha-Tocopherol) Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Follow laboratory instructions; fasting may be required.",
+        "homeSample": "Available (Yes)",
+        "info": "Measures vitamin E levels in the blood. Vitamin E acts as an antioxidant and helps protect body cells from damage.",
+        "summary": "This test checks vitamin E levels, which help protect your cells."
+      }
     },
     {
       "id": "ML100",
       "name": "Vitamin K",
       "price": 5000,
       "category": "Vitamins",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Vitamin K Test",
+        "sampleRequired": "Blood (Plasma)",
+        "fastingRequired": "Follow laboratory instructions.",
+        "homeSample": "Available (Yes)",
+        "info": "Evaluates vitamin K levels, which are important for normal blood clotting and bone health.",
+        "summary": "This test helps assess vitamin K, a vitamin needed for proper blood clotting."
+      }
     },
     {
       "id": "ML101",
       "name": "Zinc",
       "price": 1600,
       "category": "Vitamins",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Serum Zinc Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Follow laboratory instructions; fasting may be required.",
+        "homeSample": "Available (Yes)",
+        "info": "Measures zinc levels in the blood. Zinc is important for immunity, wound healing, growth and normal body functions.",
+        "summary": "This test checks whether your body has enough zinc to support immunity and healing."
+      }
     },
     {
       "id": "ML102",
@@ -1856,9 +1929,17 @@
     {
       "id": "ML130",
       "name": "Serum Total IgE",
-      "price": 700,
+      "price": 1000,
       "category": "Infections",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Total Immunoglobulin E (IgE)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures total IgE antibody levels in the blood. Increased levels may be associated with allergic conditions and certain parasitic infections.",
+        "summary": "This test checks an antibody commonly associated with allergies."
+      }
     },
     {
       "id": "serum-iron-tibc",
@@ -1986,6 +2067,102 @@
         "homeSample": "Available (Yes)",
         "info": "The term is listed as Retrovirus Test in the price list. The exact assay and screening method should be confirmed with the laboratory.",
         "summary": "This test is used for screening for a retroviral infection. Please confirm the exact test included with the laboratory."
+      }
+    },
+    {
+      "id": "serum-ana",
+      "code": null,
+      "name": "Serum ANA",
+      "price": 1800,
+      "category": "Other Category Tests",
+      "level": "Individual test",
+      "details": {
+        "testName": "Serum Antinuclear Antibody (ANA) Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Detects antinuclear antibodies that may be present in autoimmune disorders such as lupus.",
+        "summary": "This test helps doctors investigate autoimmune conditions in which the immune system attacks the body's own cells."
+      }
+    },
+    {
+      "id": "cd3-cd4-cd8-counts",
+      "code": null,
+      "name": "CD3, CD4, CD8 Counts",
+      "price": 2000,
+      "category": "Other Category Tests",
+      "level": "Individual test",
+      "details": {
+        "testName": "CD3, CD4 and CD8 Lymphocyte Counts",
+        "sampleRequired": "Blood (EDTA)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures important T-lymphocyte populations, including CD3, CD4 and CD8 cells. It helps evaluate immune system status.",
+        "summary": "This test checks important immune cells that help your body fight infections."
+      }
+    },
+    {
+      "id": "western-blot",
+      "code": null,
+      "name": "Western Blot Test",
+      "price": 3500,
+      "category": "Other Category Tests",
+      "level": "Individual test",
+      "details": {
+        "testName": "Western Blot Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "A laboratory technique used to detect specific proteins or antibodies. The exact purpose depends on the infection or condition being investigated.",
+        "summary": "This test helps identify specific proteins or antibodies in a blood sample."
+      }
+    },
+    {
+      "id": "h-pylori",
+      "code": null,
+      "name": "H-Pylori Test",
+      "price": 2500,
+      "category": "Other Category Tests",
+      "level": "Individual test",
+      "details": {
+        "testName": "Helicobacter pylori (H. pylori) Test",
+        "sampleRequired": "Blood (Serum) – confirm the assay with the laboratory.",
+        "fastingRequired": "Depends on the test method",
+        "homeSample": "Available (Yes)",
+        "info": "Used to investigate Helicobacter pylori, a bacterium associated with stomach inflammation, gastritis and peptic ulcers. The exact testing method should be confirmed with the laboratory.",
+        "summary": "This test helps investigate a stomach infection that may cause acidity, gastritis or ulcers."
+      }
+    },
+    {
+      "id": "urine-acr",
+      "code": null,
+      "name": "ACR (Urine Albumin Creatinine Ratio)",
+      "price": 750,
+      "category": "Biochemistry",
+      "level": "Individual test",
+      "details": {
+        "testName": "ACR (Urine Albumin Creatinine Ratio)",
+        "sampleRequired": "Urine (preferably a spot urine sample)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the amount of albumin in urine in relation to creatinine. It is commonly used to detect early kidney damage, especially in patients with diabetes and high blood pressure.",
+        "summary": "This test checks for small amounts of protein in your urine to help identify early kidney problems."
+      }
+    },
+    {
+      "id": "urine-pcr",
+      "code": null,
+      "name": "PCR (Urine Protein Creatinine Ratio)",
+      "price": 360,
+      "category": "Biochemistry",
+      "level": "Individual test",
+      "details": {
+        "testName": "PCR (Urine Protein Creatinine Ratio)",
+        "sampleRequired": "Urine (preferably a spot urine sample)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the amount of protein in urine relative to creatinine. It helps evaluate protein loss through the kidneys and assess kidney function.",
+        "summary": "This test checks how much protein is passing into your urine and helps doctors evaluate kidney health."
       }
     }
   ]
