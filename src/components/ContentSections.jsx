@@ -31,8 +31,8 @@ export function HomeCollection() {
           RIGHT AT YOUR DOOR STEP.
         </h2>
         <p>
-          Enjoy safe, hassle-free blood sample collection at home, at a time that
-          works best for you.
+          Enjoy safe, hassle-free blood sample collection at home, at a time
+          that works best for you.
         </p>
         <div className="collection-steps">
           <div>
@@ -42,7 +42,8 @@ export function HomeCollection() {
             <div>
               <h3>Choose Your Preferred Time</h3>
               <p>
-                Schedule your home sample collection at a time convenient for you.
+                Schedule your home sample collection at a time convenient for
+                you.
               </p>
             </div>
           </div>
@@ -98,16 +99,24 @@ export function Centres() {
               Ground floor, Krishna Hospital, Undi Road, opposite Hotel Grand
               Leela Krishna, Bhimavaram, Andhra Pradesh 534202.
             </p>
-            <a
-              href="https://www.google.com/maps/search/?api=1&query=Krishna+Hospital+Undi+Road+Bhimavaram"
-              target="_blank"
-              rel="noopener"
-            >
-              <span data-icon="pin">
-                <Icon name="pin" />
-              </span>{" "}
-              Get directions
-            </a>
+            <div className="centre-contact">
+              <a
+                href="tel:+919063834577"
+                aria-label="Call Bhimavaram: +91 90638 34577"
+              >
+                <Icon name="phone" /> +91 90638 34577
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Krishna+Hospital+Undi+Road+Bhimavaram"
+                target="_blank"
+                rel="noopener"
+              >
+                <span data-icon="pin">
+                  <Icon name="pin" />
+                </span>{" "}
+                Get directions
+              </a>
+            </div>
           </article>
           <article className="centre-card">
             <span className="centre-type">LAB & DIAGNOSTICS</span>
@@ -116,16 +125,24 @@ export function Centres() {
               4-300, Medstrings Lab and Diagnostics, opposite HDFC Bank,
               Malkipuram, East Godavari, Andhra Pradesh 533253.
             </p>
-            <a
-              href="https://www.google.com/maps/search/?api=1&query=Medstrings+Lab+Diagnostics+Malkipuram"
-              target="_blank"
-              rel="noopener"
-            >
-              <span data-icon="pin">
-                <Icon name="pin" />
-              </span>{" "}
-              Get directions
-            </a>
+            <div className="centre-contact">
+              <a
+                href="tel:+918106223477"
+                aria-label="Call Malkipuram: +91 81062 23477"
+              >
+                <Icon name="phone" /> +91 81062 23477
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Medstrings+Lab+Diagnostics+Malkipuram"
+                target="_blank"
+                rel="noopener"
+              >
+                <span data-icon="pin">
+                  <Icon name="pin" />
+                </span>{" "}
+                Get directions
+              </a>
+            </div>
           </article>
           <article className="centre-help">
             <span data-icon="headset">

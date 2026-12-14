@@ -114,3 +114,5 @@ body:has(#selection-dock[hidden]) .back-top{bottom:25px}
 .card-delay-135{--card-delay:135ms}
 .card-delay-180{--card-delay:180ms}
 .card-delay-225{--card-delay:225ms}
+.centre-contact{display:grid;gap:14px;margin-top:auto}
+.centre-card .centre-contact a{margin-top:0;min-height:24px}
