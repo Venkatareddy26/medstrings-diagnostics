@@ -644,7 +644,15 @@
       "name": "Complete Urine Examination",
       "price": 200,
       "category": "Urine examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Complete Urine Examination (CUE)",
+        "sampleRequired": "Urine",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Evaluates the physical, chemical and microscopic properties of urine. Helps detect urinary infections, kidney problems and other abnormalities.",
+        "summary": "A complete test to check your urinary and kidney health."
+      }
     },
     {
       "id": "ML033",
