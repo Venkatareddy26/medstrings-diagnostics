@@ -1278,35 +1278,75 @@
       "name": "CSF",
       "price": 700,
       "category": "Body fluids",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "CSF Analysis",
+        "sampleRequired": "Cerebrospinal Fluid (CSF)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "No – Sample collection must be performed by a healthcare professional.",
+        "info": "CSF analysis examines the fluid surrounding the brain and spinal cord. It helps detect infections, inflammation and other neurological conditions.",
+        "summary": "This test checks the fluid around your brain and spinal cord to help identify infections and other problems."
+      }
     },
     {
       "id": "ML103",
       "name": "Synovial Fluid",
       "price": 700,
       "category": "Body fluids",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Synovial Fluid Analysis",
+        "sampleRequired": "Synovial Fluid (Joint Fluid)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "No – Sample collection must be performed by a healthcare professional.",
+        "info": "Synovial fluid analysis examines fluid collected from a joint. It helps identify joint infections, inflammation, gout and other joint disorders.",
+        "summary": "This test checks the fluid inside a joint to help find the cause of joint pain, swelling or inflammation."
+      }
     },
     {
       "id": "ML104",
       "name": "Pleural Fluid",
       "price": 700,
       "category": "Body fluids",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Pleural Fluid Analysis",
+        "sampleRequired": "Pleural Fluid",
+        "fastingRequired": "Not usually required",
+        "homeSample": "No – Sample collection must be performed by a healthcare professional.",
+        "info": "Pleural fluid analysis examines fluid collected from the space between the lungs and chest wall. It helps investigate infections, inflammation and fluid accumulation.",
+        "summary": "This test checks fluid around the lungs to help find the reason for fluid buildup or breathing problems."
+      }
     },
     {
       "id": "ML105",
       "name": "Ascitic Fluid",
       "price": 700,
       "category": "Body fluids",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Ascitic Fluid Analysis",
+        "sampleRequired": "Ascitic Fluid (Abdominal Fluid)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "No – Sample collection must be performed by a healthcare professional.",
+        "info": "Ascitic fluid analysis examines fluid accumulated inside the abdominal cavity. It helps investigate infections, liver-related conditions and other causes of abdominal fluid buildup.",
+        "summary": "This test checks fluid in the abdomen to help identify the cause of abdominal swelling or fluid accumulation."
+      }
     },
     {
       "id": "ML106",
       "name": "Semen",
       "price": 700,
       "category": "Body fluids",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Semen Analysis",
+        "sampleRequired": "Semen",
+        "fastingRequired": "Not required",
+        "homeSample": "No – Home collection may be possible according to laboratory instructions.",
+        "info": "Semen analysis evaluates sperm count, movement (motility), shape (morphology) and other semen characteristics. It is commonly used in male fertility evaluation.",
+        "summary": "This test checks sperm count and quality to help assess male reproductive health."
+      }
     },
     {
       "id": "ML107",
