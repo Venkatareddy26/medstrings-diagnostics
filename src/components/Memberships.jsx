@@ -178,21 +178,6 @@ export default function Memberships({ centre }) {
             </p>
           </div>
         </Reveal>
-        <p className="membership-note">
-          LIVE, LIFE and GRADE are complimentary on qualifying bills; their
-          amounts above are billing thresholds. ELITE is a prepaid membership.
-          Benefits are subject to eligibility and billing conditions, and are
-          confirmed by the care team. Catalogue totals show listed prices before
-          any membership benefit.
-        </p>
-        <a
-          className="membership-source"
-          href="https://themedstrings.com/_home"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          View memberships on Medstrings <Icon name="arrow-right" />
-        </a>
       </div>
     </section>
   );

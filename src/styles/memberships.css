@@ -227,25 +227,6 @@
   font-size: 0.875rem;
   color: #56717c;
 }
-.membership-note {
-  color: var(--muted);
-  font-size: 0.75rem;
-  line-height: 1.8;
-  margin: 20px 0 10px;
-}
-.membership-source {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  color: var(--blue);
-  font-size: 0.8125rem;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-.membership-source svg {
-  width: 15px;
-  height: 15px;
-}
 @media (min-width: 1051px) and (max-width: 1250px) {
   .header nav {
     gap: 15px;
