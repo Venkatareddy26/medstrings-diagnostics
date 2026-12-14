@@ -63,3 +63,5 @@ The original LIVE terms describe the extra-discount cycle as both a quarter and 
 On 14 December 2026, 23 existing hematology/stool tests received supplied sample requirements, fasting and home collection availability, descriptions and patient summaries. Seven prices were updated to match the supplied text: ESR ₹150, Platelet Count ₹200, AEC ₹200, and PCV/MCV/MCH/MCHC ₹100 each. Full test names are searchable. WhatsApp sender names and timestamps are excluded from public data.
 
 The supplied CT record is incomplete and contains duplicate BT text, so CT remains unchanged. Reticulocyte Count and Stool Analysis await test codes before being added; do not assign the pasted list's sequence numbers as catalogue codes. Existing Rh Group remains separate from Blood Group. Downloadable PDFs retain the original rate cards and are labelled accordingly; catalogue prices include the supplied updates.
+
+Urine Appearance details were also supplied on 14 December 2026 and added to the existing ML027 record at ₹100. The separately supplied combined Urine Albumin & Glucose test at ₹150 awaits clarification, since the catalogue currently has separate protein and glucose tests.

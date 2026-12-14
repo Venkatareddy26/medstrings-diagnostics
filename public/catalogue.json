@@ -569,7 +569,15 @@
       "name": "Appearance",
       "price": 100,
       "category": "Urine examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Urine Appearance Test",
+        "sampleRequired": "Urine",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Examines the colour, clarity and physical appearance of urine. Helps identify possible urinary abnormalities.",
+        "summary": "Checks the colour and clarity of your urine."
+      }
     },
     {
       "id": "ML028",

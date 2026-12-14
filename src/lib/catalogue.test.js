@@ -169,7 +169,12 @@ test("supplied price updates flow through filters and booking enquiries without 
     new URL(enquiryUrl(items, "Bhimavaram")).searchParams.get("text"),
     /Estimated total: ₹550/,
   );
-  assert.equal(data.tests.filter((item) => item.details).length, 23);
+  assert.equal(
+    data.tests.filter(
+      (item) => item.details && ["Hematology", "Stool examination"].includes(item.category),
+    ).length,
+    23,
+  );
   assert.doesNotMatch(
     JSON.stringify(data),
     /Bharath|Entrolabs|\[12\/14|12:26|12:27/,
