@@ -1611,21 +1611,45 @@
       "name": "VDRL",
       "price": 200,
       "category": "Serology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "VDRL (Venereal Disease Research Laboratory) Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "VDRL is a non-treponemal blood test used to screen for syphilis and monitor response to treatment.",
+        "summary": "This test helps screen for syphilis, a sexually transmitted infection."
+      }
     },
     {
       "id": "ML114",
       "name": "TPHA",
       "price": 200,
       "category": "Serology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "TPHA (Treponema Pallidum Haemagglutination Assay)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "TPHA is a treponemal test used to detect antibodies against the bacteria that cause syphilis.",
+        "summary": "This test helps identify whether you have been exposed to the bacteria that cause syphilis."
+      }
     },
     {
       "id": "ML115",
       "name": "HBsAg",
       "price": 200,
       "category": "Serology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "HBsAg (Hepatitis B Surface Antigen)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Detects hepatitis B surface antigen in the blood and is used to screen for hepatitis B infection.",
+        "summary": "This test checks for a marker of hepatitis B infection."
+      }
     },
     {
       "id": "ML116",
@@ -1639,91 +1663,195 @@
       "name": "HCV",
       "price": 300,
       "category": "Serology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "HCV (Hepatitis C Virus) Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Commonly used to screen for hepatitis C antibodies in the blood. The exact assay should be confirmed with the laboratory.",
+        "summary": "This test helps check for possible hepatitis C infection."
+      }
     },
     {
       "id": "ML118",
       "name": "RA Factor",
-      "price": 350,
+      "price": 400,
       "category": "Serology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Rheumatoid Factor (RF) Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures rheumatoid factor antibodies in the blood. It is commonly used as part of the evaluation for rheumatoid arthritis.",
+        "summary": "This test helps doctors investigate joint pain, swelling and possible rheumatoid arthritis."
+      }
     },
     {
       "id": "ML119",
       "name": "ASO",
-      "price": 350,
+      "price": 400,
       "category": "Serology",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "ASO (Antistreptolysin O) Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures antibodies produced against streptolysin O, a substance released by Group A Streptococcus bacteria.",
+        "summary": "This test helps identify a recent streptococcal infection."
+      }
     },
     {
       "id": "ML120",
       "name": "C-Reactive Protein",
       "price": 350,
       "category": "Infections",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "C-Reactive Protein (CRP) Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures CRP, a protein produced by the liver that increases during inflammation. It helps detect and monitor inflammation in the body.",
+        "summary": "This test checks for signs of inflammation or infection in your body."
+      }
     },
     {
       "id": "ML121",
       "name": "Widal Test",
       "price": 200,
       "category": "Infections",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Widal Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Detects antibodies against Salmonella Typhi and Salmonella Paratyphi, bacteria associated with enteric fever. Results must be interpreted with clinical findings.",
+        "summary": "This test helps doctors investigate possible typhoid fever."
+      }
     },
     {
       "id": "ML122",
       "name": "Typhoid IgG/IgM",
       "price": 300,
       "category": "Infections",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Typhoid IgG / IgM Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Detects IgG and IgM antibodies associated with Salmonella Typhi infection. Results should be interpreted along with symptoms and other clinical findings.",
+        "summary": "This test checks for antibodies that may indicate exposure to typhoid bacteria."
+      }
     },
     {
       "id": "ML123",
       "name": "Dengue IgG/IgM",
       "price": 800,
       "category": "Infections",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Dengue IgG / IgM Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Detects IgG and IgM antibodies against dengue virus. It helps evaluate possible dengue infection, depending on the stage of illness.",
+        "summary": "This test checks for antibodies that may indicate a recent or previous dengue infection."
+      }
     },
     {
       "id": "ML124",
       "name": "QBC MP/MF",
       "price": 300,
       "category": "Infections",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "QBC (Quantitative Buffy Coat) for Malaria Parasite / Malarial Parasite (MP/MF)",
+        "sampleRequired": "Blood",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "QBC is a rapid microscopic method used to detect malaria parasites in blood. It helps investigate malaria infection.",
+        "summary": "This test checks your blood for malaria parasites."
+      }
     },
     {
       "id": "ML125",
       "name": "Mantoux Test",
-      "price": 150,
+      "price": 200,
       "category": "Infections",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Mantoux Test (Tuberculin Skin Test)",
+        "sampleRequired": "No blood sample; a small amount of tuberculin is injected into the skin.",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes) – Requires trained personnel and a follow-up reading after 48–72 hours.",
+        "info": "The Mantoux test checks the skin reaction to tuberculin and helps identify possible tuberculosis infection.",
+        "summary": "This test checks whether your body shows an immune reaction to the bacteria that cause tuberculosis."
+      }
     },
     {
       "id": "ML126",
       "name": "Sputum for AFB",
       "price": 250,
       "category": "Infections",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Sputum for Acid-Fast Bacilli (AFB)",
+        "sampleRequired": "Sputum",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Examines sputum under a microscope for acid-fast bacilli, including bacteria associated with tuberculosis.",
+        "summary": "This test checks your sputum for bacteria that may cause tuberculosis."
+      }
     },
     {
       "id": "ML127",
       "name": "Sputum Gram Stain",
       "price": 250,
       "category": "Infections",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Sputum Gram Staining Test",
+        "sampleRequired": "Sputum",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Uses Gram staining to examine sputum for bacteria and inflammatory cells. It helps investigate respiratory tract infections.",
+        "summary": "This test examines mucus from your lungs to help identify bacteria that may cause respiratory infections."
+      }
     },
     {
       "id": "ML128",
       "name": "Chikungunya IgM",
       "price": 950,
       "category": "Infections",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Chikungunya IgM Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Detects IgM antibodies against chikungunya virus, which may indicate a recent infection.",
+        "summary": "This test helps identify a recent chikungunya infection, which can cause fever and joint pain."
+      }
     },
     {
       "id": "ML129",
       "name": "Leptospira",
       "price": 950,
       "category": "Infections",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Leptospira Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "Used to investigate leptospirosis, an infection caused by Leptospira bacteria. The exact test method should be confirmed with the laboratory.",
+        "summary": "This test helps investigate an infection that can spread through water or soil contaminated by infected animal urine."
+      }
     },
     {
       "id": "ML130",
@@ -1842,6 +1970,22 @@
         "homeSample": "Available (Yes)",
         "info": "Measures cortisol, a hormone produced by the adrenal glands. It helps evaluate adrenal gland function and certain hormonal disorders.",
         "summary": "This test checks your body's stress hormone level and helps assess adrenal gland function."
+      }
+    },
+    {
+      "id": "retrovirus-test",
+      "code": null,
+      "name": "Retrovirus Test",
+      "price": 300,
+      "category": "Serology",
+      "level": "Individual test",
+      "details": {
+        "testName": "Retrovirus Test",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not required",
+        "homeSample": "Available (Yes)",
+        "info": "The term is listed as Retrovirus Test in the price list. The exact assay and screening method should be confirmed with the laboratory.",
+        "summary": "This test is used for screening for a retroviral infection. Please confirm the exact test included with the laboratory."
       }
     }
   ]
