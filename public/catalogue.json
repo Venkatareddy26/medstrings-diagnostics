@@ -719,7 +719,15 @@
       "name": "Chyle Test",
       "price": 125,
       "category": "Urine examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Urine Chyle Test",
+        "sampleRequired": "Urine",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Detects chyle (lymphatic fluid) in urine. Helps investigate chyluria, a condition in which lymphatic fluid enters the urinary tract.",
+        "summary": "Checks for lymphatic fluid in your urine."
+      }
     },
     {
       "id": "ML038",
