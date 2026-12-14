@@ -614,7 +614,15 @@
       "name": "Urine Glucose",
       "price": 70,
       "category": "Urine examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Urine Glucose Test",
+        "sampleRequired": "Urine",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Detects glucose (sugar) in urine. Helps identify abnormal sugar levels and evaluate possible diabetes-related conditions.",
+        "summary": "Checks whether sugar is present in your urine."
+      }
     },
     {
       "id": "ML031",
