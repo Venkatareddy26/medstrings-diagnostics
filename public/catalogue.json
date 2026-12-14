@@ -858,28 +858,60 @@
       "name": "Renal panel — Complete Profile",
       "price": 800,
       "category": "Renal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Complete Renal Profile",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "A group of tests used to evaluate kidney function, including waste products and important blood chemicals.",
+        "summary": "This test helps check how well your kidneys are working."
+      }
     },
     {
       "id": "ML051",
       "name": "Blood Urea",
       "price": 250,
       "category": "Renal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Blood Urea",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the amount of urea in the blood, a waste product formed when the body breaks down protein.",
+        "summary": "Helps assess kidney function and how your body removes waste."
+      }
     },
     {
       "id": "ML052",
       "name": "Uric Acid",
       "price": 250,
       "category": "Renal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Uric Acid",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures uric acid levels in the blood. It is commonly used to assess gout and monitor uric acid levels.",
+        "summary": "Helps identify high uric acid levels that may contribute to joint pain or kidney stones."
+      }
     },
     {
       "id": "ML053",
       "name": "Serum Creatinine",
       "price": 250,
       "category": "Renal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Serum Creatinine",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures creatinine, a waste product produced by muscles and removed by the kidneys.",
+        "summary": "Helps doctors check how effectively your kidneys filter waste from the blood."
+      }
     },
     {
       "id": "ML054",
@@ -893,7 +925,15 @@
       "name": "BUN",
       "price": 250,
       "category": "Renal panel",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Blood Urea Nitrogen (BUN)",
+        "sampleRequired": "Blood (Serum)",
+        "fastingRequired": "Not usually required",
+        "homeSample": "Available (Yes)",
+        "info": "Measures the amount of nitrogen in the blood that comes from urea. It is used to help assess kidney function.",
+        "summary": "Helps check whether your kidneys are removing waste from your blood properly."
+      }
     },
     {
       "id": "ML056",
