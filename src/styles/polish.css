@@ -116,7 +116,7 @@ body:has(#selection-dock[hidden]) .back-top{bottom:25px}
 .card-delay-225{--card-delay:225ms}
 .centre-contact{display:grid;gap:14px;margin-top:auto}
 .centre-card .centre-contact a{margin-top:0;min-height:24px}
-.card-whatsapp-actions{margin-top:17px;font-size:.8125rem;font-weight:600}
-.card-whatsapp-actions a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:8px 10px;background:#e4f2eb;border:1px solid #c5e0d1;border-radius:8px;color:#28684b;text-underline-offset:4px;text-align:center;line-height:1.5}
+.card-whatsapp-actions{display:flex;justify-content:flex-end;margin-top:17px;font-size:.8125rem;font-weight:600}
+.card-whatsapp-actions a{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:38px;color:#28684b;text-underline-offset:4px;line-height:1.5}
 .card-whatsapp-actions a:hover{text-decoration:underline}
 .card-whatsapp-actions svg{width:15px;height:15px}

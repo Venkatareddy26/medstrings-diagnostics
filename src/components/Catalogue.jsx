@@ -161,7 +161,7 @@ function PackageCard({
           rel="noopener noreferrer"
           aria-label={`Enquire about booking ${item.name} on WhatsApp`}
         >
-          <Icon name="message" /> Enquire about booking
+          Enquire <Icon name="arrow-right" />
         </a>
       </div>
     </article>

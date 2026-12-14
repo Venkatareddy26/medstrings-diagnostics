@@ -46,7 +46,7 @@ function Details({ item, selected, centre, onToggle }) {
         target="_blank"
         rel="noopener noreferrer"
       >
-        Enquire about booking
+        Enquire
       </a>
       <p className="drawer-note">
         Listed price from the Medstrings{" "}
@@ -112,7 +112,7 @@ function Selection({ items, centre, onToggle, onClose }) {
         target="_blank"
         rel="noopener noreferrer"
       >
-        Enquire about booking
+        Enquire
       </a>
       <p className="drawer-note">
         This starts an enquiry. No payment is taken here, and an appointment is
