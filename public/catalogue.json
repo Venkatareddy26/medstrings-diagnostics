@@ -659,7 +659,15 @@
       "name": "Bile Salts",
       "price": 70,
       "category": "Urine examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Urine Bile Salts Test",
+        "sampleRequired": "Urine",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Detects bile salts in urine. Helps evaluate possible liver and bile flow disorders.",
+        "summary": "Checks for bile salts in your urine."
+      }
     },
     {
       "id": "ML034",
