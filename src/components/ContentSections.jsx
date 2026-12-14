@@ -72,7 +72,10 @@ export function HomeCollection() {
             </div>
           </div>
         </div>
-        <a className="button primary" href="tel:+919491650505">
+        <a
+          className="button primary"
+          href="https://ehr.themedstrings.com/med-string-home-samples"
+        >
           Enquire about home collection
         </a>
       </div>
