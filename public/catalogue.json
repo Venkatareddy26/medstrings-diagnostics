@@ -734,7 +734,15 @@
       "name": "Urine Pregnancy Test",
       "price": 200,
       "category": "Urine examination",
-      "level": "Individual test"
+      "level": "Individual test",
+      "details": {
+        "testName": "Urine Pregnancy Test",
+        "sampleRequired": "Urine",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Detects human chorionic gonadotropin (hCG) hormone in urine. Helps confirm pregnancy.",
+        "summary": "Checks whether you are pregnant."
+      }
     },
     {
       "id": "ML039",
