@@ -168,7 +168,7 @@ export function Centres() {
   );
 }
 
-export function FAQ({ testCount, packageCount }) {
+export function FAQ({ testCount }) {
   return (
     <Reveal as="section" className="faq shell" aria-labelledby="faq-title">
       <div>
@@ -222,15 +222,19 @@ export function FAQ({ testCount, packageCount }) {
             <a href="/assets/test-pricelist.pdf" target="_blank" rel="noopener">
               download the original test price list
             </a>
-            . The{" "}
+            . Download the{" "}
             <a
-              href="/assets/wellness-packages.pdf"
+              href="/assets/wellness-packages-mrp.pdf"
               target="_blank"
               rel="noopener"
             >
-              wellness package rate card
+              latest package list
             </a>{" "}
-            includes all {packageCount} packages and their levels.
+            for updated package prices, included tests and preparation details,
+            or view the{" "}
+            <a href="/assets/wellness-packages.pdf" target="_blank" rel="noopener">
+              original package list
+            </a>.
           </p>
         </details>
         <details>

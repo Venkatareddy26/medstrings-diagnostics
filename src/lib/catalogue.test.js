@@ -26,14 +26,13 @@ test("search finds the individual HbA1c test and its original price", () => {
   );
 });
 
-test("category, budget, level and sorting combine without changing source data", () => {
+test("category, budget and sorting combine without changing source data", () => {
   const original = structuredClone(data);
   const result = filterCatalogue(
     data,
     filters({
       category: "Diabetic care",
       budget: 2000,
-      levels: ["Basic", "Standard"],
       sort: "price-low",
     }),
   );
@@ -86,19 +85,38 @@ test("shortcut search clears incompatible filters and reset retains the current 
   assert.equal(filterCatalogue(data, reset).length, data.tests.length);
 });
 
-test("selection totals and WhatsApp enquiry preserve item codes and chosen centre", () => {
+test("selection totals and WhatsApp enquiry use updated package prices and chosen centre", () => {
   const items = ["MW-G01", "MW-D02"].map((id) =>
     data.packages.find((item) => item.id === id),
   );
-  assert.equal(selectionTotal(items), 2170);
+  assert.equal(selectionTotal(items), 2498);
   const url = new URL(enquiryUrl(items, "Malkipuram"));
   assert.equal(url.origin, "https://wa.me");
   assert.equal(url.pathname, "/919491650505");
   const message = url.searchParams.get("text");
   assert.match(message, /Malkipuram/);
-  assert.match(message, /Essential Wellness Pack \(MW-G01\) — ₹970/);
-  assert.match(message, /Diabetic Smart \(MW-D02\) — ₹1,200/);
-  assert.match(message, /Estimated total: ₹2,170/);
+  assert.match(message, /Medstrings Essential Wellness Care — ₹999/);
+  assert.match(message, /Diabetes Smart — ₹1,499/);
+  assert.match(message, /Estimated total: ₹2,498/);
+  assert.doesNotMatch(message, /MW-G01|MW-D02/);
+});
+
+test("new package details retain fasting uncertainty and do not invent lab codes or levels", () => {
+  const hypertension = data.packages.find((item) => item.id === "MW-HYPERTENSION");
+  assert.match(hypertension.details.fastingRequired, /Not specified/);
+  assert.equal(hypertension.level, undefined);
+  assert.equal(catalogueCode(hypertension), null);
+  const advanced = data.packages.find((item) => item.id === "MW-HEALTH-ADVANCED");
+  assert.match(advanced.details.fastingRequired, /Confirm with the care team/);
+  assert.ok(advanced.details.includedTests.includes("Fasting Glucose"));
+  const vital = data.packages.find((item) => item.id === "MW-VITAL");
+  assert.equal(vital.details.parameters, 5);
+  assert.deepEqual(vital.details.includedTests, ["VDRL", "TPHA", "HBsAg", "Retrovirus", "HCV"]);
+  assert.equal(vital.price, 999);
+  assert.equal(vital.mrp, 1200);
+  const message = new URL(enquiryUrl([hypertension, vital], "Bhimavaram")).searchParams.get("text");
+  assert.match(message, /Estimated total: ₹2,998/);
+  assert.doesNotMatch(message, /MW-HYPERTENSION|MW-VITAL|undefined|null/);
 });
 
 test("show more extends the visible limit and an unknown search has no matches", () => {

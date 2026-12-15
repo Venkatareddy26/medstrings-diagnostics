@@ -62,8 +62,8 @@ export function filterCatalogue(data, filters) {
     const preferred = [
       "MW-G01",
       "MW-D02",
-      "MW-P01",
-      "MW-C02",
+      "MW-HEALTH-BASIC",
+      "MW-C03",
       "MW-K01",
       "MW-L01",
     ];

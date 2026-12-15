@@ -19,15 +19,28 @@ function Details({ item, selected, centre, onToggle }) {
       <h2 className="detail-name">{item.details?.testName || item.name}</h2>
       <div className="detail-meta">
         <span className="detail-category">{item.category}</span>
-        <span>{item.level}</span>
+        {item.level && <span>{item.level}</span>}
       </div>
       <div className="detail-price">{money(item.price)}</div>
+      {item.mrp > item.price && (
+        <p className="detail-mrp">
+          MRP <s>{money(item.mrp)}</s>
+        </p>
+      )}
       {item.details && (
         <dl className="test-facts">
-          <div>
-            <dt>Sample required</dt>
-            <dd>{item.details.sampleRequired}</dd>
-          </div>
+          {item.details.parameters && (
+            <div>
+              <dt>Parameters</dt>
+              <dd>{item.details.parameters}</dd>
+            </div>
+          )}
+          {item.details.sampleRequired && (
+            <div>
+              <dt>Sample required</dt>
+              <dd>{item.details.sampleRequired}</dd>
+            </div>
+          )}
           <div>
             <dt>Fasting required</dt>
             <dd>{item.details.fastingRequired}</dd>
@@ -38,20 +51,32 @@ function Details({ item, selected, centre, onToggle }) {
           </div>
         </dl>
       )}
-      <div className="detail-info">
-        <strong>
-          {item.details?.summary ||
-            (isPackage
-              ? "A health check chosen around you."
-              : "Know before your appointment.")}
-        </strong>
-        <p>
-          {item.details?.info ||
-            (isPackage
-              ? "This package is part of the Medstrings MW wellness series. Our care team can walk you through the tests included and help you decide whether it meets your needs."
-              : "Our care team can confirm sample requirements, preparation and availability for this test.")}
-        </p>
-      </div>
+      {item.details?.includedTests && (
+        <section className="package-inclusions" aria-label="Included tests">
+          <h3>Included tests</h3>
+          <ul>
+            {item.details.includedTests.map((name) => (
+              <li key={name}>{name}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {!item.details?.includedTests && (
+        <div className="detail-info">
+          <strong>
+            {item.details?.summary ||
+              (isPackage
+                ? "A health check chosen around you."
+                : "Know before your appointment.")}
+          </strong>
+          <p>
+            {item.details?.info ||
+              (isPackage
+                ? "This package is part of the Medstrings MW wellness series. Our care team can walk you through the tests included and help you decide whether it meets your needs."
+                : "Our care team can confirm sample requirements, preparation and availability for this test.")}
+          </p>
+        </div>
+      )}
       <p className="drawer-note">
         Please confirm {isPackage && "test inclusions, "}fasting requirements,
         collection options and report turnaround time with our care team before
@@ -103,7 +128,9 @@ function Selection({ items, centre, onToggle, onClose }) {
               <h3>{item.name}</h3>
               <small>
                 {catalogueCode(item) && `${catalogueCode(item)} · `}
-                {item.level}
+                {item.details?.parameters
+                  ? `${item.details.parameters} parameters`
+                  : item.level}
               </small>
             </div>
             <div>

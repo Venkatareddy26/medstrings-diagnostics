@@ -7,8 +7,7 @@ const directory = fileURLToPath(new URL("../dist/", import.meta.url));
 const html = await readFile(join(directory, "index.html"), "utf8");
 const visibleHtml = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "");
 assert.match(visibleHtml, /A little clarity\./);
-assert.match(visibleHtml, /Essential Wellness Pack/);
-assert.match(visibleHtml, /28 wellness packages to explore/);
+assert.match(visibleHtml, /Medstrings Essential Wellness Care/);
 assert.equal((visibleHtml.match(/class="package-card /g) ?? []).length, 6);
 assert.doesNotMatch(visibleHtml, /Loading packages/);
 assert.match(visibleHtml, /id="memberships"/);
@@ -26,6 +25,10 @@ assert.ok(
   "The client must receive the same catalogue as the HTML renderer",
 );
 const { catalogue } = JSON.parse(bootstrap[1]);
+assert.match(visibleHtml, new RegExp(`${catalogue.packages.length} wellness packages to explore`));
+for (const name of ["wellness-packages.pdf", "wellness-packages-mrp.pdf"]) {
+  assert.ok(visibleHtml.includes(`/assets/${name}`), `Missing package PDF link: ${name}`);
+}
 assert.deepEqual(
   catalogue,
   JSON.parse(await readFile(join(directory, "catalogue.json"), "utf8")),

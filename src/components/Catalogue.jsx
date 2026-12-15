@@ -128,7 +128,11 @@ function PackageCard({
         <span className="card-symbol">
           <Icon name={categoryIcons[item.category] || "microscope"} />
         </span>
-        <span className="level-pill">{item.level}</span>
+        <span className="level-pill">
+          {item.details?.parameters
+            ? `${item.details.parameters} parameters`
+            : item.level}
+        </span>
       </div>
       <h3>
         <button className="card-title" onClick={() => onDetails(item.id)}>
@@ -136,12 +140,24 @@ function PackageCard({
         </button>
       </h3>
       <p className="card-category">{item.category}</p>
+      {isPackage && item.details?.fastingRequired && (
+        <p className="card-preparation">
+          {["Yes", "No"].includes(item.details.fastingRequired)
+            ? `Fasting required: ${item.details.fastingRequired}`
+            : "Confirm fasting with the care team"}
+        </p>
+      )}
       <div className="card-bottom">
         <div className="price-group">
           <span className="price-label">
             {isPackage ? "Package price" : "MRP"}
           </span>
           <span className="card-price">{money(item.price)}</span>
+          {item.mrp > item.price && (
+            <span className="card-mrp">
+              MRP <s>{money(item.mrp)}</s>
+            </span>
+          )}
         </div>
         <button
           className={`add-button ${selected ? "added" : ""}`}
@@ -207,19 +223,31 @@ export default function Catalogue({
             <span className="eyebrow">KNOW MORE. LIVE WELL.</span>
             <h2 id="catalogue-title">Make your health a priority.</h2>
           </div>
-          <a
-            className="text-link"
-            href={
-              isPackage
-                ? "/assets/wellness-packages.pdf"
-                : "/assets/test-pricelist.pdf"
-            }
-            target="_blank"
-            rel="noopener"
-          >
-            <Icon name="download" /> Download{" "}
-            {isPackage ? "package list" : "original test price list"}
-          </a>
+          <div className="catalogue-downloads">
+            <a
+              className="text-link"
+              href={
+                isPackage
+                  ? "/assets/wellness-packages-mrp.pdf"
+                  : "/assets/test-pricelist.pdf"
+              }
+              target="_blank"
+              rel="noopener"
+            >
+              <Icon name="download" /> Download{" "}
+              {isPackage ? "latest package list" : "original test price list"}
+            </a>
+            {isPackage && (
+              <a
+                className="text-link"
+                href="/assets/wellness-packages.pdf"
+                target="_blank"
+                rel="noopener"
+              >
+                <Icon name="download" /> Original package list
+              </a>
+            )}
+          </div>
         </Reveal>
         <div className="catalogue-toolbar">
           <div

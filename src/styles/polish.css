@@ -125,3 +125,12 @@ body:has(#selection-dock[hidden]) .back-top{bottom:25px}
 .test-facts>div+div{border-top:1px solid var(--line)}
 .test-facts dt{color:var(--muted)}
 .test-facts dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.card-preparation{font-size:.8125rem;color:var(--muted);margin:-9px 0 18px;line-height:1.6}
+.card-mrp{display:block;font-size:.75rem;color:var(--muted);margin-top:4px;letter-spacing:0}
+.detail-mrp{font-size:.875rem;color:var(--muted);margin:-15px 0 24px}
+.package-inclusions{margin:0 0 24px}
+.package-inclusions h3{font-size:1rem;letter-spacing:-.2px;margin-bottom:12px}
+.package-inclusions ul{margin:0;padding-left:21px;color:var(--ink);font-size:.9375rem;line-height:1.8}
+.package-inclusions li+li{margin-top:5px}
+.catalogue-downloads{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:12px 24px}
+@media(max-width:760px){.catalogue-downloads{justify-content:flex-start;gap:12px}}

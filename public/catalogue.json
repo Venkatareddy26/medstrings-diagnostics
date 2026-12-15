@@ -2,24 +2,69 @@
   "packages": [
     {
       "id": "MW-D01",
-      "name": "Diabetic Status",
-      "level": "Basic",
-      "price": 650,
-      "category": "Diabetic care"
+      "code": null,
+      "name": "Diabetes Status",
+      "price": 499,
+      "mrp": 670,
+      "category": "Diabetic care",
+      "details": {
+        "parameters": 2,
+        "fastingRequired": "Yes",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "HbA1c",
+          "FBS / RBS"
+        ]
+      },
+      "sourcePage": 1
     },
     {
       "id": "MW-D02",
-      "name": "Diabetic Smart",
-      "level": "Standard",
-      "price": 1200,
-      "category": "Diabetic care"
+      "code": null,
+      "name": "Diabetes Smart",
+      "price": 1499,
+      "mrp": 1990,
+      "category": "Diabetic care",
+      "details": {
+        "parameters": 23,
+        "fastingRequired": "Yes",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "FBS",
+          "PPBS",
+          "HbA1c",
+          "Serum Creatinine",
+          "Total Bilirubin",
+          "Total Cholesterol",
+          "Triglycerides",
+          "Uric Acid",
+          "Complete Urine Examination"
+        ]
+      },
+      "sourcePage": 1
     },
     {
       "id": "MW-D03",
+      "code": null,
       "name": "Diabetes Total Care",
-      "level": "Advanced",
-      "price": 2400,
-      "category": "Diabetic care"
+      "price": 3099,
+      "mrp": 4090,
+      "category": "Diabetic care",
+      "details": {
+        "parameters": 38,
+        "fastingRequired": "Yes",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "FBS",
+          "PPBS",
+          "HOMA-IR",
+          "HbA1c",
+          "Serum Creatinine",
+          "Total Bilirubin",
+          "Total Cholesterol"
+        ]
+      },
+      "sourcePage": 1
     },
     {
       "id": "MW-D04",
@@ -30,17 +75,51 @@
     },
     {
       "id": "MW-L01",
-      "name": "Liver Essential Care",
-      "level": "Basic",
-      "price": 1500,
-      "category": "Liver care"
+      "code": null,
+      "name": "Liver Wellness Essential",
+      "price": 1399,
+      "mrp": 1470,
+      "category": "Liver care",
+      "details": {
+        "parameters": 27,
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "Complete Liver Panel",
+          "Complete Hemogram",
+          "Total Cholesterol",
+          "Triglycerides",
+          "RBS"
+        ]
+      },
+      "sourcePage": 2
     },
     {
       "id": "MW-L02",
-      "name": "Liver Advanced Care",
-      "level": "Standard",
-      "price": 3500,
-      "category": "Liver care"
+      "code": null,
+      "name": "Liver Wellness Advanced",
+      "price": 4299,
+      "mrp": 4770,
+      "category": "Liver care",
+      "details": {
+        "parameters": 47,
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "Complete Liver Panel",
+          "Complete Hemogram",
+          "Total Cholesterol",
+          "Triglycerides",
+          "RBS",
+          "Complete Urine Examination",
+          "PT/INR",
+          "Serum Lipase",
+          "Serum Amylase",
+          "Serum Calcium",
+          "Vitamin B12"
+        ]
+      },
+      "sourcePage": 2
     },
     {
       "id": "MW-L03",
@@ -58,10 +137,26 @@
     },
     {
       "id": "MW-K01",
+      "code": null,
       "name": "Kidney Wellness Check",
-      "level": "Basic",
-      "price": 1250,
-      "category": "Kidney care"
+      "price": 2199,
+      "mrp": 2620,
+      "category": "Kidney care",
+      "details": {
+        "parameters": 39,
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "Complete Renal Panel",
+          "Complete Hemogram",
+          "Complete Urine Examination",
+          "Serum Electrolytes",
+          "RBS",
+          "Serum Phosphorus",
+          "Serum Calcium"
+        ]
+      },
+      "sourcePage": 2
     },
     {
       "id": "MW-K02",
@@ -100,10 +195,31 @@
     },
     {
       "id": "MW-C03",
+      "code": null,
       "name": "Cardiac Wellness Check",
-      "level": "Advanced",
-      "price": 3500,
-      "category": "Cardiac care"
+      "price": 5999,
+      "mrp": 6920,
+      "category": "Cardiac care",
+      "details": {
+        "parameters": 31,
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "Complete Hemogram",
+          "ESR",
+          "Complete Lipid Panel",
+          "Serum Electrolytes",
+          "Uric Acid",
+          "Serum Creatinine",
+          "Total Bilirubin",
+          "RBS",
+          "CPK-MB",
+          "Troponin-I",
+          "Serum Calcium",
+          "D-Dimer"
+        ]
+      },
+      "sourcePage": 3
     },
     {
       "id": "MW-C04",
@@ -114,10 +230,27 @@
     },
     {
       "id": "MW-G01",
-      "name": "Essential Wellness Pack",
-      "level": "Basic",
-      "price": 970,
-      "category": "General wellness"
+      "code": null,
+      "name": "Medstrings Essential Wellness Care",
+      "price": 999,
+      "mrp": 1620,
+      "category": "General wellness",
+      "details": {
+        "parameters": 35,
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "Complete Hemogram",
+          "Complete Urine Examination",
+          "RBS",
+          "ESR",
+          "Triglycerides",
+          "Total Cholesterol",
+          "Total Bilirubin",
+          "Serum Creatinine"
+        ]
+      },
+      "sourcePage": 3
     },
     {
       "id": "MW-G02",
@@ -128,10 +261,31 @@
     },
     {
       "id": "MW-G03",
-      "name": "Advanced Wellness Pack",
-      "level": "Advanced",
-      "price": 3420,
-      "category": "General wellness"
+      "code": null,
+      "name": "Medstrings Advanced Wellness Care",
+      "price": 3999,
+      "mrp": 4970,
+      "category": "General wellness",
+      "details": {
+        "parameters": 41,
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "Complete Hemogram",
+          "Complete Urine Examination",
+          "Serum Electrolytes",
+          "ESR",
+          "RBS",
+          "Serum Calcium",
+          "Serum Creatinine",
+          "Total Bilirubin",
+          "Uric Acid",
+          "Total Cholesterol",
+          "Triglycerides",
+          "Vitamin Plus"
+        ]
+      },
+      "sourcePage": 3
     },
     {
       "id": "MW-G04",
@@ -195,6 +349,186 @@
       "level": "Premium",
       "price": 6999,
       "category": "Full body checkup"
+    },
+    {
+      "id": "MW-FEVER",
+      "code": null,
+      "name": "Fever Panel Essential",
+      "price": 2199,
+      "mrp": 2500,
+      "category": "Specialised care",
+      "details": {
+        "parameters": 34,
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "Complete Hemogram",
+          "Complete Urine Examination",
+          "Dengue Check",
+          "Widal Test",
+          "Malaria Check",
+          "ESR",
+          "CRP"
+        ]
+      },
+      "sourcePage": 4
+    },
+    {
+      "id": "MW-HEALTH-BASIC",
+      "code": null,
+      "name": "Basic Health Check",
+      "price": 2499,
+      "mrp": 2850,
+      "category": "Full body checkup",
+      "details": {
+        "parameters": 40,
+        "fastingRequired": "Yes",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "Complete Blood Picture",
+          "Complete Urine Examination",
+          "Serum Creatinine",
+          "Blood Urea Nitrogen",
+          "Triglycerides",
+          "Glycosylated Hemoglobin (HbA1c)",
+          "Direct and Indirect Bilirubin Test",
+          "Fasting Glucose",
+          "TSH",
+          "Uric Acid",
+          "ESR"
+        ]
+      },
+      "sourcePage": 4
+    },
+    {
+      "id": "MW-HEALTH-ADVANCED",
+      "code": null,
+      "name": "Advanced Health Check",
+      "price": 5500,
+      "mrp": 7220,
+      "category": "Full body checkup",
+      "details": {
+        "parameters": 51,
+        "fastingRequired": "Confirm with the care team; the price list marks No but includes Fasting Glucose.",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "Complete Hemogram",
+          "Complete Urine Examination",
+          "Serum Creatinine",
+          "Blood Urea Nitrogen",
+          "Serum Calcium",
+          "Fasting Glucose",
+          "Lipid Profile",
+          "Glycosylated Hemoglobin (HbA1c)",
+          "Direct and Indirect Bilirubin Test",
+          "Serum Magnesium",
+          "ESR",
+          "Thyroid Function Test",
+          "Serum Phosphorus",
+          "Uric Acid",
+          "Vitamin D",
+          "Vitamin B12"
+        ]
+      },
+      "sourcePage": 4
+    },
+    {
+      "id": "MW-MASTER",
+      "code": null,
+      "name": "Medstrings Master Wellness - Annual Care",
+      "price": 8999,
+      "mrp": 10500,
+      "category": "Full body checkup",
+      "details": {
+        "parameters": 63,
+        "fastingRequired": "Yes",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "Complete Hemogram",
+          "Complete Urine Examination",
+          "Complete Renal Panel",
+          "Complete Liver Panel",
+          "Complete Lipid Panel",
+          "Complete Electrolytes Panel",
+          "Glycosylated Hemoglobin (HbA1c)",
+          "RBS",
+          "PPBS",
+          "Thyroid Function Test",
+          "Vitamin D",
+          "Vitamin B12",
+          "AEC",
+          "Troponin-I",
+          "Amylase",
+          "Lipase"
+        ]
+      },
+      "sourcePage": 5
+    },
+    {
+      "id": "MW-VITAL",
+      "code": null,
+      "name": "Vital Screening",
+      "price": 999,
+      "mrp": 1200,
+      "category": "Specialised care",
+      "details": {
+        "parameters": 5,
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "VDRL",
+          "TPHA",
+          "HBsAg",
+          "Retrovirus",
+          "HCV"
+        ]
+      },
+      "sourcePage": 5
+    },
+    {
+      "id": "MW-PANCREATIC",
+      "code": null,
+      "name": "Pancreatic Wellness Check",
+      "price": 1850,
+      "mrp": 2250,
+      "category": "Specialised care",
+      "details": {
+        "parameters": 21,
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "Complete Hemogram",
+          "Direct and Indirect Bilirubin",
+          "Serum Calcium",
+          "Amylase",
+          "Lipase"
+        ]
+      },
+      "sourcePage": 5
+    },
+    {
+      "id": "MW-HYPERTENSION",
+      "code": null,
+      "name": "Hypertension Smartcare",
+      "price": 1999,
+      "mrp": 2470,
+      "category": "Cardiac care",
+      "details": {
+        "parameters": 41,
+        "fastingRequired": "Not specified in the price list; confirm with the care team.",
+        "homeSample": "Available (Yes)",
+        "includedTests": [
+          "Complete Blood Picture",
+          "Complete Urine Examination",
+          "Serum Electrolytes",
+          "Serum Creatinine",
+          "Blood Urea Nitrogen",
+          "FBS / RBS",
+          "Uric Acid",
+          "Lipid Profile"
+        ]
+      },
+      "sourcePage": 6
     }
   ],
   "tests": [
