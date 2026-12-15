@@ -6,7 +6,17 @@ import { join } from "node:path";
 const directory = fileURLToPath(new URL("../dist/", import.meta.url));
 const html = await readFile(join(directory, "index.html"), "utf8");
 const visibleHtml = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "");
-assert.match(visibleHtml, /A little clarity\./);
+assert.match(visibleHtml, /Diagnostic care,/);
+assert.match(visibleHtml, /TESTING MADE SIMPLE\. COMFORT MADE PERSONAL\./);
+assert.doesNotMatch(visibleHtml, /A little clarity\./);
+for (const heading of [
+  "Choose Your Preferred Time",
+  "Comfort at Your Doorstep",
+  "Reports at Your Fingertips",
+]) {
+  assert.equal(visibleHtml.split(heading).length - 1, 1);
+}
+assert.match(visibleHtml, /href="https:\/\/ehr\.themedstrings\.com\/med-string-home-samples"/);
 assert.match(visibleHtml, /Medstrings Essential Wellness Care/);
 assert.equal((visibleHtml.match(/class="package-card /g) ?? []).length, 6);
 assert.doesNotMatch(visibleHtml, /Loading packages/);

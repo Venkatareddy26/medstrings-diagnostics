@@ -1,6 +1,6 @@
 import Icon from "./Icon.jsx";
 import SearchInput from "./SearchInput.jsx";
-import { Count } from "../hooks/useMotion.jsx";
+import { Count, Reveal } from "../hooks/useMotion.jsx";
 
 export default function Hero({
   query,
@@ -10,29 +10,36 @@ export default function Hero({
   testCount,
 }) {
   return (
-    <section className="hero shell" aria-labelledby="hero-title">
+    <section
+      className="hero shell"
+      id="home-collection"
+      aria-labelledby="hero-title"
+    >
       <div className="hero-inner">
         <div className="hero-image" aria-hidden="true" />
         <div className="hero-copy">
           <span className="eyebrow">
-            <span className="eyebrow-line" /> M LAB &amp; DIAGNOSTICS
+            TESTING MADE SIMPLE. COMFORT MADE PERSONAL.
           </span>
           <h1 id="hero-title">
-            <span className="headline-line">A little clarity.</span>
+            <span className="headline-line">Diagnostic care,</span>
             <span className="headline-line">
-              A healthier <em>you.</em>
+              right at your <em>doorstep.</em>
             </span>
           </h1>
           <p>
-            Your next step to better health starts here.
-            <br /> Thoughtful wellness packages. Clear, upfront prices.
+            Enjoy safe, hassle-free blood sample collection at home, at a time
+            that works best for you.
           </p>
           <div className="hero-actions">
-            <a className="button primary" href="#catalogue">
-              Explore packages
+            <a
+              className="button primary"
+              href="https://ehr.themedstrings.com/med-string-home-samples"
+            >
+              Enquire about home collection
             </a>
-            <a className="button hero-secondary" href="#home-collection">
-              <Icon name="home" /> Care at home
+            <a className="button hero-secondary" href="#catalogue">
+              Explore packages
             </a>
           </div>
           <div className="hero-trust">
@@ -81,6 +88,39 @@ export default function Hero({
           </span>
         </div>
       </div>
+      <Reveal
+        as="ol"
+        className="hero-collection-steps"
+        aria-label="How home sample collection works"
+      >
+        {[
+          [
+            "calendar",
+            "Choose Your Preferred Time",
+            "Schedule your home sample collection at a time convenient for you.",
+          ],
+          [
+            "home",
+            "Comfort at Your Doorstep",
+            "Our trained professionals visit your home for safe and hygienic sample collection.",
+          ],
+          [
+            "file",
+            "Reports at Your Fingertips",
+            "Receive your test reports online, with easy access and guidance from our team.",
+          ],
+        ].map(([icon, title, description]) => (
+          <li key={title}>
+            <span className="hero-step-icon">
+              <Icon name={icon} />
+            </span>
+            <div>
+              <h2>{title}</h2>
+              <p>{description}</p>
+            </div>
+          </li>
+        ))}
+      </Reveal>
       <form
         className="search-panel"
         id="search-form"

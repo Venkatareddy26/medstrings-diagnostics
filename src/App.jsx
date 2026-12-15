@@ -7,7 +7,6 @@ import Memberships from "./components/Memberships.jsx";
 import BookingDialogs from "./components/BookingDialogs.jsx";
 import Icon from "./components/Icon.jsx";
 import {
-  HomeCollection,
   Centres,
   FAQ,
   Closing,
@@ -154,7 +153,6 @@ export default function App({ initialCatalogue, initialYear }) {
           onSearch={search}
         />
         <Memberships centre={centre} />
-        <HomeCollection />
         <Centres />
         <FAQ
           testCount={data.tests.length}

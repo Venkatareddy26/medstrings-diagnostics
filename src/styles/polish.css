@@ -132,3 +132,16 @@ body:has(#selection-dock[hidden]) .back-top{bottom:25px}
 .package-inclusions h3{font-size:1rem;letter-spacing:-.2px;margin-bottom:12px}
 .package-inclusions ul{margin:0;padding-left:21px;color:var(--ink);font-size:.9375rem;line-height:1.8}
 .package-inclusions li+li{margin-top:5px}
+
+/* Home collection introduction and steps in the hero. */
+.hero-copy>.eyebrow{max-width:520px;font-size:.6875rem;letter-spacing:1.2px;line-height:1.8}
+.hero-collection-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:24px 0 0;padding:28px;list-style:none;border:1px solid var(--line);border-radius:18px;background:#fff}
+.hero-collection-steps li{display:flex;align-items:flex-start;gap:14px;min-width:0}
+.hero-step-icon{display:grid;place-items:center;flex-shrink:0;width:46px;height:46px;border-radius:12px;color:var(--teal);background:#edf5f6}
+.hero-step-icon svg{width:23px;height:23px}
+.hero-collection-steps h2{font-size:.9375rem;line-height:1.5;letter-spacing:-.25px;margin:0 0 7px}
+.hero-collection-steps p{font-size:.875rem;line-height:1.7;color:var(--muted)}
+.hero .search-panel{margin:24px auto 0;transform:none}
+.hero .search-suggestions{margin-top:15px}
+@media(max-width:1050px) and (min-width:761px){.hero-collection-steps{gap:20px;padding:24px}.hero-collection-steps li{display:block}.hero-step-icon{margin-bottom:14px}}
+@media(max-width:760px){.hero-actions{flex-direction:column;align-items:stretch;max-width:365px}.hero-actions .button{white-space:normal;text-align:center;min-height:46px;margin:0}.hero-copy>.eyebrow{font-size:.625rem;letter-spacing:1px}.hero-image{inset:50% 0 0}.hero-inner:before{background:linear-gradient(180deg,#edf6f9 0%,#edf6f9 50%,#edf6f9d4 64%,#edf6f900 86%)}.hero-collection-steps{grid-template-columns:1fr;gap:24px;padding:24px 20px;margin-top:18px}.hero-collection-steps h2{font-size:1rem}.hero-collection-steps p{font-size:.875rem}.hero .search-panel{margin-top:20px;width:100%}}

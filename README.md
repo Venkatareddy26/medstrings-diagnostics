@@ -89,3 +89,7 @@ The original and new package PDFs were initially retained as separate downloads.
 Hypertension Smartcare has neither fasting option checked, so its preparation is marked unspecified. Advanced Health Check marks fasting No but includes Fasting Glucose; the UI asks visitors to confirm with the care team rather than presenting No as settled guidance (https://medlineplus.gov/lab-tests/blood-glucose-test/). The broken Direct and Indirect Bilirubin text on PDF page 4 is joined into one test. Vitamin Plus on page 3 is retained as named, without inventing its component tests. All other stated fasting flags follow the supplied document. Individual test records and membership terms are unchanged by this update.
 
 The production build verifies that no PDF links or PDF assets are published. Catalogue data remains unchanged at 35 packages and 143 individual tests.
+
+## Home collection banner: 15 December 2026
+
+The supplied Testing made simple / Comfort made personal copy now appears in the top hero, replacing the earlier A little clarity headline. Diagnostic is spelled correctly and doorstep is one word. The three scheduling, doorstep collection and online report steps follow the banner in a responsive row that stacks on mobile. The former lower home collection block was moved here to avoid repeating the same content. The #home-collection navigation anchor now targets the hero, and its enquiry button retains https://ehr.themedstrings.com/med-string-home-samples. Package/test data, memberships and the removal of PDF downloads are unchanged.
