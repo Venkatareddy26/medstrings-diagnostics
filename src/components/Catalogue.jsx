@@ -223,31 +223,6 @@ export default function Catalogue({
             <span className="eyebrow">KNOW MORE. LIVE WELL.</span>
             <h2 id="catalogue-title">Make your health a priority.</h2>
           </div>
-          <div className="catalogue-downloads">
-            <a
-              className="text-link"
-              href={
-                isPackage
-                  ? "/assets/wellness-packages-mrp.pdf"
-                  : "/assets/test-pricelist.pdf"
-              }
-              target="_blank"
-              rel="noopener"
-            >
-              <Icon name="download" /> Download{" "}
-              {isPackage ? "latest package list" : "original test price list"}
-            </a>
-            {isPackage && (
-              <a
-                className="text-link"
-                href="/assets/wellness-packages.pdf"
-                target="_blank"
-                rel="noopener"
-              >
-                <Icon name="download" /> Original package list
-              </a>
-            )}
-          </div>
         </Reveal>
         <div className="catalogue-toolbar">
           <div

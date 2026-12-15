@@ -102,11 +102,6 @@ const drawings = {
       <path d="M14 2H5v20h14V7l-5-5ZM14 2v6h5M8 12h8M8 16h8" />
     </>
   ),
-  download: (
-    <>
-      <path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4" />
-    </>
-  ),
   home: (
     <>
       <path d="m3 10 9-7 9 7M5 9v12h14V9M9 21v-8h6v8" />

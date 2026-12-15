@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFile, access } from "node:fs/promises";
+import { readFile, access, readdir } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 
@@ -26,9 +26,12 @@ assert.ok(
 );
 const { catalogue } = JSON.parse(bootstrap[1]);
 assert.match(visibleHtml, new RegExp(`${catalogue.packages.length} wellness packages to explore`));
-for (const name of ["wellness-packages.pdf", "wellness-packages-mrp.pdf"]) {
-  assert.ok(visibleHtml.includes(`/assets/${name}`), `Missing package PDF link: ${name}`);
-}
+assert.doesNotMatch(visibleHtml, /href="[^"]*\.pdf(?:[?#][^"]*)?"/i);
+assert.deepEqual(
+  (await readdir(join(directory, "assets"))).filter((name) => /\.pdf$/i.test(name)),
+  [],
+  "PDF downloads must not be included in the published assets",
+);
 assert.deepEqual(
   catalogue,
   JSON.parse(await readFile(join(directory, "catalogue.json"), "utf8")),

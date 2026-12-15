@@ -132,5 +132,3 @@ body:has(#selection-dock[hidden]) .back-top{bottom:25px}
 .package-inclusions h3{font-size:1rem;letter-spacing:-.2px;margin-bottom:12px}
 .package-inclusions ul{margin:0;padding-left:21px;color:var(--ink);font-size:.9375rem;line-height:1.8}
 .package-inclusions li+li{margin-top:5px}
-.catalogue-downloads{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:12px 24px}
-@media(max-width:760px){.catalogue-downloads{justify-content:flex-start;gap:12px}}

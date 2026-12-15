@@ -168,7 +168,7 @@ export function Centres() {
   );
 }
 
-export function FAQ({ testCount }) {
+export function FAQ({ testCount, packageCount }) {
   return (
     <Reveal as="section" className="faq shell" aria-labelledby="faq-title">
       <div>
@@ -218,23 +218,9 @@ export function FAQ({ testCount }) {
         <details>
           <summary>Where can I see the full price list?</summary>
           <p>
-            You can browse all {testCount} individual tests above or{" "}
-            <a href="/assets/test-pricelist.pdf" target="_blank" rel="noopener">
-              download the original test price list
-            </a>
-            . Download the{" "}
-            <a
-              href="/assets/wellness-packages-mrp.pdf"
-              target="_blank"
-              rel="noopener"
-            >
-              latest package list
-            </a>{" "}
-            for updated package prices, included tests and preparation details,
-            or view the{" "}
-            <a href="/assets/wellness-packages.pdf" target="_blank" rel="noopener">
-              original package list
-            </a>.
+            Browse all {packageCount} wellness packages and {testCount}{" "}
+            individual tests in the <a href="#catalogue">catalogue above</a>.
+            Open a package or test to view its listed price and available details.
           </p>
         </details>
         <details>

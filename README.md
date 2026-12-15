@@ -31,7 +31,7 @@ Regression tests cover searching, combined filters, catalogue tabs, selection to
 - src/lib/catalogue.js: filtering, search, state transitions and enquiry helpers.
 - src/styles/: responsive styling and animation styles.
 - public/catalogue.json: package/test names, codes, prices in INR and supplied test details.
-- public/assets/: images, favicon and downloadable rate cards.
+- public/assets/: images and favicon.
 - public/fonts/: locally hosted fonts and their OFL license notices.
 - index.html: Vite HTML entry point and page metadata.
 - vite.config.js and vercel.json: development and deployment settings.
@@ -46,11 +46,11 @@ Test/package cards, detail dialogs and the selection drawer each offer one "Enqu
 
 ## Performance and security
 
-Images use WebP; fonts are self-hosted. The catalogue is embedded safely in the generated HTML to avoid an additional initial data request. Pages remain readable without JavaScript; the downloadable rate cards and phone links provide a fallback for interactive features.
+Images use WebP; fonts are self-hosted. The catalogue is embedded safely in the generated HTML to avoid an additional initial data request. Pages remain readable without JavaScript; listed prices and phone links remain available.
 
-Vercel serves the site over HTTPS. vercel.json sets a same-origin Content Security Policy without unsafe-inline or unsafe-eval, blocks framing, restricts browser permissions and disables MIME sniffing. Preview uses the same security headers for local verification. Fingerprinted CSS/JS use immutable caching; catalogue and PDF prices revalidate. Keep canonical and sitemap URLs in sync if a custom domain is added.
+Vercel serves the site over HTTPS. vercel.json sets a same-origin Content Security Policy without unsafe-inline or unsafe-eval, blocks framing, restricts browser permissions and disables MIME sniffing. Preview uses the same security headers for local verification. Fingerprinted CSS/JS use immutable caching; catalogue prices revalidate. Keep canonical and sitemap URLs in sync if a custom domain is added.
 
-Before publishing changes, run npm test, npm run build and npm audit, then check npm run preview. Dependency audits only report known advisories; continue keeping dependencies and public rate cards current. Never place secrets in public files or VITE_ variables, which are delivered to visitors.
+Before publishing changes, run npm test, npm run build and npm audit, then check npm run preview. Dependency audits only report known advisories; continue keeping dependencies and catalogue prices current. Never place secrets in public files or VITE_ variables, which are delivered to visitors.
 
 ## Pro Health memberships
 
@@ -62,7 +62,7 @@ The original LIVE terms describe the extra-discount cycle as both a quarter and 
 
 On 14 December 2026, 23 existing hematology/stool tests received supplied sample requirements, fasting and home collection availability, descriptions and patient summaries. Seven prices were updated to match the supplied text: ESR ₹150, Platelet Count ₹200, AEC ₹200, and PCV/MCV/MCH/MCHC ₹100 each. Full test names are searchable. WhatsApp sender names and timestamps are excluded from public data.
 
-The supplied CT record is incomplete and contains duplicate BT text, so CT remains unchanged. Reticulocyte Count and Stool Analysis await test codes before being added; do not assign the pasted list's sequence numbers as catalogue codes. Existing Rh Group remains separate from Blood Group. Downloadable PDFs retain the original rate cards and are labelled accordingly; catalogue prices include the supplied updates.
+The supplied CT record is incomplete and contains duplicate BT text, so CT remains unchanged. Reticulocyte Count and Stool Analysis await test codes before being added; do not assign the pasted list's sequence numbers as catalogue codes. Existing Rh Group remains separate from Blood Group. Catalogue prices include the supplied updates. PDF downloads were subsequently removed at the user's request.
 
 Urine Appearance details were also supplied on 14 December 2026 and added to the existing ML027 record at ₹100. The separately supplied combined Urine Albumin & Glucose test at ₹150 awaits clarification, since the catalogue currently has separate protein and glucose tests.
 
@@ -78,12 +78,14 @@ Supplied serology/infection details were added to ML113–ML115 and ML117–ML12
 
 Supplied details were added for CA-125, Anti-CCP, Total IgE and eight existing vitamin/mineral tests. Total IgE is now ₹1,000 and Vitamin B12 + D is ₹2,200. The repeated 25-Hydroxy Vitamin D text updates ML097 once; 1,25-Dihydroxy Vitamin D (ML096) is a separate assay and remains unchanged. Serum ANA (₹1,800), CD3/CD4/CD8 counts (₹2,000), Western Blot (₹3,500), H. pylori (₹2,500), urine ACR (₹750) and urine PCR (₹360) were added with code: null. Existing category assignments remain unchanged; the four new miscellaneous assays use Other Category Tests. ACR and PCR use Biochemistry.
 
-The user requested a total of 143 and delegated choosing the duplicate to remove. ML054 was removed while retaining the fully detailed ML077 Serum Phosphorus at ₹350. MedlinePlus lists Serum phosphorus as an alternate name for the phosphorus blood test: https://medlineplus.gov/ency/article/003478.htm. The original PDFs remain unchanged. The supplied category-summary counts are not hard-coded; live totals are derived from catalogue data.
+The user requested a total of 143 and delegated choosing the duplicate to remove. ML054 was removed while retaining the fully detailed ML077 Serum Phosphorus at ₹350. MedlinePlus lists Serum phosphorus as an alternate name for the phosphorus blood test: https://medlineplus.gov/ency/article/003478.htm. Original source documents were not modified; PDF assets were later removed from the website. The supplied category-summary counts are not hard-coded; live totals are derived from catalogue data.
 
 ## Package update: 15 December 2026
 
 The supplied TESTS_Pakages_MRP_LIST (1).pdf contains 16 packages with discounted prices, MRPs, parameter counts, inclusions, fasting flags and home collection availability. Nine matching packages were updated and seven new packages were added. The user requested keeping packages absent from this PDF, so 19 existing packages remain unchanged: 35 packages total alongside 143 individual tests. Existing IDs are retained only for matching packages; official package codes and levels are not invented when absent from the new PDF. Updated package entries use code: null. Older entries retain their original levels and codes.
 
-Both package PDFs remain available: public/assets/wellness-packages.pdf is the original document and public/assets/wellness-packages-mrp.pdf is the new supplied document, copied without alterations. The original individual test PDF is also retained. Both package downloads are linked in the catalogue and FAQ. New package cards show listed parameter counts, discounted prices and crossed-out MRPs; detail dialogs show the included tests and collection/preparation details. Parameter counts refer to the source's reported parameters, not the number of test groups listed.
+The original and new package PDFs were initially retained as separate downloads. Following the user's revised instruction on 15 December 2026, all three PDF assets and all download links were removed from the website. The catalogue and FAQ now direct visitors to package and test details on the page. New package cards show listed parameter counts, discounted prices and crossed-out MRPs; detail dialogs show the included tests and collection/preparation details. Parameter counts refer to the source's reported parameters, not the number of test groups listed.
 
 Hypertension Smartcare has neither fasting option checked, so its preparation is marked unspecified. Advanced Health Check marks fasting No but includes Fasting Glucose; the UI asks visitors to confirm with the care team rather than presenting No as settled guidance (https://medlineplus.gov/lab-tests/blood-glucose-test/). The broken Direct and Indirect Bilirubin text on PDF page 4 is joined into one test. Vitamin Plus on page 3 is retained as named, without inventing its component tests. All other stated fasting flags follow the supplied document. Individual test records and membership terms are unchanged by this update.
+
+The production build verifies that no PDF links or PDF assets are published. Catalogue data remains unchanged at 35 packages and 143 individual tests.
