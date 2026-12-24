@@ -102,8 +102,8 @@ Before launch:
 
 - Replace the invented demo doctors, fees and timings in src/lib/care.js with real, verified profiles and remove `sample: true`.
 - Confirm the four specialities, the ₹199 starting fee, video consultations and the centres that offer clinic visits.
-- Remove the noindex tag from both HTML files, add the pages to public/sitemap.xml and link to them from the lab page.
+- Remove the noindex tag from both HTML files and add the pages to public/sitemap.xml. The lab page already links to them, so do not merge while the content is still demo.
 
 The three pages reuse the lab page styles. Doctor portraits and hero artwork in public/assets/care/ are original illustrations; the speciality photos on the old site carry stock-library watermarks and were not copied.
 
-/login/ is a demo switch, not authentication: it asks for no password and turns on invented sample activity for the current tab (src/hooks/useDemoSession.js). Replace it with the real login before launch. /home/ is public and contains no real patient data; account links open the existing themedstrings.com pages. Consultation requests open WhatsApp and are not stored. The lab page accepts a search in its address, such as /?q=HbA1c.
+/login/ is a demo switch, not authentication: it accepts only the public sample details (demo / demo123), checks them in the browser, sends nothing and turns on invented sample activity for the current tab (src/hooks/useDemoSession.js). Replace it with the real login before launch. /home/ is public and contains no real patient data; account links open the existing themedstrings.com pages. Consultation requests open WhatsApp and are not stored. The lab page accepts a search in its address, such as /?q=HbA1c.

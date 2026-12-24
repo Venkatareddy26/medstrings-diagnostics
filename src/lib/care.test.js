@@ -13,6 +13,7 @@ import {
   matchSpecialities,
   searchCare,
 } from "./care.js";
+import { isDemoLogin } from "../hooks/useDemoSession.js";
 
 const data = JSON.parse(
   readFileSync(new URL("../../public/catalogue.json", import.meta.url), "utf8"),
@@ -83,6 +84,12 @@ test("doctor filters combine and never reorder the source list", () => {
   );
   assert.deepEqual(doctors.map(({ id }) => id), order);
   assert.ok(conditions.every((item) => findSpeciality(item.speciality)));
+});
+
+test("the demo login accepts only the published sample details", () => {
+  assert.equal(isDemoLogin(" Demo ", "demo123"), true);
+  assert.equal(isDemoLogin("demo", "Demo123"), false);
+  assert.equal(isDemoLogin("", ""), false);
 });
 
 test("all featured packages exist in the catalogue", () => {

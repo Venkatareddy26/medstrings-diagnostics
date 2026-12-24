@@ -4,6 +4,12 @@ import { useEffect, useState } from "react";
 // current tab. Replace it with the real Medstrings login before launch.
 const KEY = "medstrings-demo";
 export const demoPatient = "Demo Patient";
+// Public sample details shown on the login page. Never put a real login here:
+// everything in this file is delivered to visitors.
+export const demoLogin = { username: "demo", password: "demo123" };
+export const isDemoLogin = (username, password) =>
+  username.trim().toLowerCase() === demoLogin.username &&
+  password === demoLogin.password;
 
 export function startDemo() {
   try {

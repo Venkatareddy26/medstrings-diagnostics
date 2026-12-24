@@ -145,3 +145,15 @@ body:has(#selection-dock[hidden]) .back-top{bottom:25px}
 .hero .search-suggestions{margin-top:15px}
 @media(max-width:1050px) and (min-width:761px){.hero-collection-steps{gap:20px;padding:24px}.hero-collection-steps li{display:block}.hero-step-icon{margin-bottom:14px}}
 @media(max-width:760px){.hero-actions{flex-direction:column;align-items:stretch;max-width:365px}.hero-actions .button{white-space:normal;text-align:center;min-height:46px;margin:0}.hero-copy>.eyebrow{font-size:.625rem;letter-spacing:1px}.hero-image{inset:50% 0 0}.hero-inner:before{background:linear-gradient(180deg,#edf6f9 0%,#edf6f9 50%,#edf6f9d4 64%,#edf6f900 86%)}.hero-collection-steps{grid-template-columns:1fr;gap:24px;padding:24px 20px;margin-top:18px}.hero-collection-steps h2{font-size:1rem}.hero-collection-steps p{font-size:.875rem}.hero .search-panel{margin-top:20px;width:100%}}
+
+/* Links between the lab page and the other Medstrings pages. */
+.account-link{display:flex;align-items:center;gap:8px;min-height:43px;padding:0 15px;border-radius:10px;background:var(--blue);color:#fff;font-size:.875rem;font-weight:500;white-space:nowrap;transition:background .2s}
+.account-link:hover{background:#0b3e62}.account-link svg{width:18px;height:18px}
+.site-pages{display:none}
+@media(max-width:1240px){
+.account-link,.header nav .nav-clinic{display:none}
+.site-pages{display:flex;gap:8px;margin-bottom:18px;overflow-x:auto;scrollbar-width:none}
+.site-pages a{display:flex;align-items:center;min-height:42px;padding:0 13px;border-radius:10px;background:#f0f6f9;font-size:.875rem;font-weight:500;white-space:nowrap}
+.site-pages a[aria-current]{background:#dcecf3;color:var(--blue)}
+.site-pages a:last-child{background:var(--blue);color:#fff}
+}

@@ -182,7 +182,7 @@ export function Footer({ initialYear }) {
   return (
     <Reveal as="footer" className="footer">
       <div className="shell footer-main">
-        <a href="https://themedstrings.com/" aria-label="Medstrings home">
+        <a href="/home/" aria-label="Medstrings home">
           <img
             src="/assets/medstrings-logo.webp"
             alt="Medstrings"
@@ -197,7 +197,8 @@ export function Footer({ initialYear }) {
           Bringing care closer to you.
         </p>
         <div>
-          <a href="https://themedstrings.com/">Medstrings home</a>
+          <a href="/home/">Medstrings home</a>
+          <a href="/clinic-care/">Clinic care</a>
           <a href="#memberships">Pro Health memberships</a>
           <a href="#centres">Our centres</a>
           <a href="tel:+919491650505">Contact care team</a>

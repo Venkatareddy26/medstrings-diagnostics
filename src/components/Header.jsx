@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import Icon from "./Icon.jsx";
+import useDemoSession from "../hooks/useDemoSession.js";
 import { useActiveSection, useReducedMotion } from "../hooks/useMotion.jsx";
 
 export default function Header({
@@ -10,6 +11,7 @@ export default function Header({
   onSelection,
 }) {
   const active = useActiveSection();
+  const signedIn = useDemoSession();
   const reduced = useReducedMotion();
   const badge = useRef(null);
   const previousCount = useRef(selectionCount);
@@ -48,7 +50,7 @@ export default function Header({
       <header className={`header shell ${scrolled ? "scrolled" : ""}`}>
         <a
           className="brand"
-          href="https://themedstrings.com/"
+          href="/home/"
           aria-label="Medstrings home"
         >
           <img
@@ -63,6 +65,9 @@ export default function Header({
           M Lab<span>&amp; Diagnostics</span>
         </a>
         <nav aria-label="Main navigation">
+          <a className="nav-clinic" href="/clinic-care/">
+            Clinic care
+          </a>
           {[
             ["catalogue", "Explore tests"],
             ["memberships", "Memberships"],
@@ -80,6 +85,12 @@ export default function Header({
           ))}
         </nav>
         <div className="header-actions">
+          <a
+            className="account-link"
+            href={signedIn ? "/home/" : "/login/"}
+          >
+            <Icon name="user" /> {signedIn ? "My health" : "Log in"}
+          </a>
           <button
             className="location-button"
             id="location-button"
@@ -107,6 +118,16 @@ export default function Header({
           </button>
         </div>
       </header>
+      <nav className="site-pages shell" aria-label="Medstrings services">
+        <a href="/home/">Home</a>
+        <a href="/clinic-care/">Clinic care</a>
+        <a href="/" aria-current="page">
+          Lab tests
+        </a>
+        <a href={signedIn ? "/home/" : "/login/"}>
+          {signedIn ? "My health" : "Log in"}
+        </a>
+      </nav>
     </>
   );
 }
