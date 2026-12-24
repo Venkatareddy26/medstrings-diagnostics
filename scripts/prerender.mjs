@@ -5,7 +5,7 @@ import { serializePageData } from "../src/lib/pageData.js";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const temporary = resolve(root, ".build-ssr");
-const { render } = await import(
+const { render, renderPage, featuredPackages } = await import(
   pathToFileURL(join(temporary, "entry-server.js"))
 );
 try {
@@ -13,16 +13,33 @@ try {
     await readFile(join(root, "public/catalogue.json"), "utf8"),
   );
   const year = new Date().getFullYear();
-  const template = await readFile(join(root, "dist/index.html"), "utf8");
   const placeholder = '<div id="root"></div>';
-  if (!template.includes(placeholder)) throw new Error("Missing HTML root");
-  const html = template.replace(
-    placeholder,
-    () =>
-      `<div id="root">${render(catalogue, year)}</div>` +
-      `<script id="page-data" type="application/json">${serializePageData({ catalogue, year })}</script>`,
-  );
-  await writeFile(join(root, "dist/index.html"), html);
+  async function prerender(file, content, data) {
+    const path = join(root, "dist", file);
+    const template = await readFile(path, "utf8");
+    if (!template.includes(placeholder))
+      throw new Error(`Missing HTML root in ${file}`);
+    const html = template.replace(
+      placeholder,
+      () =>
+        `<div id="root">${content}</div>` +
+        `<script id="page-data" type="application/json">${serializePageData(data)}</script>`,
+    );
+    await writeFile(path, html);
+  }
+  await prerender("index.html", render(catalogue, year), { catalogue, year });
+  const pages = {
+    "clinic-care": { year },
+    login: {},
+    home: {
+      year,
+      featured: featuredPackages(catalogue),
+      packageCount: catalogue.packages.length,
+      testCount: catalogue.tests.length,
+    },
+  };
+  for (const [name, props] of Object.entries(pages))
+    await prerender(`${name}/index.html`, renderPage(name, props), props);
   console.log(
     `Prerendered ${catalogue.packages.length} packages and ${catalogue.tests.length} tests into static HTML.`,
   );

@@ -125,6 +125,9 @@ export function catalogueCode(item) {
   return item.code === null ? null : (item.code ?? item.id);
 }
 
+export const whatsappUrl = (message) =>
+  "https://wa.me/919491650505?text=" + encodeURIComponent(message);
+
 export function enquiryUrl(items, centre) {
   const message =
     `Hello Medstrings, I would like to enquire about booking the following at ${centre}:\n\n` +
@@ -135,5 +138,5 @@ export function enquiryUrl(items, centre) {
       )
       .join("\n") +
     `\n\nEstimated total: ${money(selectionTotal(items))}. Please confirm availability, preparation and collection options.`;
-  return "https://wa.me/919491650505?text=" + encodeURIComponent(message);
+  return whatsappUrl(message);
 }

@@ -64,6 +64,17 @@ export default function App({ initialCatalogue, initialYear }) {
       return valid.length === previous.length ? previous : valid;
     });
   }, [allItems, loading, error, setSelection]);
+  // Links from the homepage can open the catalogue with a search (/?q=…).
+  useEffect(() => {
+    const query = new URLSearchParams(window.location.search).get("q")?.trim();
+    if (loading || error || !query) return;
+    dispatch({
+      type: "shortcut",
+      query,
+      tab: matchingTab(data, query, "packages"),
+    });
+    document.getElementById("catalogue")?.scrollIntoView();
+  }, [data, loading, error]);
   useEffect(() => {
     if (!toast) return;
     const timer = setTimeout(() => setToast(null), 2400);

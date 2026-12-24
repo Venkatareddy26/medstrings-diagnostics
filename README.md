@@ -93,3 +93,17 @@ The production build verifies that no PDF links or PDF assets are published. Cat
 ## Home collection banner: 15 December 2026
 
 The supplied Testing made simple / Comfort made personal copy now appears in the top hero, replacing the earlier A little clarity headline. Diagnostic is spelled correctly and doorstep is one word. The three scheduling, doorstep collection and online report steps follow the banner in a responsive row that stacks on mobile. The former lower home collection block was moved here to avoid repeating the same content. The #home-collection navigation anchor now targets the hero, and its enquiry button retains https://ehr.themedstrings.com/med-string-home-samples. Package/test data, memberships and the removal of PDF downloads are unchanged.
+
+## Clinic care and signed-in home: 24 December 2026
+
+/clinic-care/ (src/pages/ClinicCare.jsx) and /home/ (src/pages/MemberHome.jsx) redesign the matching pages of themedstrings.com. Shared content and links are in src/lib/care.js; styles are in src/styles/care.css. Both are prerendered like the lab page.
+
+Before launch:
+
+- Replace the invented demo doctors, fees and timings in src/lib/care.js with real, verified profiles and remove `sample: true`.
+- Confirm the four specialities, the ₹199 starting fee, video consultations and the centres that offer clinic visits.
+- Remove the noindex tag from both HTML files, add the pages to public/sitemap.xml and link to them from the lab page.
+
+The three pages reuse the lab page styles. Doctor portraits and hero artwork in public/assets/care/ are original illustrations; the speciality photos on the old site carry stock-library watermarks and were not copied.
+
+/login/ is a demo switch, not authentication: it asks for no password and turns on invented sample activity for the current tab (src/hooks/useDemoSession.js). Replace it with the real login before launch. /home/ is public and contains no real patient data; account links open the existing themedstrings.com pages. Consultation requests open WhatsApp and are not stored. The lab page accepts a search in its address, such as /?q=HbA1c.

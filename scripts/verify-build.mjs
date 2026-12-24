@@ -51,6 +51,20 @@ const assets = [
 ].map((match) => match[1]);
 for (const asset of assets) await access(join(directory, asset.slice(1)));
 assert.ok(assets.some((asset) => /index-[\w-]+\.js$/.test(asset)));
+for (const [page, expected] of [
+  ["clinic-care", /Request a consultation/],
+  ["login", /This is a demo/],
+  ["home", /All your care,/],
+]) {
+  const content = await readFile(join(directory, page, "index.html"), "utf8");
+  assert.match(content, expected);
+  assert.match(content, /id="page-data"/);
+  assert.doesNotMatch(content, /\s(?:style|on\w+)=/i);
+  for (const [, asset] of content.matchAll(
+    /(?:src|href)="(\/(?:assets|fonts)\/[^"?#]+)"/g,
+  ))
+    await access(join(directory, asset.slice(1)));
+}
 console.log(
   "Verified prerendered content, bootstrap parity, CSP-compatible markup and local asset paths.",
 );
