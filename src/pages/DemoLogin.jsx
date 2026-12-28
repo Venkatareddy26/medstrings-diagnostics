@@ -30,10 +30,10 @@ export default function DemoLogin() {
         <section className="login-panel">
           <a href="/home/" aria-label="Medstrings home">
             <img
-              src="/assets/medstrings-lab-logo.png"
-              alt="Medstrings Lab & Diagnostics"
-              width="480"
-              height="480"
+              src="/assets/medstrings-main-logo.png"
+              alt="Medstrings"
+              width="600"
+              height="200"
             />
           </a>
           <h1>Log in</h1>
