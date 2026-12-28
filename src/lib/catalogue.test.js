@@ -16,13 +16,13 @@ const data = JSON.parse(
 );
 const filters = (overrides) => ({ ...initialFilters, ...overrides });
 
-test("search finds the individual HbA1c test and its original price", () => {
+test("search finds the individual HbA1c test and its current price", () => {
   const tab = matchingTab(data, "hba1c", "packages");
   assert.equal(tab, "tests");
   const result = filterCatalogue(data, filters({ tab, query: "hba1c" }));
   assert.deepEqual(
     result.map(({ id, price }) => ({ id, price })),
-    [{ id: "ML068", price: 600 }],
+    [{ id: "ML068", price: 500 }],
   );
 });
 
@@ -134,7 +134,7 @@ test("booking enquiry uses the confirmed WhatsApp number and selected centre", (
     const enquiry = new URL(enquiryUrl([testItem], centre));
     assert.equal(enquiry.origin, "https://wa.me");
     assert.equal(enquiry.pathname, "/919491650505");
-    assert.match(enquiry.searchParams.get("text"), /HbA1c \(ML068\) — ₹600/);
+    assert.match(enquiry.searchParams.get("text"), /HbA1c \(ML068\) — ₹500/);
     assert.ok(enquiry.searchParams.get("text").includes(centre));
     assert.match(
       enquiry.searchParams.get("text"),

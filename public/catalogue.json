@@ -1102,7 +1102,7 @@
     {
       "id": "ML053",
       "name": "Serum Creatinine",
-      "price": 250,
+      "price": 150,
       "category": "Renal panel",
       "level": "Individual test",
       "details": {
@@ -1280,7 +1280,7 @@
     {
       "id": "ML068",
       "name": "HbA1c",
-      "price": 600,
+      "price": 500,
       "category": "Biochemistry",
       "level": "Individual test"
     },
