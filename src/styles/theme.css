@@ -81,12 +81,42 @@ h1 em:after { background: #70a1ff; }
   background: linear-gradient(135deg, #edf3ff, #e5eeff);
 }
 .membership-card {
-  --plan-color: var(--blue);
-  --plan-tint: var(--brand-soft);
+  --plan-color: #765300;
+  --plan-accent: #facc15;
+  --plan-tint: #fff8d6;
+  border-top: 5px solid var(--plan-accent);
+  background: linear-gradient(180deg, var(--plan-tint), #fff 210px);
 }
-.membership-life { --plan-color: #164fb8; --plan-tint: #eaf1ff; }
-.membership-grade { --plan-color: #163c93; --plan-tint: #e7edff; }
-.membership-elite { --plan-color: #102b70; --plan-tint: #e5ebfa; }
+.membership-life {
+  --plan-color: #9a3412;
+  --plan-accent: #fb923c;
+  --plan-tint: #fff0e2;
+}
+.membership-grade {
+  --plan-color: #166534;
+  --plan-accent: #22c55e;
+  --plan-tint: #e8f8ed;
+}
+.membership-elite {
+  --plan-color: #0047c2;
+  --plan-accent: #2563eb;
+  --plan-tint: #e7efff;
+}
+.membership-card .membership-symbol {
+  background: var(--plan-accent);
+  color: var(--plan-color);
+}
+.membership-elite .membership-symbol { color: #fff; }
+.membership-card .membership-enquire {
+  color: var(--plan-color);
+  border-color: var(--plan-accent);
+  background: var(--plan-tint);
+}
+.membership-card .membership-enquire:hover {
+  background: var(--plan-accent);
+  color: var(--ink);
+}
+.membership-elite .membership-enquire:hover { color: #fff; }
 .membership-collection { background: var(--brand-tint); border-color: var(--line); }
 .demo-activity span { color: var(--blue); background: var(--brand-soft); }
 .centre-help, .prescription-band, .service-row li:first-child a {
