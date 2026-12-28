@@ -82,41 +82,50 @@ h1 em:after { background: #70a1ff; }
 }
 .membership-card {
   --plan-color: #765300;
-  --plan-accent: #facc15;
-  --plan-tint: #fff8d6;
-  border-top: 5px solid var(--plan-accent);
-  background: linear-gradient(180deg, var(--plan-tint), #fff 210px);
+  --plan-heading-end: #b87900;
+  --plan-tint: var(--brand-soft);
+  border-top: 1px solid var(--line);
+  background: #fff;
 }
 .membership-life {
   --plan-color: #9a3412;
-  --plan-accent: #fb923c;
-  --plan-tint: #fff0e2;
+  --plan-heading-end: #c55410;
 }
 .membership-grade {
   --plan-color: #166534;
-  --plan-accent: #22c55e;
-  --plan-tint: #e8f8ed;
+  --plan-heading-end: #168647;
 }
 .membership-elite {
   --plan-color: #0047c2;
-  --plan-accent: #2563eb;
-  --plan-tint: #e7efff;
+  --plan-heading-end: #3571de;
+}
+.membership-card h3 { color: var(--plan-color); width: fit-content; }
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+  .membership-card h3 {
+    background: linear-gradient(100deg, var(--plan-color), var(--plan-heading-end));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
 }
 .membership-card .membership-symbol {
-  background: var(--plan-accent);
-  color: var(--plan-color);
+  background: var(--brand-soft);
+  color: var(--blue);
 }
-.membership-elite .membership-symbol { color: #fff; }
+.membership-card .membership-audience { color: var(--muted); }
+.membership-card .membership-highlights svg { color: var(--blue); }
 .membership-card .membership-enquire {
-  color: var(--plan-color);
-  border-color: var(--plan-accent);
-  background: var(--plan-tint);
+  color: var(--blue);
+  border-color: var(--line);
+  background: #fff;
 }
 .membership-card .membership-enquire:hover {
-  background: var(--plan-accent);
-  color: var(--ink);
+  background: var(--brand-soft);
+  color: var(--blue);
 }
-.membership-elite .membership-enquire:hover { color: #fff; }
+@media (forced-colors: active) {
+  .membership-card h3 { background: none; color: CanvasText; }
+}
 .membership-collection { background: var(--brand-tint); border-color: var(--line); }
 .demo-activity span { color: var(--blue); background: var(--brand-soft); }
 .centre-help, .prescription-band, .service-row li:first-child a {
