@@ -156,11 +156,25 @@ h1 em:after { background: #70a1ff; }
 .care-page .header .brand img { width: 154px; height: auto; }
 .care-page .footer-main img { width: 174px; height: auto; }
 .login-page .login-panel>a>img { width: 174px; height: auto; }
+.header .main-brand img { width: 154px; height: auto; }
+.header .lab-logo { display: flex; flex-shrink: 0; align-items: center; }
+.header .lab-logo img { display: block; width: 70px; height: 70px; object-fit: contain; }
+.footer-main img[src="/assets/medstrings-main-logo.png"] { width: 174px; height: auto; }
 
 @media (max-width: 760px) {
   .header .brand img { width: 65px; height: 65px; }
   .care-page .header .brand img { width: 116px; height: auto; }
+  .header .main-brand img { width: 112px; height: auto; }
+  .header .lab-logo { display: flex; }
+  .header .lab-logo img { width: 58px; height: 58px; }
   .footer-main img { width: 96px; height: 96px; }
+}
+
+@media (max-width: 440px) {
+  .header:has(.main-brand) { gap: 8px; }
+  .header .main-brand img { width: 100px; }
+  .header .lab-logo img { width: 50px; height: 50px; }
+  .header:has(.main-brand) .brand-divider { display: none; }
 }
 
 @media (max-width: 1050px) and (min-width: 761px) {

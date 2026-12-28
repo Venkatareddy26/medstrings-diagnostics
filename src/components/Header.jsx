@@ -49,20 +49,25 @@ export default function Header({
       </div>
       <header className={`header shell ${scrolled ? "scrolled" : ""}`}>
         <a
-          className="brand"
+          className="brand main-brand"
           href="/home/"
           aria-label="Medstrings home"
         >
           <img
-            src="/assets/medstrings-lab-logo.png"
-            alt="Medstrings Lab & Diagnostics"
-            width="480"
-            height="480"
+            src="/assets/medstrings-main-logo.png"
+            alt="Medstrings"
+            width="600"
+            height="200"
           />
         </a>
         <span className="brand-divider" />
-        <a className="lab-brand" href="#">
-          M Lab<span>&amp; Diagnostics</span>
+        <a className="lab-brand lab-logo" href="#home-collection" aria-label="M Lab & Diagnostics">
+          <img
+            src="/assets/medstrings-lab-logo.png"
+            alt="M Lab & Diagnostics"
+            width="480"
+            height="480"
+          />
         </a>
         <nav aria-label="Main navigation">
           <a className="nav-clinic" href="/clinic-care/">
