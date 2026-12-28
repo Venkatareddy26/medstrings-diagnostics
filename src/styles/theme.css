@@ -1,0 +1,130 @@
+/* Medstrings royal blue, based on the supplied brand reference.
+   Loaded after page styles so every entry point shares the same palette. */
+:root {
+  --blue: #0047c2;
+  --blue-hover: #003596;
+  --navy: #12316b;
+  --ink: #192e50;
+  --muted: #526580;
+  --teal: var(--blue);
+  --line: #d7e3f6;
+  --pale: #f0f5ff;
+  --mint: #e7efff;
+  --brand-soft: #e7efff;
+  --brand-tint: #f5f8ff;
+}
+
+::selection { background: #cbdcff; color: #12316b; }
+:is(button, a, input, summary, select):focus-visible {
+  outline-color: var(--blue);
+}
+.topbar { background: var(--blue); color: #fff; }
+.primary, .care-login, .add-button.added {
+  background: var(--blue);
+  color: #fff;
+}
+.primary:hover, .care-login:hover, .add-button.added:hover {
+  background: var(--blue-hover);
+  color: #fff;
+}
+.primary { box-shadow: 0 6px 18px #0047c21f; }
+.primary:hover { box-shadow: 0 9px 24px #0047c22e; }
+.header.scrolled { border-color: #c4d7fa; }
+.hero-inner, .login-brand { background-color: var(--brand-soft); }
+.hero-inner:before {
+  background: linear-gradient(90deg, #edf3ff 0%, #edf3fff2 30%, #edf3ff8a 50%, #edf3ff00 76%);
+}
+.care-page .hero-inner:before {
+  background: linear-gradient(90deg, #edf3ff 0%, #edf3ffd9 30%, #edf3ff00 45%);
+}
+.hero-inner:after { background: linear-gradient(0deg, #c5d8ff80, transparent 28%); }
+h1 em:after { background: #70a1ff; }
+.eyebrow, .card-symbol, .doctor-body .doctor-speciality,
+.card-whatsapp-actions a { color: var(--blue); }
+.hero-label-icon, .feature-symbol, .hero-step-icon,
+.card-symbol, .concern .concern-icon,
+.concern:nth-child(n) .concern-icon {
+  background: var(--brand-soft);
+  color: var(--blue);
+}
+.hero-collection-steps { border-color: var(--line); }
+.hero-secondary, .outline, .add-button {
+  color: var(--blue);
+  border-color: #b8cef2;
+}
+.location-button, .care-pill, .care-services a, .site-pages a {
+  background: var(--brand-tint);
+}
+.location-button:hover, .account-link:hover, .care-pill:hover,
+.care-menu a:hover, .home-results li a:hover, .icon-button:hover,
+.add-button:hover { background: var(--brand-soft); }
+.care-login { background: var(--blue); }
+.site-pages a[aria-current], .care-services a.active {
+  background: var(--brand-soft);
+  color: var(--blue);
+}
+.catalogue-section {
+  background: linear-gradient(180deg, #f0f5ff, #f8faff);
+  border-color: #e5edfc;
+}
+.centres-section, .closing { background: var(--brand-tint); }
+.tabs, .mode-picker>div { background: var(--brand-soft); border-color: var(--line); }
+.package-card:before { background: linear-gradient(90deg, var(--blue), #70a1ff); }
+.package-card:hover, .doctor-card:hover,
+.concern:hover, .concern.selected { border-color: #9ebdf1; }
+.search-panel:focus-within, .catalogue-search:focus-within {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px #0047c21a;
+}
+.help-card, .detail-info, .compare-grid article,
+.compare-grid article:nth-child(2), .doctor-strip {
+  background: linear-gradient(135deg, #edf3ff, #e5eeff);
+}
+.membership-card {
+  --plan-color: var(--blue);
+  --plan-tint: var(--brand-soft);
+}
+.membership-life { --plan-color: #164fb8; --plan-tint: #eaf1ff; }
+.membership-grade { --plan-color: #163c93; --plan-tint: #e7edff; }
+.membership-elite { --plan-color: #102b70; --plan-tint: #e5ebfa; }
+.membership-collection { background: var(--brand-tint); border-color: var(--line); }
+.demo-activity span { color: var(--blue); background: var(--brand-soft); }
+.centre-help, .prescription-band, .service-row li:first-child a {
+  background: linear-gradient(135deg, var(--blue), #073493);
+}
+.selection-dock { background: #003aa6f5; }
+.centre-help p, .centre-help>span:last-child,
+.centre-help>span:first-child svg, .prescription-band .eyebrow,
+.prescription-band li:before, .selection-dock>div>span {
+  color: #e0eaff;
+}
+.selection-dock .button:hover, .prescription-band .button:hover {
+  background: var(--brand-soft);
+}
+.footer { background: var(--blue); color: #fff; }
+.footer-main p, .footer-main>div, .footer-bottom {
+  color: #e0eaff;
+  border-color: #ffffff38;
+}
+.footer-main>a {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #fff;
+}
+.footer-main a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+@media (max-width: 1050px) and (min-width: 761px) {
+  .hero-inner:before {
+    background: linear-gradient(90deg, #edf3ff 0%, #edf3ffe0 36%, #edf3ff60 70%, transparent);
+  }
+}
+@media (max-width: 760px) {
+  .hero-inner:before, .care-page .hero-inner:before {
+    background: linear-gradient(180deg, #edf3ff 0%, #edf3ff 50%, #edf3ffd4 64%, #edf3ff00 86%);
+  }
+  .hero-inner:after { background: linear-gradient(0deg, #e4edfff2, transparent 27%); }
+  .footer-main>a { padding: 10px 12px; }
+}
