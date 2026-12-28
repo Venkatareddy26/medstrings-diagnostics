@@ -22,7 +22,7 @@
       "id": "MW-D02",
       "code": null,
       "name": "Diabetes Smart",
-      "price": 1499,
+      "price": 1399,
       "mrp": 1990,
       "category": "Diabetic care",
       "details": {
@@ -47,7 +47,7 @@
       "id": "MW-D03",
       "code": null,
       "name": "Diabetes Total Care",
-      "price": 3099,
+      "price": 2999,
       "mrp": 4090,
       "category": "Diabetic care",
       "details": {
@@ -77,7 +77,7 @@
       "id": "MW-L01",
       "code": null,
       "name": "Liver Wellness Essential",
-      "price": 1399,
+      "price": 1500,
       "mrp": 1470,
       "category": "Liver care",
       "details": {
@@ -98,7 +98,7 @@
       "id": "MW-L02",
       "code": null,
       "name": "Liver Wellness Advanced",
-      "price": 4299,
+      "price": 3500,
       "mrp": 4770,
       "category": "Liver care",
       "details": {
@@ -132,7 +132,7 @@
       "id": "MW-L04",
       "name": "Liver Premium",
       "level": "Premium",
-      "price": 5999,
+      "price": 5399,
       "category": "Liver care"
     },
     {
