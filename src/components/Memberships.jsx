@@ -171,10 +171,9 @@ export default function Memberships({ centre }) {
           <div>
             <h3>Membership care, closer to home.</h3>
             <p>
-              Complimentary home sample collection on diagnostic orders over
-              ₹899, within a 3 km radius. For LIVE, LIFE and GRADE, lower-value
-              orders carry a ₹25/km fee; extra charges apply beyond 3 km. Ask
-              our team about collection availability and any other charges.
+              Home sample collection is complimentary on orders of ₹899 and
+              above. Applicable charges apply for orders below ₹899. Contact our
+              team for slot availability.
             </p>
           </div>
         </Reveal>

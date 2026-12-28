@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <title>Medstrings Lab &amp; Diagnostics</title>
+  <rect width="100" height="100" rx="12" fill="#fff"/>
+  <g fill="#0750b9">
+    <path d="M16 12H33L44 37H12ZM67 12H84L88 37H56ZM11 49H29L23 88H5ZM35 49H44L50 61L56 49H65L52 88H48ZM71 49H89L95 88H77Z"/>
+  </g>
+  <g transform="translate(70 25) scale(.29)">
+    <path d="M-5-18H5V-8L14-13L19-5L10 0L19 5L14 13L5 8V18H-5V8L-14 13L-19 5L-10 0L-19-5L-14-13L-5-8Z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M-14 0H-5L-2 5L1-8L4 9L7 0H14" fill="none" stroke="#0750b9" stroke-width="1.5" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -107,10 +107,10 @@ export default function SiteFrame({
       <header className={`header shell ${scrolled ? "scrolled" : ""}`}>
         <a className="brand" href="/home/" aria-label="Medstrings home">
           <img
-            src="/assets/medstrings-logo.webp"
-            alt="Medstrings"
-            width="174"
-            height="55"
+            src="/assets/medstrings-lab-logo.png"
+            alt="Medstrings Lab & Diagnostics"
+            width="480"
+            height="480"
           />
         </a>
         <span className="brand-divider" />
@@ -154,10 +154,10 @@ export default function SiteFrame({
         <div className="shell footer-main">
           <a href="/home/" aria-label="Medstrings home">
             <img
-              src="/assets/medstrings-logo.webp"
-              alt="Medstrings"
-              width="174"
-              height="55"
+              src="/assets/medstrings-lab-logo.png"
+              alt="Medstrings Lab & Diagnostics"
+              width="480"
+              height="480"
               loading="lazy"
             />
           </a>

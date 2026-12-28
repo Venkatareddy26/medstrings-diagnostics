@@ -184,10 +184,10 @@ export function Footer({ initialYear }) {
       <div className="shell footer-main">
         <a href="/home/" aria-label="Medstrings home">
           <img
-            src="/assets/medstrings-logo.webp"
-            alt="Medstrings"
-            width="174"
-            height="55"
+            src="/assets/medstrings-lab-logo.png"
+            alt="Medstrings Lab & Diagnostics"
+            width="480"
+            height="480"
             loading="lazy"
           />
         </a>
