@@ -21,6 +21,7 @@ import {
   matchingTab,
   money,
   selectionTotal,
+  catalogueForCentre,
 } from "./lib/catalogue.js";
 
 const validSelection = (value) =>
@@ -28,7 +29,7 @@ const validSelection = (value) =>
 const validCentre = (value) => ["Bhimavaram", "Malkipuram"].includes(value);
 
 export default function App({ initialCatalogue, initialYear }) {
-  const { data, loading, error } = useCatalogue(initialCatalogue);
+  const { data: catalogue, loading, error } = useCatalogue(initialCatalogue);
   const [filters, dispatch] = useReducer(filtersReducer, initialFilters);
   const [selection, setSelection] = usePersistentState(
     "medstrings-selection",
@@ -41,6 +42,7 @@ export default function App({ initialCatalogue, initialYear }) {
     "Bhimavaram",
     validCentre,
   );
+  const data = useMemo(() => catalogueForCentre(catalogue, centre), [catalogue, centre]);
   const [modal, setModal] = useState(null);
   const [toast, setToast] = useState(null);
   const reduced = useReducedMotion();

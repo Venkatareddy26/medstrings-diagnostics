@@ -1057,7 +1057,8 @@
     {
       "id": "ML050",
       "name": "Renal panel — Complete Profile",
-      "price": 550,
+      "price": 800,
+      "branchPrices": { "Bhimavaram": 800, "Malkipuram": 550 },
       "category": "Renal panel",
       "level": "Individual test",
       "details": {

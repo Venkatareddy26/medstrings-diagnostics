@@ -9,12 +9,28 @@ import {
   initialFilters,
   matchingTab,
   selectionTotal,
+  catalogueForCentre,
 } from "./catalogue.js";
 
 const data = JSON.parse(
   readFileSync(new URL("../../public/catalogue.json", import.meta.url), "utf8"),
 );
 const filters = (overrides) => ({ ...initialFilters, ...overrides });
+
+test("renal profile prices follow the selected branch in filters and enquiries", () => {
+  const original = structuredClone(data);
+  for (const [centre, price] of [["Bhimavaram", 800], ["Malkipuram", 550]]) {
+    const priced = catalogueForCentre(data, centre);
+    const item = priced.tests.find((test) => test.id === "ML050");
+    assert.equal(item.price, price);
+    assert.equal(selectionTotal([item]), price);
+    assert.ok(filterCatalogue(priced, filters({ tab: "tests", query: "renal", budget: 700 })).some((test) => test.id === "ML050") === (price < 700));
+    const message = new URL(enquiryUrl([item], centre)).searchParams.get("text");
+    assert.ok(message.includes(`${centre}:`));
+    assert.ok(message.includes(`₹${price}`));
+  }
+  assert.deepEqual(data, original);
+});
 
 test("search finds the individual HbA1c test and its current price", () => {
   const tab = matchingTab(data, "hba1c", "packages");

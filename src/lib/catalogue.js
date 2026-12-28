@@ -10,6 +10,13 @@ export const categories = [
 export const categoryIcons = Object.fromEntries(categories);
 export const packageLevels = ["Basic", "Standard", "Advanced", "Premium"];
 export const money = (value) => "₹" + value.toLocaleString("en-IN");
+export function catalogueForCentre(data, centre) {
+  const applyPrice = (item) => {
+    const price = item.branchPrices?.[centre];
+    return Number.isFinite(price) ? { ...item, price } : item;
+  };
+  return { ...data, packages: data.packages.map(applyPrice), tests: data.tests.map(applyPrice) };
+}
 export const initialFilters = {
   tab: "packages",
   query: "",
