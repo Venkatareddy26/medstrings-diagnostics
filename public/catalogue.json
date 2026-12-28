@@ -67,13 +67,6 @@
       "sourcePage": 1
     },
     {
-      "id": "MW-D04",
-      "name": "Diabetic Premium Care",
-      "level": "Premium",
-      "price": 3499,
-      "category": "Diabetic care"
-    },
-    {
       "id": "MW-L01",
       "code": null,
       "name": "Liver Wellness Essential",
@@ -122,20 +115,6 @@
       "sourcePage": 2
     },
     {
-      "id": "MW-L03",
-      "name": "Liver Comprehensive",
-      "level": "Advanced",
-      "price": 4500,
-      "category": "Liver care"
-    },
-    {
-      "id": "MW-L04",
-      "name": "Liver Premium",
-      "level": "Premium",
-      "price": 5999,
-      "category": "Liver care"
-    },
-    {
       "id": "MW-K01",
       "code": null,
       "name": "Kidney Wellness Check",
@@ -157,41 +136,6 @@
         ]
       },
       "sourcePage": 2
-    },
-    {
-      "id": "MW-K02",
-      "name": "Kidney Essential",
-      "level": "Standard",
-      "price": 1999,
-      "category": "Kidney care"
-    },
-    {
-      "id": "MW-K03",
-      "name": "Kidney Advanced",
-      "level": "Advanced",
-      "price": 2799,
-      "category": "Kidney care"
-    },
-    {
-      "id": "MW-K04",
-      "name": "Kidney Premium",
-      "level": "Premium",
-      "price": 3999,
-      "category": "Kidney care"
-    },
-    {
-      "id": "MW-C01",
-      "name": "Cardiac Basic",
-      "level": "Basic",
-      "price": 999,
-      "category": "Cardiac care"
-    },
-    {
-      "id": "MW-C02",
-      "name": "Cardiac Screening",
-      "level": "Standard",
-      "price": 1499,
-      "category": "Cardiac care"
     },
     {
       "id": "MW-C03",
@@ -222,13 +166,6 @@
       "sourcePage": 3
     },
     {
-      "id": "MW-C04",
-      "name": "Cardiac Premium",
-      "level": "Premium",
-      "price": 3999,
-      "category": "Cardiac care"
-    },
-    {
       "id": "MW-G01",
       "code": null,
       "name": "Medstrings Essential Wellness Care",
@@ -251,13 +188,6 @@
         ]
       },
       "sourcePage": 3
-    },
-    {
-      "id": "MW-G02",
-      "name": "General Smart",
-      "level": "Standard",
-      "price": 1499,
-      "category": "General wellness"
     },
     {
       "id": "MW-G03",
@@ -286,69 +216,6 @@
         ]
       },
       "sourcePage": 3
-    },
-    {
-      "id": "MW-G04",
-      "name": "Ultimate Wellness Pack",
-      "level": "Premium",
-      "price": 5999,
-      "category": "General wellness"
-    },
-    {
-      "id": "MW-S01",
-      "name": "Anemia Check",
-      "level": "Basic",
-      "price": 1200,
-      "category": "Specialised care"
-    },
-    {
-      "id": "MW-S02",
-      "name": "Allergy Check – Basic",
-      "level": "Standard",
-      "price": 1250,
-      "category": "Specialised care"
-    },
-    {
-      "id": "MW-S03",
-      "name": "Thyroid Wellness Pack",
-      "level": "Advanced",
-      "price": 2430,
-      "category": "Specialised care"
-    },
-    {
-      "id": "MW-S04",
-      "name": "Vertigo Check",
-      "level": "Premium",
-      "price": 3500,
-      "category": "Specialised care"
-    },
-    {
-      "id": "MW-P01",
-      "name": "Executive Basic",
-      "level": "Basic",
-      "price": 2999,
-      "category": "Full body checkup"
-    },
-    {
-      "id": "MW-P02",
-      "name": "Executive Health Check",
-      "level": "Standard",
-      "price": 4999,
-      "category": "Full body checkup"
-    },
-    {
-      "id": "MW-P03",
-      "name": "Advanced Executive",
-      "level": "Advanced",
-      "price": 5999,
-      "category": "Full body checkup"
-    },
-    {
-      "id": "MW-P04",
-      "name": "Elite Full Body Check",
-      "level": "Premium",
-      "price": 6999,
-      "category": "Full body checkup"
     },
     {
       "id": "MW-FEVER",

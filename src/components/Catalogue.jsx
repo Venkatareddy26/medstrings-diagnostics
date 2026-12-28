@@ -31,7 +31,7 @@ function Select({ id, label, value, onChange, children }) {
   );
 }
 
-function Filters({ state, dispatch, categoryOptions }) {
+function Filters({ state, dispatch, categoryOptions, availableLevels }) {
   const [expanded, setExpanded] = useState(false);
   const isPackage = state.tab === "packages";
   return (
@@ -55,19 +55,19 @@ function Filters({ state, dispatch, categoryOptions }) {
           <option key={name}>{name}</option>
         ))}
       </Select>
+      {isPackage && availableLevels.length > 0 && <>
       <button
         className="mobile-level-toggle"
         id="mobile-level-toggle"
-        hidden={!isPackage}
         aria-controls="level-filter"
         aria-expanded={expanded}
         onClick={() => setExpanded((value) => !value)}
       >
         Package levels <Icon name="chevron" />
       </button>
-      <fieldset id="level-filter" hidden={!isPackage}>
+      <fieldset id="level-filter">
         <legend>Package level</legend>
-        {packageLevels.map((level) => (
+        {availableLevels.map((level) => (
           <label key={level}>
             <input
               type="checkbox"
@@ -80,6 +80,7 @@ function Filters({ state, dispatch, categoryOptions }) {
           </label>
         ))}
       </fieldset>
+      </>}
       <Select
         id="budget"
         label="Your budget"
@@ -198,6 +199,9 @@ export default function Catalogue({
 }) {
   const isPackage = state.tab === "packages";
   const items = useMemo(() => filterCatalogue(data, state), [data, state]);
+  const availableLevels = packageLevels.filter((level) =>
+    data.packages.some((item) => item.level === level),
+  );
   const categoryOptions = isPackage
     ? categories.map(([name]) => name)
     : [...new Set(data.tests.map((item) => item.category))];
@@ -297,6 +301,7 @@ export default function Catalogue({
             state={state}
             dispatch={dispatch}
             categoryOptions={categoryOptions}
+            availableLevels={availableLevels}
           />
           <div
             id="results-panel"
