@@ -132,7 +132,7 @@
       "id": "MW-L04",
       "name": "Liver Premium",
       "level": "Premium",
-      "price": 5399,
+      "price": 5999,
       "category": "Liver care"
     },
     {
@@ -197,7 +197,7 @@
       "id": "MW-C03",
       "code": null,
       "name": "Cardiac Wellness Check",
-      "price": 5999,
+      "price": 5399,
       "mrp": 6920,
       "category": "Cardiac care",
       "details": {
