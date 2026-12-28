@@ -81,32 +81,23 @@ h1 em:after { background: #70a1ff; }
   background: linear-gradient(135deg, #edf3ff, #e5eeff);
 }
 .membership-card {
-  --plan-color: #765300;
-  --plan-heading-end: #b87900;
+  --plan-color: #b88400;
   --plan-tint: var(--brand-soft);
   border-top: 1px solid var(--line);
   background: #fff;
 }
 .membership-life {
-  --plan-color: #9a3412;
-  --plan-heading-end: #c55410;
+  --plan-color: #df5b12;
 }
 .membership-grade {
-  --plan-color: #166534;
-  --plan-heading-end: #168647;
+  --plan-color: #159447;
 }
 .membership-elite {
-  --plan-color: #0047c2;
-  --plan-heading-end: #3571de;
+  --plan-color: #1763ee;
 }
-.membership-card h3 { color: var(--plan-color); width: fit-content; }
-@supports ((background-clip: text) or (-webkit-background-clip: text)) {
-  .membership-card h3 {
-    background: linear-gradient(100deg, var(--plan-color), var(--plan-heading-end));
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
+.membership-card h3 {
+  color: var(--plan-color);
+  background: none;
 }
 .membership-card .membership-symbol {
   background: var(--brand-soft);
