@@ -1103,7 +1103,8 @@
     {
       "id": "ML053",
       "name": "Serum Creatinine",
-      "price": 150,
+      "price": 250,
+      "branchPrices": { "Bhimavaram": 250, "Malkipuram": 150 },
       "category": "Renal panel",
       "level": "Individual test",
       "details": {
@@ -1281,7 +1282,8 @@
     {
       "id": "ML068",
       "name": "HbA1c",
-      "price": 500,
+      "price": 600,
+      "branchPrices": { "Bhimavaram": 600, "Malkipuram": 500 },
       "category": "Biochemistry",
       "level": "Individual test"
     },

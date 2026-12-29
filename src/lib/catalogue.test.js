@@ -32,14 +32,24 @@ test("renal profile prices follow the selected branch in filters and enquiries",
   assert.deepEqual(data, original);
 });
 
-test("search finds the individual HbA1c test and its current price", () => {
-  const tab = matchingTab(data, "hba1c", "packages");
-  assert.equal(tab, "tests");
-  const result = filterCatalogue(data, filters({ tab, query: "hba1c" }));
-  assert.deepEqual(
-    result.map(({ id, price }) => ({ id, price })),
-    [{ id: "ML068", price: 500 }],
-  );
+test("search displays the selected branch price for HbA1c and Serum Creatinine", () => {
+  for (const [centre, hba1c, creatinine] of [
+    ["Bhimavaram", 600, 250],
+    ["Malkipuram", 500, 150],
+  ]) {
+    const priced = catalogueForCentre(data, centre);
+    for (const [query, id, price] of [
+      ["hba1c", "ML068", hba1c],
+      ["serum creatinine", "ML053", creatinine],
+    ]) {
+      const tab = matchingTab(priced, query, "packages");
+      assert.equal(tab, "tests");
+      const result = filterCatalogue(priced, filters({ tab, query }));
+      assert.deepEqual(result.map(({ id, price }) => ({ id, price })), [
+        { id, price },
+      ]);
+    }
+  }
 });
 
 test("category, budget and sorting combine without changing source data", () => {
@@ -144,13 +154,23 @@ test("show more extends the visible limit and an unknown search has no matches",
 });
 
 test("booking enquiry uses the confirmed WhatsApp number and selected centre", () => {
-  const testItem = data.tests.find((item) => item.id === "ML068");
-  const original = structuredClone(testItem);
-  for (const centre of ["Bhimavaram", "Malkipuram"]) {
-    const enquiry = new URL(enquiryUrl([testItem], centre));
+  const original = structuredClone(data.tests);
+  for (const [centre, hba1c, creatinine, rft, total] of [
+    ["Bhimavaram", 600, 250, 800, "1,650"],
+    ["Malkipuram", 500, 150, 550, "1,200"],
+  ]) {
+    const { tests } = catalogueForCentre(data, centre);
+    const items = ["ML068", "ML053", "ML050"].map((id) =>
+      tests.find((item) => item.id === id),
+    );
+    const enquiry = new URL(enquiryUrl(items, centre));
     assert.equal(enquiry.origin, "https://wa.me");
     assert.equal(enquiry.pathname, "/919491650505");
-    assert.match(enquiry.searchParams.get("text"), /HbA1c \(ML068\) — ₹500/);
+    const message = enquiry.searchParams.get("text");
+    assert.ok(message.includes(`HbA1c (ML068) — ₹${hba1c}`));
+    assert.ok(message.includes(`Serum Creatinine (ML053) — ₹${creatinine}`));
+    assert.ok(message.includes(`Renal panel — Complete Profile (ML050) — ₹${rft}`));
+    assert.ok(message.includes(`Estimated total: ₹${total}`));
     assert.ok(enquiry.searchParams.get("text").includes(centre));
     assert.match(
       enquiry.searchParams.get("text"),
@@ -158,7 +178,7 @@ test("booking enquiry uses the confirmed WhatsApp number and selected centre", (
     );
     assert.doesNotMatch(enquiry.searchParams.get("text"), /my appointment/);
   }
-  assert.deepEqual(testItem, original);
+  assert.deepEqual(data.tests, original);
 });
 
 test("full test names are searchable and supplied details retain their corresponding codes", () => {
