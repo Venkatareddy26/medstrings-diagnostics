@@ -115,15 +115,15 @@ test("selection totals and WhatsApp enquiry use updated package prices and chose
   const items = ["MW-G01", "MW-D02"].map((id) =>
     data.packages.find((item) => item.id === id),
   );
-  assert.equal(selectionTotal(items), 2398);
+  assert.equal(selectionTotal(items), 2498);
   const url = new URL(enquiryUrl(items, "Malkipuram"));
   assert.equal(url.origin, "https://wa.me");
   assert.equal(url.pathname, "/919491650505");
   const message = url.searchParams.get("text");
   assert.match(message, /Malkipuram/);
   assert.match(message, /Medstrings Essential Wellness Care — ₹999/);
-  assert.match(message, /Diabetes Smart — ₹1,399/);
-  assert.match(message, /Estimated total: ₹2,398/);
+  assert.match(message, /Diabetes Smart — ₹1,499/);
+  assert.match(message, /Estimated total: ₹2,498/);
   assert.doesNotMatch(message, /MW-G01|MW-D02/);
 });
 
