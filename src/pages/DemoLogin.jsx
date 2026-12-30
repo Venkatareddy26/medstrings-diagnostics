@@ -11,7 +11,7 @@ export default function DemoLogin() {
     <div className="care-page login-page">
       <div className="topbar">
         <div className="shell">
-          <span>Connecting health. Bringing care closer.</span>
+          <span>Driven by precision. Defined by care.</span>
           <a href="tel:+919491650505">
             <Icon name="phone" /> Need help? +91 94916 50505
           </a>
@@ -19,7 +19,7 @@ export default function DemoLogin() {
       </div>
       <main className="shell login-card">
         <section className="login-brand">
-          <span className="eyebrow">CONNECTING HEALTH EXPERTS</span>
+          <span className="eyebrow">DRIVEN BY PRECISION. DEFINED BY CARE.</span>
           <h2>
             Good to have
             <br />

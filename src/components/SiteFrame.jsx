@@ -98,7 +98,7 @@ export default function SiteFrame({
       </a>
       <div className="topbar">
         <div className="shell">
-          <span>Connecting health. Bringing care closer.</span>
+          <span>Driven by precision. Defined by care.</span>
           <a href="tel:+919491650505">
             <Icon name="phone" /> Need help? +91 94916 50505
           </a>
@@ -162,9 +162,9 @@ export default function SiteFrame({
             />
           </a>
           <p>
-            Connecting health experts.
+            Driven by precision.
             <br />
-            Bringing care closer to you.
+            Defined by care.
           </p>
           <div>
             <a href="/clinic-care/">Clinic care</a>

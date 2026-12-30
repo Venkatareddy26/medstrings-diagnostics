@@ -12,7 +12,7 @@ try {
   const catalogue = JSON.parse(
     await readFile(join(root, "public/catalogue.json"), "utf8"),
   );
-  const year = new Date().getFullYear();
+  const year = Math.max(2027, new Date().getFullYear());
   const placeholder = '<div id="root"></div>';
   async function prerender(file, content, data) {
     const path = join(root, "dist", file);

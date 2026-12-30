@@ -38,7 +38,7 @@ export default function Header({
     <>
       <div className="topbar">
         <div className="shell">
-          <span>Connecting health. Bringing care closer.</span>
+          <span>Driven by precision. Defined by care.</span>
           <a href="tel:+919491650505">
             <span data-icon="phone">
               <Icon name="phone" />

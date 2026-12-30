@@ -177,8 +177,8 @@ export function Closing() {
 }
 
 export function Footer({ initialYear }) {
-  const [year, setYear] = useState(initialYear ?? new Date().getFullYear());
-  useEffect(() => setYear(new Date().getFullYear()), []);
+  const [year, setYear] = useState(initialYear ?? Math.max(2027, new Date().getFullYear()));
+  useEffect(() => setYear(Math.max(2027, new Date().getFullYear())), []);
   return (
     <Reveal as="footer" className="footer">
       <div className="shell footer-main">
@@ -192,9 +192,9 @@ export function Footer({ initialYear }) {
           />
         </a>
         <p>
-          Connecting health experts.
+          Driven by precision.
           <br />
-          Bringing care closer to you.
+          Defined by care.
         </p>
         <div>
           <a href="/home/">Medstrings home</a>

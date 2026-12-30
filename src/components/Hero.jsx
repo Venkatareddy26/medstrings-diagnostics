@@ -19,7 +19,7 @@ export default function Hero({
         <div className="hero-image" aria-hidden="true" />
         <div className="hero-copy">
           <span className="eyebrow">
-            TESTING MADE SIMPLE. COMFORT MADE PERSONAL.
+            TESTING MADE SMARTER. COMFORT MADE PERSONAL.
           </span>
           <h1 id="hero-title">
             <span className="headline-line">Diagnostic care,</span>

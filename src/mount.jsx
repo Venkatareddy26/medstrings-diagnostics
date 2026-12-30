@@ -7,7 +7,7 @@ export default function mount(Page) {
   const bootstrap = document.getElementById("page-data");
   const props = bootstrap
     ? JSON.parse(bootstrap.textContent)
-    : { year: new Date().getFullYear() };
+    : { year: Math.max(2027, new Date().getFullYear()) };
   const root = document.getElementById("root");
   const app = (
     <StrictMode>

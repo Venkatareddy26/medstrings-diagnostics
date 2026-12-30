@@ -7,7 +7,7 @@ const directory = fileURLToPath(new URL("../dist/", import.meta.url));
 const html = await readFile(join(directory, "index.html"), "utf8");
 const visibleHtml = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "");
 assert.match(visibleHtml, /Diagnostic care,/);
-assert.match(visibleHtml, /TESTING MADE SIMPLE\. COMFORT MADE PERSONAL\./);
+assert.match(visibleHtml, /TESTING MADE SMARTER\. COMFORT MADE PERSONAL\./);
 assert.doesNotMatch(visibleHtml, /A little clarity\./);
 for (const heading of [
   "Choose Your Preferred Time",
