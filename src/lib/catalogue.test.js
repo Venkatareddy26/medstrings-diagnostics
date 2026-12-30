@@ -230,7 +230,7 @@ test("supplied price updates flow through filters and booking enquiries without 
         item.details &&
         ["Hematology", "Stool examination"].includes(item.category),
     ).length,
-    23,
+    24,
   );
   assert.doesNotMatch(
     JSON.stringify(data),

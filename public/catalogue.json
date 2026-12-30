@@ -663,7 +663,7 @@
     },
     {
       "id": "ML019",
-      "name": "Blood Group",
+      "name": "Blood Group and Rh Factor",
       "price": 70,
       "category": "Hematology",
       "level": "Individual test",
@@ -675,13 +675,6 @@
         "info": "Identifies your ABO blood group and Rh-positive or Rh-negative status. Important for blood transfusions and pregnancy care.",
         "summary": "Identifies your blood group and Rh type."
       }
-    },
-    {
-      "id": "ML020",
-      "name": "Rh Group",
-      "price": 70,
-      "category": "Hematology",
-      "level": "Individual test"
     },
     {
       "id": "ML021",
@@ -696,6 +689,22 @@
         "homeSample": "Available (Yes)",
         "info": "Examines stool under a microscope to detect parasites, eggs, cysts and other abnormalities.",
         "summary": "Helps detect intestinal parasites and infections."
+      }
+    },
+    {
+      "id": "test-stool-analysis",
+      "code": null,
+      "name": "Stool Analysis",
+      "price": 500,
+      "category": "Stool examination",
+      "level": "Individual test",
+      "details": {
+        "testName": "Stool Analysis",
+        "sampleRequired": "Stool",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Examines stool colour, consistency and other characteristics. Helps identify digestive problems and intestinal infections.",
+        "summary": "Checks digestive health and identifies possible intestinal problems."
       }
     },
     {
@@ -756,6 +765,22 @@
         "homeSample": "Available (Yes)",
         "info": "Detects reducing sugars in stool. Helps evaluate carbohydrate malabsorption, especially in infants and children.",
         "summary": "Helps identify problems with sugar digestion and absorption."
+      }
+    },
+    {
+      "id": "test-urine-albumin-glucose",
+      "code": null,
+      "name": "Urine Albumin & Glucose Test",
+      "price": 150,
+      "category": "Urine examination",
+      "level": "Individual test",
+      "details": {
+        "testName": "Urine Albumin & Glucose Test",
+        "sampleRequired": "Urine",
+        "fastingRequired": "No",
+        "homeSample": "Available (Yes)",
+        "info": "Detects albumin and glucose in urine. Helps identify possible kidney problems and abnormal glucose levels.",
+        "summary": "Checks for protein and sugar in your urine."
       }
     },
     {
